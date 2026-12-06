@@ -26,7 +26,7 @@
 /* Cool theme: blue/green/white palette overriding the warm design tokens.
    :root:root outranks the design bundle, which loads later. */
 :root:root{
-  --color-bg:#f7fafb; --color-surface:#e9f1f3; --color-text:#16262c;
+  --color-bg:#ffffff; --color-surface:#eef4f6; --color-text:#16262c;
   --color-divider:color-mix(in srgb, #16262c 16%, transparent);
   --color-accent:#1b7a90; --color-accent-2:#2e8b64;
   --color-accent-100:#e4f3f7; --color-accent-200:#c6e7ee; --color-accent-300:#98d2de;
@@ -39,16 +39,14 @@
   --color-neutral-400:#b5c0c4; --color-neutral-500:#96a3a8; --color-neutral-600:#6e7d84;
   --color-neutral-700:#53626a; --color-neutral-800:#3b474c; --color-neutral-900:#273135;
 }
-/* Page background: white-forward blue/green gradient, fixed behind all content. */
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
-  background:
-    radial-gradient(ellipse 55% 60% at 100% 0%, rgba(61,127,147,0.30) 0%, rgba(61,127,147,0) 70%),
-    radial-gradient(ellipse 50% 55% at 100% 55%, rgba(116,199,132,0.22) 0%, rgba(116,199,132,0) 75%),
-    radial-gradient(ellipse 60% 45% at 15% 0%, rgba(140,195,230,0.30) 0%, rgba(140,195,230,0) 80%),
-    linear-gradient(165deg, #eef6fb 0%, #f3faf5 45%, #ffffff 100%)}
-html,body{background:transparent !important}
-div:has(> header[data-screen-label="Masthead"]){background:transparent !important}
-nav.nav{background:rgba(247,250,251,0.92) !important;backdrop-filter:blur(6px)}
+/* Hero gradient: soft ivory glow top-left, blue top-right, teal-green waves
+   below. Applied to the masthead only; everything below the tab bar is white. */
+div:has(> header[data-screen-label="Masthead"]){background:
+  radial-gradient(ellipse 60% 55% at 12% 28%, rgba(253,252,240,0.95) 0%, rgba(253,252,240,0) 62%),
+  radial-gradient(ellipse 70% 65% at 100% 0%, rgba(96,163,214,0.75) 0%, rgba(96,163,214,0) 68%),
+  radial-gradient(ellipse 85% 45% at 28% 100%, rgba(79,194,160,0.60) 0%, rgba(79,194,160,0) 72%),
+  radial-gradient(ellipse 50% 45% at 100% 100%, rgba(63,127,196,0.55) 0%, rgba(63,127,196,0) 70%),
+  linear-gradient(135deg, #f4faf5 0%, #dbeff4 45%, #abd9e9 100%) !important}
 /* Link affordance: make clickable things look clickable. */
 nav.nav a{text-decoration:underline !important;text-decoration-color:var(--color-accent-300);text-underline-offset:3px}
 nav.nav a:hover{color:var(--color-accent-800);text-decoration-color:var(--color-accent-700)}
