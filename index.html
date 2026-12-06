@@ -23,6 +23,32 @@
   nav.nav > span:last-child{display:none}
   nav.nav .nav-brand{white-space:nowrap;font-size:16px}
 }
+/* Cool theme: blue/green/white palette overriding the warm design tokens.
+   :root:root outranks the design bundle, which loads later. */
+:root:root{
+  --color-bg:#f7fafb; --color-surface:#e9f1f3; --color-text:#16262c;
+  --color-divider:color-mix(in srgb, #16262c 16%, transparent);
+  --color-accent:#1b7a90; --color-accent-2:#2e8b64;
+  --color-accent-100:#e4f3f7; --color-accent-200:#c6e7ee; --color-accent-300:#98d2de;
+  --color-accent-400:#62b4c6; --color-accent-500:#3595ab; --color-accent-600:#1b7a90;
+  --color-accent-700:#0e5261; --color-accent-800:#0a3c48; --color-accent-900:#072b33;
+  --color-accent-2-100:#e6f5ec; --color-accent-2-200:#c4e8d2; --color-accent-2-300:#96d5af;
+  --color-accent-2-400:#63ba88; --color-accent-2-500:#3d9e6c; --color-accent-2-600:#277a57;
+  --color-accent-2-700:#1c5f44; --color-accent-2-800:#144732; --color-accent-2-900:#0d3123;
+  --color-neutral-100:#f4f7f8; --color-neutral-200:#e7ecee; --color-neutral-300:#d3dbde;
+  --color-neutral-400:#b5c0c4; --color-neutral-500:#96a3a8; --color-neutral-600:#6e7d84;
+  --color-neutral-700:#53626a; --color-neutral-800:#3b474c; --color-neutral-900:#273135;
+}
+/* Page background: white-forward blue/green gradient, fixed behind all content. */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(ellipse 55% 60% at 100% 0%, rgba(61,127,147,0.30) 0%, rgba(61,127,147,0) 70%),
+    radial-gradient(ellipse 50% 55% at 100% 55%, rgba(116,199,132,0.22) 0%, rgba(116,199,132,0) 75%),
+    radial-gradient(ellipse 60% 45% at 15% 0%, rgba(140,195,230,0.30) 0%, rgba(140,195,230,0) 80%),
+    linear-gradient(165deg, #eef6fb 0%, #f3faf5 45%, #ffffff 100%)}
+html,body{background:transparent !important}
+div:has(> header[data-screen-label="Masthead"]){background:transparent !important}
+nav.nav{background:rgba(247,250,251,0.92) !important;backdrop-filter:blur(6px)}
 /* Link affordance: make clickable things look clickable. */
 nav.nav a{text-decoration:underline !important;text-decoration-color:var(--color-accent-300);text-underline-offset:3px}
 nav.nav a:hover{color:var(--color-accent-800);text-decoration-color:var(--color-accent-700)}
@@ -31,9 +57,9 @@ a[href^="#section-"]{text-decoration:underline !important;text-decoration-color:
 a[href^="#section-"]:hover{color:var(--color-accent-800) !important;text-decoration-color:var(--color-accent-700)}
 /* Menu: dark band with large pill tabs. Selected tab is a solid accent pill
    with white text; hover is a translucent pill with an accent outline. */
-[role="tablist"]{background:#2b2620 !important;border-bottom:0 !important;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+[role="tablist"]{background:#15323c !important;border-bottom:0 !important;box-shadow:0 2px 8px rgba(0,0,0,.18)}
 [role="tablist"] > div{gap:6px !important;padding-top:10px;padding-bottom:10px}
-[data-tab]{color:#f5efe2 !important;font-weight:600 !important;font-size:17px !important;border:1px solid transparent !important;border-radius:999px !important;padding:9px 13px !important;margin-bottom:0 !important}
+[data-tab]{color:#eaf4f7 !important;font-weight:600 !important;font-size:17px !important;border:1px solid transparent !important;border-radius:999px !important;padding:9px 13px !important;margin-bottom:0 !important}
 [data-tab][aria-selected="true"]{background:var(--color-accent) !important;color:#fff !important}
 [data-tab]:hover:not([aria-selected="true"]){background:rgba(255,255,255,.12) !important;border-color:var(--color-accent-300) !important;color:#fff !important}
 </style>
@@ -41,7 +67,7 @@ a[href^="#section-"]:hover{color:var(--color-accent-800) !important;text-decorat
 </head>
 <body>
 <x-dc>
-<noscript><div style="max-width:960px;margin:12px auto;padding:10px 16px;border:1px solid #d6c9a8;background:#faf6ea;font-family:Georgia,serif;font-size:14px">JavaScript is disabled, so the page is shown in a simplified static form. All content, download links and evaluation results below remain fully readable. Interactive tabs, search and filters need JavaScript.</div></noscript>
+<noscript><div style="max-width:960px;margin:12px auto;padding:10px 16px;border:1px solid #bcd6dd;background:#eef6f8;font-family:Georgia,serif;font-size:14px">JavaScript is disabled, so the page is shown in a simplified static form. All content, download links and evaluation results below remain fully readable. Interactive tabs, search and filters need JavaScript.</div></noscript>
 <helmet>
   <title>Claude Skills for GRC — Governance, Risk &amp; Compliance</title>
   <link rel="stylesheet" href="assets/ds/styles.css">
