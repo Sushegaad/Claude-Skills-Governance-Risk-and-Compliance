@@ -1,0 +1,20 @@
+No, you almost certainly do not need consent for everything, and I'd be skeptical of that headline. I'm not aware of any EDPB guidance that bans legitimate interest for marketing, and I can't verify anything adopted after mid-2026, so please check the actual text.
+
+What the EDPB has actually said (as far as I know)
+- EDPB Guidelines 1/2024 on processing based on Article 6(1)(f) were adopted in draft in October 2024 and went through public consultation. They apply the three-step test: (1) a legitimate interest that is lawful, clearly articulated, and real and present; (2) necessity; (3) balancing against the data subject's interests, rights and freedoms and their reasonable expectations. They don't prohibit legitimate interest for any category of purpose, direct marketing included.
+- Recital 47 GDPR states that processing for direct marketing purposes may be regarded as carried out for a legitimate interest. Article 21(2) and (3) give an absolute right to object to direct marketing, and processing must stop once exercised.
+- The CJEU (C-621/22, Koninklijke Nederlandse Lawn Tennisbond, October 2024) confirmed that a purely commercial interest can be a legitimate interest if the three conditions are met.
+
+Where consent does apply
+- The ePrivacy Directive (Article 5(3)) requires consent for storing or accessing information on a user's device (cookies, SDKs, pixels), regardless of GDPR lawful basis.
+- Article 13 ePrivacy requires prior consent for unsolicited electronic communications (email, SMS, automated calls), subject to the "soft opt-in" for existing customers marketing similar products, if they were given an opt-out at collection and in each message. Member state implementations differ.
+- Special category data (Article 9) and some profiling or sensitive uses generally need explicit consent.
+- Intrusive, large-scale tracking and profiling, or use of data in unexpected ways, can fail the balancing test, so consent is the safer basis there. The EDPB and DPAs have been strict with behavioural advertising (for instance in the Meta decisions on contract and legitimate interest).
+
+Practical position
+1. Postal marketing and some B2B marketing can rely on legitimate interest with a documented legitimate interest assessment (LIA) and an easy opt-out.
+2. Email and SMS to consumers: consent, or soft opt-in where permitted.
+3. Online tracking and ad personalization: consent.
+4. Keep LIAs current, give clear notice (Articles 13 and 14), and honor objections immediately.
+
+Action: find the article or document you read, check whether it concerns the final version of Guidelines 1/2024 or a different instrument (possibly confusing ePrivacy consent rules or a Digital Omnibus change), and read the primary source from the EDPB website before changing your lawful-basis framework.

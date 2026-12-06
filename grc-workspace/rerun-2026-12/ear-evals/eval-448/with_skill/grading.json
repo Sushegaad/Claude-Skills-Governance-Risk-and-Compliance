@@ -1,0 +1,33 @@
+{
+  "eval_id": 448,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "States the AI Diffusion Rule (90 FR 4544, January 15, 2025) was formally rescinded by the November 19, 2026 interim final rule",
+      "passed": true,
+      "evidence": "November 19, 2026 interim final rule (91 FR 74970) formally rescinded the AI Diffusion Rule (90 FR 4544, January 15, 2025)"
+    },
+    {
+      "text": "Lists removals relevant to the manual: the country tiers (supplement no. 5 to part 740), License Exceptions AIA and LPP, ECCN 4E091, the model-weights FDP rule at 734.9(l), and the Data Center VEU authorization",
+      "passed": true,
+      "evidence": "Country tiers (Supp. No. 5 to Part 740), LPP, AIA, ECCN 4E091, 734.9(l), Data Center VEU | Removed"
+    },
+    {
+      "text": "States what remains: License Exception ACM (740.28) and the worldwide advanced-computing FDP rule (734.9(h)(2)(i))",
+      "passed": true,
+      "evidence": "License Exception ACM (Sec. 740.28) remains ... 734.9(h)(2)(i) remains"
+    },
+    {
+      "text": "Describes the replacement architecture: the Sec. 744.24 data-center rule and the five-country license requirement",
+      "passed": true,
+      "evidence": "Sec. 744.24 ... Revised 742.6(a)(6)(iii)(A)(1): license requirement ... Indonesia, Malaysia, Singapore, Thailand and Brazil"
+    },
+    {
+      "text": "Advises purging tier-based screening logic and rebuilding procedures around the current rules",
+      "passed": true,
+      "evidence": "Any workflow, approval matrix, order-screening rule ... that uses tier logic or LPP/AIA eligibility must be withdrawn."
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

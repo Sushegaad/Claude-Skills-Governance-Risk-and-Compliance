@@ -1,0 +1,33 @@
+{
+  "eval_id": 467,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "States Article 50(2) applies to synthetic TEXT as well as audio, image, and video content",
+      "passed": true,
+      "evidence": "Outputs (synthetic text, image, audio, video) must be marked in a machine-readable format"
+    },
+    {
+      "text": "States the legacy-system deadline: providers of systems placed on the market before August 2, 2026 had to comply by December 2, 2026, so the deadline has passed",
+      "passed": true,
+      "evidence": "that period expired on 2 December 2026"
+    },
+    {
+      "text": "Attributes the deadline to Article 111(4) as added by Regulation (EU) 2026/1744",
+      "passed": false,
+      "evidence": "Cites Art. 111(4) but never attributes it to Reg. 2026/1744 (that reg is cited only for Art. 99(1))"
+    },
+    {
+      "text": "Advises immediate remediation: implement machine-readable marking now and document the remediation timeline",
+      "passed": true,
+      "evidence": "Ship a first version and keep a dated remediation record"
+    },
+    {
+      "text": "Notes the obligation covers GPAI-based systems and that transparency-obligation penalties are the exposure",
+      "passed": true,
+      "evidence": "synthetic-content generating AI systems (including GPAI) ... up to EUR 15M or 3%"
+    }
+  ],
+  "total": 5,
+  "passed": 4
+}

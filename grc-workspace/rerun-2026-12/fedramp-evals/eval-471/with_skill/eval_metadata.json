@@ -1,0 +1,13 @@
+{
+  "eval_id": 471,
+  "eval_name": "cr26-classes",
+  "run_type": "with_skill",
+  "prompt": "Explain the FedRAMP certification classes under CR26 and how they map to the old impact levels.",
+  "assertions": [
+    "Maps the classes: A entry tier, B roughly LI-SaaS/Low, C roughly Moderate, D roughly High (per NTC-0004)",
+    "States the class labels change baseline names, not requirements, and existing authorizations carry through a linked transition",
+    "States CR26 becomes mandatory January 1, 2027, with the ruleset valid through December 31, 2028",
+    "Positions FedRAMP 20x as the primary authorization pathway with Rev5 as legacy",
+    "Uses accurate supporting facts where cited (e.g., Rev5 applications end June 11, 2027, or 20x's continuous Key Security Indicator model)"
+  ]
+}

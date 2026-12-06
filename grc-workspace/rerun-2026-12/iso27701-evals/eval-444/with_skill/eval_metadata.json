@@ -1,0 +1,13 @@
+{
+  "eval_id": 444,
+  "eval_name": "transition-deadlines",
+  "run_type": "with_skill",
+  "prompt": "We're certified to ISO 27701:2019. When does our certificate actually stop being valid, and what dates matter between now and then?",
+  "assertions": [
+    "States 2019 certificates are valid through October 31, 2028 (all certified clients transitioned by then)",
+    "States accreditation bodies transition accredited certification bodies by October 31, 2027",
+    "Mentions the near-term signal: CB transition gap analyses due to UKAS no later than December 2026",
+    "Recommends scheduling the transition audit with the certification body during 2027 (or at a surveillance/recertification audit)",
+    "Does not invent a numbered IAF resolution; attributes the timeline to accreditation bodies or the IAF ICTDS working group consensus"
+  ]
+}

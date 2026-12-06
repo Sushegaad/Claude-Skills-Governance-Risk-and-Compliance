@@ -1,0 +1,14 @@
+Where you stand depends on Article 50(2) of the AI Act, which requires providers of AI systems that generate synthetic audio, image, video or text to ensure outputs are marked in a machine-readable format and detectable as artificially generated or manipulated. The general application date for Article 50 is August 2, 2026.
+
+Your 2024 launch matters. Under the Digital Omnibus on AI, as I understand the agreed position, systems placed on the market before August 2, 2026 get a grace period for the Article 50(2) marking obligation, running to about February 2, 2027 (the Commission's original proposal was a six-month delay; the final length may differ). I am fairly but not fully sure of that date, so verify against the final adopted text. If that holds, then as of today (December 2026) you are inside the grace period but it is closing, and you should treat the deadline as imminent.
+
+What Article 50 asks of you as a text provider:
+1. Technical marking. For text this is hard. Options include statistical watermarking at the token sampling level, metadata or provenance signals in API responses and exports, and logging or fingerprinting. The Act requires solutions to be effective, interoperable, robust and reliable as far as technically feasible, taking account of the type of content and the state of the art. You can argue that no single technique is robust for plain text, so a layered approach is the defensible one.
+2. Code of practice. The Commission has been developing a code of practice on marking and labelling of AI-generated content, with a draft in late 2025 and finalisation expected around mid-2026. Following it will be the practical route to showing compliance.
+3. Deployer duties. Your customers who publish AI-generated text on matters of public interest, without human review or editorial responsibility, must disclose it. Give them tooling and contractual terms.
+4. Exemptions. Assistive editing functions and cases where the system does not substantially alter input are exempt.
+5. Penalties. Transparency breaches fall under the middle tier, up to EUR 15 million or 3% of worldwide turnover.
+
+Plan: (a) confirm your legacy status and the exact cut-off date; (b) pick a marking approach and test its robustness; (c) implement before the grace period ends; (d) document the rationale; (e) update terms of service and customer documentation; (f) monitor enforcement by national market surveillance authorities and the AI Office.
+
+I'm not certain about the final grace-period wording, so please have counsel confirm.

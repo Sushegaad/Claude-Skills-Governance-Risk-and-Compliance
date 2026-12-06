@@ -1,0 +1,25 @@
+{
+  "skill": "swift-csp",
+  "prompts": [
+    {
+      "id": 476,
+      "prompt": "For our SWIFT CSP attestation this year: how many controls are mandatory in CSCF v2026 and what actually changed from v2025?"
+    },
+    {
+      "id": 477,
+      "prompt": "What happens if we don't complete our SWIFT attestation by December 31?"
+    },
+    {
+      "id": 478,
+      "prompt": "How do we determine our SWIFT architecture type, and why does it matter?"
+    },
+    {
+      "id": 479,
+      "prompt": "Prepare us for the independent assessment supporting our CSP attestation."
+    },
+    {
+      "id": 480,
+      "prompt": "We're budgeting for next year's attestation cycle. What should we assume about CSCF v2027?"
+    }
+  ]
+}

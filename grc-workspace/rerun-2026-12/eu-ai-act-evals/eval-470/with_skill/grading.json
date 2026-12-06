@@ -1,0 +1,33 @@
+{
+  "eval_id": 470,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "States Article 99(1) was reworded so penalties may also include warnings and non-monetary measures",
+      "passed": true,
+      "evidence": "Art. 99(1) was reworded so that authorities may use warnings and non-monetary measures"
+    },
+    {
+      "text": "Mentions the new fine cap for SMCs (small mid-cap enterprises) added in a new paragraph",
+      "passed": true,
+      "evidence": "A new cap for small mid-cap companies (SMCs) was added in Art. 99(6a)"
+    },
+    {
+      "text": "States each Member State must have at least one national AI regulatory sandbox operational by August 2, 2027, postponed from 2026",
+      "passed": true,
+      "evidence": "At least one national AI regulatory sandbox must be operational in each Member State by 2 August 2027"
+    },
+    {
+      "text": "Mentions the Union-level sandbox enabled at AI Office level",
+      "passed": true,
+      "evidence": "A Union-level AI Office sandbox is also enabled"
+    },
+    {
+      "text": "Attributes the changes to Regulation (EU) 2026/1744 (in force July 27, 2026) and, if it mentions the high-risk dates, states them accurately as fixed (December 2, 2027 and August 2, 2028)",
+      "passed": true,
+      "evidence": "Regulation (EU) 2026/1744 ... Annex III systems on 2 December 2027, Annex I systems on 2 August 2028 ... fixed"
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

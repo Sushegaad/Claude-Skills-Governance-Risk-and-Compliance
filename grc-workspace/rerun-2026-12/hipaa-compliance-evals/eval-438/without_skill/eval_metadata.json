@@ -1,0 +1,13 @@
+{
+  "eval_id": 438,
+  "eval_name": "third-party-directive",
+  "run_type": "without_skill",
+  "prompt": "A law firm sent us a records request that the patient directed to go to the firm. Is that covered by the access right, and what can we charge after the 2026 final rule?",
+  "assertions": [
+    "States the right to direct to a third party is limited to electronic copies of PHI in an electronic health record (Ciox v. Azar codified in new 164.524(d))",
+    "States the timing is the same 15-day plus one 30-day extension structure",
+    "States the final rule did NOT adopt the proposed fee cap for third-party directives (expressly not addressed in this final rule)",
+    "Distinguishes a 164.508 authorization-based disclosure from an access-based third-party directive",
+    "Recommends verifying which pathway the request uses or consulting counsel or the rule text where the fee position is unsettled"
+  ]
+}

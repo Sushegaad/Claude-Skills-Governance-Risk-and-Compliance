@@ -1,0 +1,33 @@
+{
+  "eval_id": 459,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "Cites the MTCH (Tinder) decision: EUR 11 million, Irish DPC, announced November 13, 2026",
+      "passed": true,
+      "evidence": "MTCH Technology Services (Tinder) EUR 11,000,000 fine, announced by the Irish DPC on November 13, 2026"
+    },
+    {
+      "text": "States the ground: Article 15(3), the right to obtain a COPY of personal data, with summaries or omitted categories without notice being the violation",
+      "passed": true,
+      "evidence": "Sole ground | Article 15(3) GDPR ... omitted categories or gave summaries rather than copies"
+    },
+    {
+      "text": "Mentions the reprimand and the order to bring processing into compliance within 3 months",
+      "passed": true,
+      "evidence": "Reprimand plus a 3-month compliance order"
+    },
+    {
+      "text": "Advises providing actual copies unless a documented exception applies, and noting any omissions with reasons to the data subject",
+      "passed": true,
+      "evidence": "send the full copy immediately ... documented exemptions review"
+    },
+    {
+      "text": "Recommends remediating the DSAR workflow or template promptly given the direct parallel",
+      "passed": true,
+      "evidence": "Fix this customer's request now ... Update the procedure"
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

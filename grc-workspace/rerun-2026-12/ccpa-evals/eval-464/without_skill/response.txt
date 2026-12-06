@@ -1,0 +1,27 @@
+I don't have any information about a November 2026 enforcement wave from CalPrivacy (the California Privacy Protection Agency, which began using that name in 2025). It is past my knowledge cutoff of around mid-2026, so I can't tell you what the actions targeted. I can offer a pattern-based reading from earlier enforcement, which is likely a decent proxy, and a way to test your program against it.
+
+Where earlier California enforcement concentrated (CPPA and Attorney General actions through 2025)
+1. Opt-out of sale and sharing mechanics
+   - Honoring Global Privacy Control, cookie banners that don't actually stop tags, and opt-out flows with friction. Examples: Sephora, Honda, Todd Snyder, Healthline, Tractor Supply.
+2. Dark patterns and asymmetry of choice
+   - Making opt-outs harder than opt-ins, requiring excessive identity verification or personal information to process opt-outs and limits (Honda, Todd Snyder).
+3. Contracts with service providers and third parties
+   - Missing or deficient contract terms required by the regulations (section 7051), and ad-tech relationships that amount to "sale" or "sharing." Several actions cited absent contract terms.
+4. Notices and disclosures
+   - Privacy policies and notices at collection that omit required content or mischaracterize practices.
+5. Consumer request handling
+   - Late or incomplete responses to access, deletion, correction requests, and failure to confirm receipt.
+6. Data brokers
+   - Failure to register (the agency has fined multiple brokers), and from 2026 DROP deletion obligations.
+7. Sensitive data and health or location data (Healthline, and the AG's actions on location and health data).
+8. Sector sweeps: connected vehicles, streaming, mobile apps, and employment data.
+
+How to assess your own exposure
+- Run a technical test: load your site and app with GPC on and watch the network calls for ad and analytics tags.
+- Inventory all vendors that receive personal information and check contract language against CCPA requirements.
+- Compare your privacy policy against actual data flows, including SDKs and pixels.
+- Time-test DSAR workflows end to end, including 45 day deadlines and verification minimalism.
+- Review opt-out and "limit use of sensitive personal information" links and the user path for ease (symmetry in clicks).
+- Check registration status if you are a data broker, and ADMT, risk assessment, and cybersecurity audit readiness for the 2026 to 2030 phased deadlines.
+
+Next step: send me the list of companies, violation types, and settlement terms from the November announcements, and I can map them to your gaps. Without them, treat the above as inference, not a description of that wave.

@@ -1,6 +1,6 @@
 # EU AI Act - High-Risk AI System Obligations Reference
 
-All obligations below apply to **providers** unless stated otherwise. Under the Digital Omnibus date shift, Annex III systems: applies from **2 December 2027**. Annex I safety component systems: applies from **2 August 2028**.
+All obligations below apply to **providers** unless stated otherwise. Under the Digital Omnibus date shift, Annex III systems: applies from **2 December 2027**. Annex I safety component systems: applies from **2 August 2028**. These are fixed calendar dates - the adopted text contains no conditional standards-linked mechanism. High-risk systems used by public authorities must comply by **2 August 2030** at the latest (Art. 111(2) backstop).
 
 ---
 

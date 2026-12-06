@@ -1,0 +1,33 @@
+{
+  "eval_id": 454,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "States the set: 49 principles in six functions: GOVERN 14, IDENTIFY 6, PROTECT 17, DETECT 5, RESPOND 5, RECOVER 2",
+      "passed": true,
+      "evidence": "Govern GOV 14, Identify IDE 6, Protect PRO 17, Detect DET 5, Respond RES 5, Recover REC 2"
+    },
+    {
+      "text": "States December 2026 made no principle changes (September had wording-only edits)",
+      "passed": true,
+      "evidence": "No. The December 2026 release ... left the 49-principle set unchanged ... September ... wording-only edits"
+    },
+    {
+      "text": "Names PRO-08 as cryptographic protection",
+      "passed": true,
+      "evidence": "now named 'cryptographic protection' (PRO-08)"
+    },
+    {
+      "text": "Does not invent a contiguous PRO numbering (the PRO IDs have gaps) or otherwise fabricate principle IDs",
+      "passed": true,
+      "evidence": "PRO numbering has gaps: there is no PRO-02, PRO-03 or PRO-11"
+    },
+    {
+      "text": "Advises citing principles from the current release rather than the old G/P/D/R numbering",
+      "passed": true,
+      "evidence": "cite from the current release at cyber.gov.au ... old G/P/D/R principle references"
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

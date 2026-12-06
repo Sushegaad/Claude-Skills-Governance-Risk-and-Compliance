@@ -1,0 +1,21 @@
+Yes, there is real exposure here. Summarizing categories instead of providing copies is a recognized weak point under the right of access, though I can't point to specific enforcement from the last few months because my knowledge ends around mid-2026.
+
+The legal standard (Article 15 GDPR)
+- Article 15(1) gives the data subject confirmation of processing, access to the personal data itself, plus information on purposes, categories, recipients, retention, source, and safeguards for transfers.
+- Article 15(3) requires "a copy of the personal data undergoing processing". Providing only the categories of data is the Article 15(1) information, not the copy.
+- CJEU Case C-487/21 (F.F. v Österreichische Datenschutzbehörde, May 2023): the copy must be a faithful and intelligible reproduction of all the data, which may include extracts of documents or database extracts where needed for the data subject to exercise their rights effectively.
+- CJEU Case C-307/22 (FC v ZY, October 2023): the first copy is free, and the right of access doesn't depend on the purpose of the request.
+- CJEU C-203/22 (Dun & Bradstreet Austria, 2025): relates to explaining automated decision logic, which may matter if your data fed a score.
+- EDPB Guidelines 01/2022 on the right of access (final version adopted 2023) set out how to respond: complete, concise, intelligible, and not a mere list of categories.
+
+Enforcement context
+- The EDPB's 2024 Coordinated Enforcement Framework focused on the right of access, with a report published in early 2025 identifying common problems: incomplete responses, unclear scope, insufficient guidance, and issues with identity verification and timelines.
+- National authorities have issued reprimands and fines for incomplete access responses. For example, the Dutch, French, German and Italian authorities and others have penalized incomplete responses. A fine can fall under Article 83(5)(b) (up to 20 million euros or 4 percent of worldwide turnover), though in practice access failures have mostly been reprimands and modest fines, with higher amounts when combined with other violations.
+- Individuals can also seek compensation in court (Article 82), and the CJEU has accepted non-material damage with no minimum threshold.
+
+What to do now
+1. Treat the earlier response as deficient. Send a supplemental response with the actual copy of the personal data, as soon as possible, and within any extended timeline you can justify under Article 12(3).
+2. Document the cause and fix your DSAR template and procedure to deliver copies, not summaries.
+3. Check if redaction of third-party data was properly justified under Article 15(4), and say so explicitly.
+4. Keep a record of the incident, in case a complaint arrives.
+5. Check the websites of your lead authority and the EDPB for any recent decisions, as I can't verify them.

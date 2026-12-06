@@ -148,4 +148,4 @@ The skill activates automatically when your conversation includes:
 
 ---
 
-*Skill version: 2.3.0 — November 2026*
+*Skill version: 2.4.0 — December 2026*

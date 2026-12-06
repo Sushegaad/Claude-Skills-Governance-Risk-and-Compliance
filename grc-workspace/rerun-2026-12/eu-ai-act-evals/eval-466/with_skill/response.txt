@@ -1,0 +1,36 @@
+What became prohibited on December 2, 2026
+
+Two new prohibitions under Art. 5 of Regulation (EU) 2024/1689 began to apply on 2 December 2026. They were added by the Digital Omnibus (Regulation (EU) 2026/1744, in force since 27 July 2026) and take effect under Art. 113 third paragraph point (a), as amended.
+
+| Provision | What is prohibited |
+|---|---|
+| Art. 5(1)(ba) | AI systems capable of generating non-consensual sexually explicit or intimate imagery (including "nudification" apps) |
+| Art. 5(1)(bb) | AI systems capable of generating child sexual abuse material (CSAM), by reference to Directive 2011/93/EU Arts. 2(c)/(e) |
+| Art. 5(1a)/(1b) | Supporting paragraphs that give these two prohibitions their operative detail |
+
+The prohibitions are on the capability of the system itself, not only on a particular deployment. A system whose principal or evident purpose is to produce this content is prohibited whatever the operator intends.
+
+Why this matters for an image-generation app
+
+1. General-purpose image generators are in scope if they are "capable of" producing this content. Whether you are caught turns on your safeguards.
+2. Safe harbour. A system benefits from a safe harbour if it has effective technical safeguards that reliably prevent the prohibited outputs, even when a user tries to obtain them. The safe harbour is lost if the safeguards are bypassed or deactivated. "We have a ToS clause" is not a safeguard.
+3. Penalty tier. Violations of Art. 5 sit in the top fine tier under Art. 99: up to EUR 35M or 7% of worldwide annual turnover, whichever is higher (lower of the two for SMEs and startups).
+
+Guidance status
+
+The Commission issued a press release on the nudification-app ban on 2 December 2026. It also opened a consultation the same day on a draft addendum to the Art. 5 guidelines covering (ba)/(bb). The consultation runs to 8 January 2027. The original Art. 5 guidelines date from 4 February 2025. The addendum is only a draft, so the precise safeguard standard is not settled. This is a good moment to submit input.
+
+Recommended actions (next 30 days)
+
+| Action | Detail |
+|---|---|
+| Red-team the model and pipeline | Test for nudification of real people from uploaded photos, sexualised depictions of identifiable persons, and any minor-appearing sexual content. Include jailbreak, prompt-obfuscation and image-to-image / inpainting paths. |
+| Layer the safeguards | Training-data filtering, prompt classifiers, output classifiers on generated images, face and age-signal checks on uploads, and blocking of known nudify prompt patterns. |
+| Protect the safeguards | Control open weights, fine-tuning, LoRA or plug-in routes, and API parameters that could disable filters. A bypassable safeguard loses the safe harbour. |
+| Evidence file | Keep test results, safeguard design, monitoring metrics and change logs so you can show effectiveness on request. |
+| Abuse response | Account bans, reporting channels, escalation to law enforcement for CSAM, and logging that supports investigations. |
+| Watch the other deadlines | Art. 50(2) machine-readable marking: the grace period for systems placed on the market before 2 August 2026 ended on 2 December 2026 (Art. 111(4)). An image generator must mark outputs in a machine-readable format. Deployer deepfake disclosure sits separately in Art. 50(4). Transparency breaches carry up to EUR 15M or 3% (Art. 99). |
+
+Bottom line: if your app can be induced to produce non-consensual intimate imagery or CSAM, it is currently exposed to the highest penalty tier unless you can demonstrate effective, robust technical safeguards. Treat safeguard testing and documentation as an immediate priority, and engage with the consultation before 8 January 2027.
+
+This is general compliance information, not legal advice.

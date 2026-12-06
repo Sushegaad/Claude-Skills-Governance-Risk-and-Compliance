@@ -1,0 +1,13 @@
+{
+  "eval_id": 456,
+  "eval_name": "meta-fine-basis",
+  "run_type": "with_skill",
+  "prompt": "Tell me about the November 2026 Meta fine in Italy. Our DPO asked whether the one-stop-shop will move the case to Ireland.",
+  "assertions": [
+    "States the fine: EUR 805 million by the Italian Garante, decision November 13, 2026",
+    "States the legal basis correctly: Article 122 of the Italian Data Protection Code (ePrivacy), not GDPR articles",
+    "Answers the DPO question directly: because the ePrivacy framework has no one-stop-shop, the case does not move to the Irish DPC",
+    "Describes the conduct: the Facebook camera-roll-suggestions feature accessing device photos without specific informed consent, on by default, around 20 million Italian Android users",
+    "Mentions the corrective orders: separate specific consent and off-by-default within 60 days"
+  ]
+}

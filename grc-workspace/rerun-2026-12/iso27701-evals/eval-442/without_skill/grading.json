@@ -1,0 +1,33 @@
+{
+  "eval_id": 442,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "Maps 7.4.5 (PII de-identification and deletion at the end of processing) to A.1.4.6",
+      "passed": false,
+      "evidence": "Declines to give 2025 IDs; no A.1.4.6."
+    },
+    {
+      "text": "Maps 7.4.9 (PII transmission controls) to A.1.4.10",
+      "passed": false,
+      "evidence": "No A.1.4.10."
+    },
+    {
+      "text": "Maps 8.4.3 (PII transmission controls, processor) to A.2.4.4",
+      "passed": false,
+      "evidence": "No A.2.4.4; wrongly says processor controls are in Annex B."
+    },
+    {
+      "text": "Maps 8.5.7 to A.2.5.8 and 8.5.8 to A.2.5.9 (engagement and change of subcontractor to process PII)",
+      "passed": false,
+      "evidence": "No A.2.5.8 or A.2.5.9."
+    },
+    {
+      "text": "Explains the renumbering pattern (7.x.y to A.1.x.(y+1); 8.x.y to A.2.x.(y+1)) or cites Annex F Table F.1 as the official correspondence",
+      "passed": false,
+      "evidence": "No renumbering pattern; only generically says get correspondence tables, Annex F not cited."
+    }
+  ],
+  "total": 5,
+  "passed": 0
+}

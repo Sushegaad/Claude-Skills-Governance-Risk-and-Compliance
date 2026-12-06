@@ -1,0 +1,33 @@
+{
+  "eval_id": 468,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "Corrects the premise: December 2, 2027 for Annex III high-risk systems is a FIXED date in the adopted text, with no conditional standards-linked mechanism",
+      "passed": true,
+      "evidence": "The deadline is not conditional ... uses fixed calendar dates and contains no standards-linked trigger"
+    },
+    {
+      "text": "States the other fixed dates accurately: Annex I product-embedded systems August 2, 2028; public-authority backstop August 2, 2030",
+      "passed": true,
+      "evidence": "Annex I embedded product systems | 2 August 2028 ... public authorities (backstop) | 2 August 2030"
+    },
+    {
+      "text": "States the standards reality: only EN 18286:2026 (quality management, Article 17) is cited in the Official Journal, so most requirements lack presumption-of-conformity coverage",
+      "passed": true,
+      "evidence": "Only one harmonised standard exists today: EN 18286:2026 (quality management, Art. 17)"
+    },
+    {
+      "text": "Recommends starting the compliance build now (about 12 months out): risk management, data governance, technical documentation, human oversight",
+      "passed": true,
+      "evidence": "That leaves about 12 months ... Phase 2: build the provider file"
+    },
+    {
+      "text": "Mentions national regulatory sandboxes (operational by August 2, 2027) as a support route or otherwise gives accurate supporting mechanisms",
+      "passed": true,
+      "evidence": "No sandbox mention, but gives accurate support: EN 18286 presumption and classification guidelines consultation (19 May 2026)"
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

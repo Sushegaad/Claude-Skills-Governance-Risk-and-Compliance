@@ -1,0 +1,33 @@
+{
+  "eval_id": 445,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "Corrects the premise: the 2025 edition adds no new privacy controls; the 2019 controller and processor controls carry over 1:1 with renumbering",
+      "passed": false,
+      "evidence": "Says probably an overstatement but does not state controls carry over 1:1."
+    },
+    {
+      "text": "States the counts: 31 controller plus 18 processor controls carried over, plus 29 shared information security controls aligned to ISO/IEC 27001:2022",
+      "passed": false,
+      "evidence": "No 31/18/29 counts."
+    },
+    {
+      "text": "Explains the apparent novelty: redrafting as a standalone MSS and the new Annex A table structure, not new obligations",
+      "passed": true,
+      "evidence": "standalone PIMS standard ... controls were restructured and renumbered"
+    },
+    {
+      "text": "Points to Annex F (correspondence table) as the way to verify any claimed new control",
+      "passed": false,
+      "evidence": "Does not mention Annex F correspondence table."
+    },
+    {
+      "text": "Recommends asking the consultant for specific control IDs and verifying against the standard before building an implementation plan",
+      "passed": true,
+      "evidence": "Ask the consultant to cite the clause or control numbers in the 2025 text."
+    }
+  ],
+  "total": 5,
+  "passed": 2
+}

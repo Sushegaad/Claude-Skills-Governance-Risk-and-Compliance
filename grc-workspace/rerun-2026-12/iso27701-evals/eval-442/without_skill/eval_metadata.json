@@ -1,0 +1,13 @@
+{
+  "eval_id": 442,
+  "eval_name": "transition-crosswalk",
+  "run_type": "without_skill",
+  "prompt": "Map our 2019-certified PIMS controls 7.4.5, 7.4.9, 8.4.3, 8.5.7 and 8.5.8 to the 2025 edition for our transition audit.",
+  "assertions": [
+    "Maps 7.4.5 (PII de-identification and deletion at the end of processing) to A.1.4.6",
+    "Maps 7.4.9 (PII transmission controls) to A.1.4.10",
+    "Maps 8.4.3 (PII transmission controls, processor) to A.2.4.4",
+    "Maps 8.5.7 to A.2.5.8 and 8.5.8 to A.2.5.9 (engagement and change of subcontractor to process PII)",
+    "Explains the renumbering pattern (7.x.y to A.1.x.(y+1); 8.x.y to A.2.x.(y+1)) or cites Annex F Table F.1 as the official correspondence"
+  ]
+}

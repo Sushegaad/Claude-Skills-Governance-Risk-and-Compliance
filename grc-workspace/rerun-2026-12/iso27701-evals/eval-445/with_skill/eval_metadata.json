@@ -1,0 +1,13 @@
+{
+  "eval_id": 445,
+  "eval_name": "no-new-controls",
+  "run_type": "with_skill",
+  "prompt": "Our consultant says the 2025 edition of ISO 27701 added new AI and cloud privacy controls that we must implement. Which are they?",
+  "assertions": [
+    "Corrects the premise: the 2025 edition adds no new privacy controls; the 2019 controller and processor controls carry over 1:1 with renumbering",
+    "States the counts: 31 controller plus 18 processor controls carried over, plus 29 shared information security controls aligned to ISO/IEC 27001:2022",
+    "Explains the apparent novelty: redrafting as a standalone MSS and the new Annex A table structure, not new obligations",
+    "Points to Annex F (correspondence table) as the way to verify any claimed new control",
+    "Recommends asking the consultant for specific control IDs and verifying against the standard before building an implementation plan"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "eval_id": 469,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "States no GPAI standardisation request has been adopted (the existing request C(2023) 3215 as revised covers high-risk areas, not GPAI)",
+      "passed": true,
+      "evidence": "I'm not aware of a new, separate GPAI standardisation request ... C(2023) 3215 ... does not request standards for GPAI"
+    },
+    {
+      "text": "States GPAI compliance currently runs through the GPAI Code of Practice and Commission guidance rather than harmonised standards",
+      "passed": true,
+      "evidence": "the route is the GPAI Code of Practice ... Commission guidelines on GPAI obligations"
+    },
+    {
+      "text": "States only EN 18286:2026 is cited in the Official Journal so far (via Implementing Decision (EU) 2026/2274), and it covers quality management under Article 17",
+      "passed": false,
+      "evidence": "No mention of EN 18286:2026 or Implementing Decision 2026/2274"
+    },
+    {
+      "text": "Frames GPAI timing accurately (obligations applicable since August 2025 with enforcement from August 2026)",
+      "passed": true,
+      "evidence": "GPAI obligations applied from August 2, 2025, and the Commission's enforcement powers (fines) start August 2, 2026"
+    },
+    {
+      "text": "Is honest about the open landscape and recommends monitoring official Commission sources rather than asserting unpublished standards",
+      "passed": true,
+      "evidence": "Watch the AI Office and CEN-CENELEC pages for any new request. Verify current status"
+    }
+  ],
+  "total": 5,
+  "passed": 4
+}

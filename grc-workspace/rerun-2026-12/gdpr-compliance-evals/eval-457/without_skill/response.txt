@@ -1,0 +1,23 @@
+I can't rank the "new" Meta fine, because I don't know its amount or even that it exists (I have no information on a November 2026 Meta fine, as it falls after my knowledge cutoff). You'll need that figure from the official decision or press release. What I can give you is the historical league table of GDPR fines in the EU as I know it, so you can slot the new one in.
+
+Largest GDPR fines I'm aware of (approximate, verify before using on a slide)
+1. Meta Platforms Ireland, 1.2 billion euros, May 2023 (Irish DPC, unlawful transfers to the US under Chapter V)
+2. Amazon Europe Core, 746 million euros, July 2021 (Luxembourg CNPD, advertising and consent; reduced or contested in court, check status)
+3. TikTok, 530 million euros, May 2025 (Irish DPC, transfers of EEA data to China and transparency)
+4. Instagram (Meta), 405 million euros, September 2022 (Irish DPC, children's data)
+5. Meta (Facebook), 390 million euros, January 2023 (Irish DPC, legal basis for behavioural advertising; split between Facebook and Instagram, 210 and 180 million)
+6. LinkedIn, 310 million euros, October 2024 (Irish DPC, behavioural analytics and ads)
+7. Uber, 290 million euros, August 2024 (Dutch AP, transfers of driver data to the US)
+8. Meta (Facebook), 265 million euros, November 2022 (Irish DPC, data scraping / Article 25)
+9. Meta (Facebook), 251 million euros, December 2024 (Irish DPC, 2018 data breach)
+10. WhatsApp Ireland, 225 million euros, September 2021 (Irish DPC, transparency)
+Others of note: Google (CNIL) 150 million euros (2022, cookies) and 90 million (2021); Meta 91 million euros (2024, password storage); Clearview AI around 30 million euros (Dutch AP, 2024).
+
+Notes for the slide
+- Cumulative total of GDPR fines is in the region of 5.5 to 6 billion euros according to trackers like the CMS Enforcement Tracker and DLA Piper's annual survey (check the latest edition).
+- Ireland's DPC accounts for the bulk of the largest fines.
+- Some fines are under appeal, so label status ("under appeal", "final").
+- If the new fine was issued by an Italian authority, it matters whether it is a GDPR fine (statutory cap 20 million euros or 4 percent of worldwide turnover) or a consumer or competition fine, which isn't in GDPR rankings. Don't mix them on one chart without a footnote.
+- Use euro amounts as announced, state the date, authority, and legal basis, and cite the source (the DPA decision or trackers).
+
+Tell me the amount and the authority, and I can tell you where it lands and help draft the slide wording.

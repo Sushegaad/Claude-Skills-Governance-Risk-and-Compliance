@@ -1,0 +1,31 @@
+**Mapping for your transition audit (2019 to ISO/IEC 27701:2025)**
+
+ISO 27701 supports demonstrating compliance with GDPR and similar laws. The 2025 edition (published 14 October 2025) renumbers the 2019 controls without adding new privacy controls: the 31 controller and 18 processor controls carry over 1:1. The official crosswalk is **Annex F, Table F.1** of the 2025 standard. Cite it in your audit file.
+
+| 2019 ID | 2019 title | Role | 2025 ID |
+|---|---|---|---|
+| 7.4.5 | PII de-identification and deletion at the end of processing | Controller | **A.1.4.6** |
+| 7.4.9 | PII transmission controls | Controller | **A.1.4.10** |
+| 8.4.3 | PII transmission controls | Processor | **A.2.4.4** |
+| 8.5.7 | Engagement of a subcontractor to process PII | Processor | **A.2.5.8** |
+| 8.5.8 | Change of subcontractor to process PII | Processor | **A.2.5.9** |
+
+**Renumbering rule:** controller 7.x.y becomes A.1.x.(y+1), and processor 8.x.y becomes A.2.x.(y+1).
+
+**What this means for the transition**
+- Controls 7.4.5 and 7.4.9 are controller controls in Table A.1. Controls 8.4.3, 8.5.7, and 8.5.8 are processor controls in Table A.2. Since you map both, your SoA must cover both A.1 and A.2 (plus A.3: 31 + 18 + 29 = 78).
+- This is a re-referencing exercise. Do not re-implement controls that are already working.
+
+**Evidence re-mapping**
+- 7.4.5 evidence (deletion and de-identification procedures, deletion logs) is now cited under A.1.4.6.
+- 7.4.9 and 8.4.3 evidence (encryption in transit, secure channels) is now cited under A.1.4.10 and A.2.4.4. Cross-reference A.3.26 (Use of Cryptography).
+- 8.5.7 evidence (controller authorization before engaging a sub-processor, flow-down contracts) is now under A.2.5.8. Related: A.2.5.7 (disclosure of subcontractors).
+- 8.5.8 evidence (advance notice of changes and opportunity to object) is now under A.2.5.9.
+
+**The real transition work**
+- The 2019 Clause 6 (90+ security sub-clauses) is rationalized into **29 controls in Table A.3**. If you hold ISO 27001:2022, cross-reference your ISMS evidence. If not, evidence A.3 independently.
+- Prepare a standalone PIMS scope (4.3), privacy policy (5.2), risk methodology (6.1), and SoA with 2025 IDs.
+
+**Common error to avoid:** do not accept references to 2019 controls beyond 7.4.9, 8.4.3, 7.5.4, and 8.5.8, which are the last controls in those clauses.
+
+**Timeline:** transition before **October 31, 2028**. CB gap analyses were due no later than December 2026, and ABs must transition accredited CBs by October 31, 2027. Confirm your CB can audit against the 2025 edition.

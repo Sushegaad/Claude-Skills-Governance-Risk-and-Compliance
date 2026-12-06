@@ -1,0 +1,13 @@
+{
+  "eval_id": 440,
+  "eval_name": "npp-acknowledgment",
+  "run_type": "without_skill",
+  "prompt": "Our front desk still collects signed acknowledgments of our privacy notice. I heard that changed, and that we also have to rewrite the notice. What exactly is required and by when?",
+  "assertions": [
+    "States the written acknowledgment of receipt requirement (and documentation of efforts) was removed by the November 2026 final rule",
+    "Lists new NPP content accurately: designated contact person or office (with phone and email) to discuss the notice, access rights including the right to direct, fee availability information, 'Health' rather than 'Medical' header wording",
+    "Gives the NPP update deadline: July 19, 2027 (the general compliance date, no NPP-specific extension)",
+    "States the post-Purl reproductive health position accurately: the Part 2-related NPP provisions (February 16, 2026 compliance date) still stand and the new rule does not reinstate the vacated provisions",
+    "Does not claim the acknowledgment removal is already in force today; frames the transition period correctly"
+  ]
+}

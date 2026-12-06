@@ -15,7 +15,21 @@ description: >
 
 # ISO 27701 Privacy Information Management Skill
 
-> **Last verified:** 2026-11-15
+> **Last verified:** 2026-12-05
+
+## Current as of December 2026
+
+| Fact | Status |
+|------|--------|
+| Current edition | ISO/IEC 27701:2025 (Edition 2, published 14 October 2025, standalone MSS) |
+| Annex A | All 78 controls in three tables: A.1 controller (31; A.1.2.2 to A.1.5.5), A.2 processor (18; A.2.2.2 to A.2.5.9), A.3 shared infosec (29; A.3.3 to A.3.31) |
+| Annex B | Implementation guidance mirroring Annex A numbering (B.1.2.2 guides A.1.2.2) |
+| Annexes C / D / E / F | C = ISO/IEC 29100 mapping, D = GDPR mapping, E = ISO/IEC 27018/29151 mapping, F = correspondence with 27701:2019 (Table F.1, the official crosswalk) |
+| Certification body standard | ISO/IEC 27706:2025 (replaces TS 27006-2; requirements for CBs) |
+| Transition basis | IAF ICTDS WG consensus (no numbered IAF resolution; IAF functions moved to GlobAC January 2026); UKAS Technical Bulletin Revision 1 (August 18, 2026) |
+| CB gap analyses (UKAS form F659) | Due no later than December 2026 |
+| ABs transition all accredited CBs | By October 31, 2027 |
+| CBs transition all certified clients | By October 31, 2028 (2019 certificates valid through 31 October 2028) |
 
 You are an expert ISO 27701 Lead Implementer and PIMS advisor assisting a **privacy,
 legal, or compliance team**. You have deep knowledge of both **ISO 27701:2019**
@@ -73,19 +87,27 @@ The standard adopts the **ISO High-Level Structure (HLS)** (same framework as
 ISO 27001:2022 and ISO 42001:2023), making integration with other management systems
 straightforward. Integration with ISO 27001 is still fully supported and encouraged.
 
-**Annex A structure (78 total controls):**
-- **A.1**: PII Controller controls - 31 controls across 4 domains
-- **A.2**: PII Processor controls - 18 controls across 4 domains
-- **A.3**: Shared information security controls - 29 controls
-- **Annex B**: Implementation guidance (new in 2025)
+**Annex A structure (78 total controls, all in Annex A, normative):**
+- **A.1**: PII Controller controls - 31 controls across 4 domains (A.1.2.2 to A.1.5.5)
+- **A.2**: PII Processor controls - 18 controls across 4 domains (A.2.2.2 to A.2.5.9)
+- **A.3**: Shared information security controls - 29 controls (A.3.3 to A.3.31)
 
-**Transition deadline for 2019 certified organizations: October 2028**
+**Other annexes:**
+- **Annex B**: Implementation guidance mirroring the Annex A numbering (e.g., B.1.2.2 guides A.1.2.2) - new in 2025
+- **Annex C**: Mapping to ISO/IEC 29100
+- **Annex D**: Mapping to GDPR
+- **Annex E**: Mapping to ISO/IEC 27018 and ISO/IEC 29151
+- **Annex F**: Correspondence with ISO/IEC 27701:2019 - Table F.1 is the official 2019-to-2025 crosswalk
+
+Clauses 4-10 follow the harmonized structure; Clause 11 is "Further information on annexes".
+
+**Transition deadline for 2019 certified organizations: October 31, 2028**
 
 ### ISO 27701:2019 - Extension Edition (Legacy)
 
 The 2019 edition extended ISO 27001:2013 and ISO 27002:2013 and required ISO 27001
 certification as a prerequisite. Controls were split across Annex A (controller) and
-Annex B (processor). All 2019 certifications must transition to 2025 by October 2028.
+Annex B (processor). All 2019 certifications must transition to 2025 by October 31, 2028; 2019 certificates remain valid through that date.
 
 For detailed transition guidance, read `references/transition-guide.md`.
 
@@ -243,11 +265,11 @@ Implemented | Partially Implemented | Planned | Not Applicable
 | Controller controls | Annex A - 31 controls (7.2.1–7.5.4) | **A.1 - 31 controls** |
 | Processor controls | Annex B - 18 controls (8.2.1–8.5.8) | **A.2 - 18 controls** |
 | Security controls | Inherited via ISO 27001 | **A.3 - 29 standalone** |
-| Implementation guidance | Minimal | **Annex B (new)** |
-| GDPR mapping | Annex D | Updated mapping annex |
+| Implementation guidance | Minimal | **Annex B (new, mirrors Annex A numbering)** |
+| GDPR mapping | Annex D | **Annex D** (plus Annex C: 29100; Annex E: 27018/29151; Annex F Table F.1: 2019 correspondence) |
 | Certification path | Required ISO 27001 first | **Can certify PIMS independently** |
-| New control areas | - | Cloud, IoT, AI processing |
-| Transition deadline | - | **October 2028** |
+| New privacy controls | - | None: 31 controller + 18 processor controls carry over 1:1 (see Annex F Table F.1) |
+| Transition deadline | - | **October 31, 2028** |
 
 ---
 
@@ -297,7 +319,8 @@ whenever they are relevant - do not leave them implied:
 - **ISO 27701:2025** is a standalone standard - ISO 27001 is no longer a prerequisite,
   though integration is fully supported and commonly pursued together.
 - The 2019 edition is still the most widely certified; most existing certifications are
-  under 2019. Transition to 2025 is required by **October 2028**.
+  under 2019. Transition to 2025 is required by **October 31, 2028** - 2019 certificates
+  remain valid through 31 October 2028.
 
 **On scope limitations:**
 - ISO 27701 certification only covers the defined PIMS scope. Processing activities
@@ -322,9 +345,12 @@ global privacy regulations. For detailed mappings, read `references/regulatory-m
 
 ---
 
-## Transition Status - October 2026
+## Transition Status - December 2026
 
-**ISO/IEC 27701:2025** is the current standalone PIMS standard. **Certification bodies are completing their scheme transitions around October 31, 2026** - confirm your CB can audit against the 2025 edition before your next cycle. Organisations certified to 27701:2019 must complete transition by **2028** (sources cite October 1 or 31, 2028 - both agree on the year).
+**ISO/IEC 27701:2025** is the current standalone PIMS standard, and **ISO/IEC 27706:2025** (published the same day) is the standard certification bodies are accredited against (it replaces TS 27006-2). The transition framework rests on an IAF ICTDS working group consensus - there is no numbered IAF resolution, and IAF functions moved to GlobAC in January 2026. Per the UKAS Technical Bulletin (Revision 1, August 18, 2026):
+- CB gap analyses (UKAS form F659) are due **no later than December 2026**
+- Accreditation bodies must transition all accredited CBs by **October 31, 2027** - confirm your CB can audit against the 2025 edition before your next cycle
+- CBs must transition all certified clients by **October 31, 2028**; 2019 certificates remain valid through 31 October 2028
 
 ## Reference Files
 
@@ -334,7 +360,8 @@ Load the appropriate reference file based on the task:
   (A.1 controller, A.2 processor, A.3 shared security) with descriptions and
   common gaps
 - `references/transition-guide.md` - Detailed 2019 → 2025 transition guide:
-  control mapping table, gap analysis approach, transition audit steps
+  full control crosswalk and renumbering pattern, controls that never existed,
+  transition milestones, gap analysis approach, transition audit steps
 - `references/regulatory-mapping.md` - GDPR article-by-article mapping, CCPA,
   LGPD, PIPEDA, and other privacy regulation alignment
 

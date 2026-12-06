@@ -1,0 +1,33 @@
+{
+  "eval_id": 475,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "States CR26 becomes mandatory for everyone January 1, 2027",
+      "passed": true,
+      "evidence": "1 January 2027 | CR26 mandatory"
+    },
+    {
+      "text": "States new Rev5 applications stop being processed June 11, 2027",
+      "passed": true,
+      "evidence": "11 June 2027 | New Rev5 applications no longer accepted"
+    },
+    {
+      "text": "States the machine-readable dates per NTC-0009: semi-structured for Classes A/B/C from January 1, 2027; comprehensive for Class D from May 1, 2027",
+      "passed": true,
+      "evidence": "1 January 2027 ... semi-structured data ... 1 May 2027 | Class D (High) ... comprehensive machine-readable data"
+    },
+    {
+      "text": "Mentions Rev5-to-20x transition paths promised by end of FY27",
+      "passed": true,
+      "evidence": "End of FY27 | Rev5 to 20x transition paths due"
+    },
+    {
+      "text": "Gives decision criteria: authorization progress, agency sponsor commitment, and timeline risk against those dates",
+      "passed": true,
+      "evidence": "Key questions: accepted in-process applicant, class, when 3PAO assessment and AO decision will land"
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

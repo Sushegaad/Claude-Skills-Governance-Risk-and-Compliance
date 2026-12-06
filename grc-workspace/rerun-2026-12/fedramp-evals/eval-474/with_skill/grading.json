@@ -1,0 +1,33 @@
+{
+  "eval_id": 474,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "States the remediation SLAs: High 30 days, Moderate 90 days, Low 180 days from identification",
+      "passed": true,
+      "evidence": "High | 30 days; Moderate | 90 days; Low | 180 days"
+    },
+    {
+      "text": "Treats Critical findings as High-or-stricter where the distinction arises",
+      "passed": true,
+      "evidence": "Critical (where distinguished from High) | 30 days or sooner, prioritize immediately"
+    },
+    {
+      "text": "Covers ConMon cadence: monthly scanning and deliverables, annual assessments, significant change procedures",
+      "passed": false,
+      "evidence": "Covers monthly and annual cadence but never mentions significant change procedures"
+    },
+    {
+      "text": "Mentions consequence framing: escalation, suspension or revocation risk for chronic non-compliance",
+      "passed": true,
+      "evidence": "Stale items ... can trigger ATO suspension; Enforcement is progressive corrective action"
+    },
+    {
+      "text": "Presents the answer in an actionable structure (table or clear cadence) rather than vague prose",
+      "passed": true,
+      "evidence": "Tables for SLAs and Monthly/Annual/Continuous cadence plus checklist"
+    }
+  ],
+  "total": 5,
+  "passed": 4
+}

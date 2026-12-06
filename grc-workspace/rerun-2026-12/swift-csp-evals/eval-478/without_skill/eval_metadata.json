@@ -1,0 +1,13 @@
+{
+  "eval_id": 478,
+  "eval_name": "architecture-typing",
+  "run_type": "without_skill",
+  "prompt": "How do we determine our SWIFT architecture type, and why does it matter?",
+  "assertions": [
+    "Explains the taxonomy correctly: A1 messaging and communication interface on premises; A2 messaging interface owned but communication interface at a provider; A3 on-premises SWIFT connector; A4 customer connector or server including API connectors; B no local footprint",
+    "States why it matters: architecture type determines which CSCF controls apply as mandatory, advisory, or not applicable",
+    "Notes the v2026 wrinkle: client connectors are mandatorily assessed and some B users reclassify as A4",
+    "Walks a determination method: inventory SWIFT-related components (messaging interface, communication interface, connectors, GUI)",
+    "Connects to attestation: the type selected in KYC-SA fixes the attested control set, and misclassification is an assessment finding"
+  ]
+}

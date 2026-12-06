@@ -1,0 +1,18 @@
+Which path to take depends on your timeline, but my recommendation for a new SaaS aiming at Moderate-level federal customers in December 2026 is to look first at FedRAMP 20x, with Rev5 as the fallback.
+
+Context (with some uncertainty because this has been changing quickly). FedRAMP launched 20x in 2025 with Phase One focused on Low, a Phase Two pilot for Moderate through 2025 to 2026, and a plan to open Moderate and High more broadly afterwards. It also reformed the Rev5 process, ending the old JAB P-ATO model and moving to agency authorisations and a FedRAMP-issued authorisation route, and added "Rev5 balance improvement" pilots. By late 2026, 20x Moderate authorisations were being issued or ramping, with a broader opening expected. Verify current status at fedramp.gov since the dates are hard for me to pin.
+
+Options:
+1. FedRAMP 20x Moderate. It is built around Key Security Indicators, automated and machine-readable validation, and cloud-native architecture. It suits a modern SaaS built on a major IaaS with good telemetry and infrastructure as code. It generally requires a 3PAO assessment of KSIs, and can be faster and cheaper than Rev5. Risk: still new, with changing rules and uncertain agency acceptance.
+2. Rev5 Moderate (agency authorisation). It requires an SSP against the 323-ish Moderate controls in the Rev5 baseline (the FedRAMP Rev5 Moderate baseline had about 323 controls), a 3PAO assessment (SAP and SAR), POA&M, and an agency sponsor who issues the ATO. It is proven and widely understood by agencies, but slower (often 12 to 18 months) and paper heavy.
+3. Agency-specific ATO without FedRAMP. Not appropriate for cloud services handling federal data, since FedRAMP is required by the FedRAMP Authorization Act and OMB policy.
+
+Recommended steps:
+- Confirm the FIPS 199 category and that a Moderate rating is correct. Consider whether you qualify for Low or LI-SaaS.
+- Define your authorisation boundary tightly, using FedRAMP-authorised IaaS or PaaS.
+- Secure a sponsor or customer demand, or confirm the 20x process for a sponsor-free path.
+- Complete a readiness or gap assessment with a 3PAO.
+- Start with FIPS-validated cryptography, FedRAMP-compliant logging, vulnerability management, and continuous monitoring processes.
+- Build the package in OSCAL from the beginning to be ready for either route.
+
+Whichever you choose, check with the FedRAMP PMO about current intake and capacity.

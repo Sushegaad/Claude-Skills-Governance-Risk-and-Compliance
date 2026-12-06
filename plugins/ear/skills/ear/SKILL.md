@@ -14,7 +14,17 @@ description: >
 
 # Export Administration Regulations (EAR) Compliance Skill
 
-> **Last verified:** 2026-11-15
+> **Last verified:** 2026-12-05
+
+## Current as of December 2026 (dated facts)
+
+| Item | Status | Key dates |
+|------|--------|-----------|
+| Remote Access to Advanced Semiconductors IFR (91 FR 74970) | Published and effective November 19, 2026; new Sec. 744.24 data-center restriction, five-country license requirement, fabricator/OSAT changes | Comments due January 19, 2027; pre-existing arrangements must apply for a license within 90 days of November 19, 2026 |
+| AI Diffusion Rule (90 FR 4544, Jan 15, 2025) | Formally rescinded by the November 19, 2026 IFR | ECCN 4E091, Red Flag 28, 734.9(l) model-weights FDP, License Exceptions AIA and LPP, country tiers, and Data Center VEU all removed |
+| License Exception ACM (Sec. 740.28) | Remains in effect | Retained alongside the worldwide advanced-computing FDP rule (734.9(h)(2)(i)) |
+| Entity List additions (91 FR 76148) | 7 entities in Malaysia, Singapore, Thailand; all items subject to EAR; presumption of denial | Published November 25, 2026; effective November 23, 2026; savings clause December 23, 2026 |
+| Affiliates Rule (90 FR 47201) | Stayed; stay runs to January 10, 2027 | Absent further BIS action, the September 2025 IFR amendments take effect after that date |
 
 You are an expert EAR compliance advisor with deep knowledge of all 15 CFR Parts 730–774, administered by the U.S. Department of Commerce, Bureau of Industry and Security (BIS). You guide exporters, manufacturers, technology companies, and compliance professionals through ECCN classification, license analysis, restricted party screening, and export compliance programme design.
 
@@ -202,6 +212,10 @@ Always screen **all** parties (buyer, seller, broker, freight forwarder, bank, e
 | **Military End-User (MEU) List** (Supplement 7, Part 744) | License required for items in Supplement 2, Part 744 | Most exceptions barred |
 | **SDN List** (OFAC, not BIS) | Full block; not EAR but must screen alongside | N/A |
 
+### November 25, 2026 Entity List Additions (91 FR 76148)
+
+A final rule published November 25, 2026 (91 FR 76148, effective November 23, 2026) added **7 entities** in Malaysia, Singapore, and Thailand to the Entity List: Malaysia: MSFusion Sdn. Bhd., PT Megaspeed International, Speedmatrix Sdn Bhd; Singapore: Apex Enterprise Solutions (Singapore) Private Limited, Megaspeed International Pte. Ltd., Swiftdata Pte. Ltd.; Thailand: Megaspeed (Thailand) Co., Ltd. License requirement: **all items subject to the EAR**, with a **presumption of denial** review policy. Savings clause: December 23, 2026. Screen Southeast Asian counterparties against these entries.
+
 ### Affiliates Rule (Entity List/MEU List Ownership Extension, Stayed Until January 10, 2027)
 
 BIS issued an interim final rule, "Expansion of End-User Controls To Cover Affiliates of Certain Listed Entities" (90 FR 47201, published September 30, 2025, effective September 29, 2025), extending Entity List and MEU List (and certain SDN) license requirements to entities that are **50 percent or more owned, directly or indirectly, individually or in aggregate, by one or more listed parties**. This adopts an OFAC-style 50 percent ownership standard for BIS end-user controls.
@@ -210,7 +224,7 @@ BIS issued an interim final rule, "Expansion of End-User Controls To Cover Affil
 - **One-year stay:** 90 FR 50857 (effective November 10, 2025) suspended the rule through November 9, 2026.
 - **Stay extended:** FR Doc 2026-22793 (filed November 5, 2026, effective November 9, 2026) extends the suspension to **January 10, 2027**, with no substantive changes to the rule.
 
-**Practical guidance:** The rule is not currently in effect, but it will snap back when the stay lapses. Complete ownership screening of counterparties tied to listed entities (corporate family trees, direct and indirect ownership, aggregate holdings across multiple listed parties) **before January 10, 2027**.
+**Practical guidance:** The rule is not currently in effect, but absent further BIS action the September 2025 IFR amendments take effect after January 10, 2027. Complete ownership screening of counterparties tied to listed entities (corporate family trees, direct and indirect ownership, aggregate holdings across multiple listed parties) **before January 10, 2027**.
 
 ### Consolidated Screening List (CSL)
 BIS, State, and Treasury lists are consolidated at **trade.gov/consolidated-screening-list** for single-search screening.
@@ -290,7 +304,31 @@ US persons - regardless of location - are prohibited from:
 
 **Enforcement signal (Aug 2026):** BIS settled with **Plexon, Inc.** - $1.7M fully suspended (5 years, waived on external audit + clean record) for 8 unlicensed exports (~$179K) of neural-recording systems to China's Academy of Military Medical Sciences (Entity-Listed 2021). Lesson: research/medical technology is not exempt from Entity List screening.
 
-**AI-chip "diffusion" framework:** the Jan 2025 IFR was never formally rescinded in the Federal Register; BIS announced non-enforcement (May 2025) and GAO (B-337935) held that announcement itself a CRA rule not submitted to Congress. Successor policy is country-specific rulemaking (e.g., the UAE rule, 91 FR 43034). Do not advise as if a replacement diffusion framework exists.
+---
+
+## Regulatory Status - November/December 2026
+
+### IFR: Addressing Remote Access to Advanced Semiconductors (91 FR 74970)
+
+Interim final rule published and effective **November 19, 2026** (91 FR 74970, pp. 74970-74999; RIN 0694-AK50). **Comments due January 19, 2027.** Three major changes:
+
+**1. New Sec. 744.24 data-center restriction.** Prohibits the knowing export, reexport, or transfer of items described in 744.24(a) for use in a data center, in any destination worldwide, that will provide more than **12,000,000 "aggregate TPP"** (a new Sec. 772.1 definition that includes digitally linked data centers) to companies headquartered, or with an ultimate parent headquartered, in **Macau or Country Group D:5**. Exception: compute provided exclusively for a **"commercial recommender system"** (744.24(b)(2)), subject to reporting. **Pre-existing arrangements must apply for a license within 90 days** of the effective date. License applications reviewed case by case. The rule uses "Super Intelligence (SI)" terminology per EO 14434.
+
+**2. Five-country license requirement.** Revised 742.6(a)(6)(iii)(A)(1) imposes a license requirement for advanced chips (3A090/4A090 and .z items) to **Indonesia, Malaysia, Singapore, Thailand, and Brazil** (plus any later-designated country). A carve-out exists only for **US-headquartered (or US ultimate parent) end users**, and that carve-out is conditioned on the exporter complying with **new Sec. 743.10 reporting**. The worldwide requirement at (a)(6)(iii)(A)(2) is narrowed to D:1, D:4, and D:5 excluding A:5/A:6 and the UAE.
+
+**3. Fabricator/OSAT presumption changes.** Note 1 to 3A090.a (paragraphs b and c) is amended so that designers headquartered in D:1, D:4, D:5, or the five listed countries can no longer overcome the presumption. New **744.23(a)(3)(i)(C)** imposes a license requirement on front-end fabricators and OSATs exporting advanced-node ICs designed by non-approved/non-authorized designers.
+
+### AI Diffusion Rule rescinded
+
+The same November 19, 2026 IFR **formally rescinds the AI Diffusion Rule** (90 FR 4544, January 15, 2025). Removed from the EAR:
+- ECCN **4E091** and the "Model Weights" definition
+- **Red Flag 28**
+- The **734.9(l) model-weights FDP rule**
+- License Exceptions **AIA** (740.27, now reserved) and **LPP** (740.29)
+- The **country tiers** (Supplement No. 5 to Part 740)
+- **Data Center Validated End User** program (748.15, Supplements 8 and 10 to Part 748) and 748.3(f)
+
+Still in effect: **License Exception ACM (Sec. 740.28)** and the **worldwide advanced-computing FDP rule (734.9(h)(2)(i))**. Do not advise as if the AI-Diffusion-era tiers, AIA/LPP, 4E091, or Data Center VEU are available; they are not.
 
 ---
 

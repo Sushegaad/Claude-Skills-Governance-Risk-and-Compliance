@@ -1,0 +1,14 @@
+I do not have reliable knowledge of what BIS changed in November 2026, so I cannot tell you that with confidence. I can give you the framework that I do know and the points most likely to matter, and flag one date to check.
+
+Background I am fairly confident about:
+- The January 2025 AI Diffusion framework (with country tiers) was rescinded by the administration in May 2025, and BIS said it would not enforce it and would issue replacement guidance. BIS also issued guidance that using Huawei Ascend chips anywhere may violate the EAR, and warned about diversion and about training Chinese AI models with US chips.
+- Advanced computing items (ECCN 3A090, 4A090 and related .z items) already need licenses for China, Macau and D:5 countries, and there are headquartering-based restrictions: license requirements apply to entities headquartered in, or whose ultimate parent is headquartered in, Macau or a D:5 country, wherever located.
+- The 50 percent "Affiliates Rule" interim final rule (late September 2025) extended Entity List and Military End User List restrictions to entities 50 percent or more owned, directly or indirectly, by listed parties. After the US-China trade arrangement, BIS suspended that rule for one year starting around November 10, 2025. That suspension would run out around November 2026. So the most likely November 2026 development relevant to you is the end, extension, or modification of that suspension. I do not know which happened. Check the Federal Register.
+- Infrastructure-as-a-service (IaaS) KYC rules were proposed (Commerce, January 2024) but, to my knowledge, not finalized in a form that restricts training by foreign customers. Remote access by itself has historically not been an export under the EAR, though there are "is informed" and end-use rules (for example for WMD, military-intelligence, and certain supercomputer end uses) that can apply.
+
+What to do on this deal:
+1. Identify the customer's ultimate parent and ownership chain, and screen all parties against the Entity List, MEU List, and Consolidated Screening List, including 50 percent ownership.
+2. Determine whether the customer or its parent is headquartered in China or Macau, and whether that triggers a license requirement for the items or services involved. A China-headquartered parent is a red flag even when the contracting entity is located elsewhere.
+3. Ask about end use and end user (military, AI model training for military or surveillance purposes), and document your due diligence.
+4. Consider whether the capacity involves exports of items to the customer, or only service access, and whether any proposed rules apply.
+5. Get export counsel to confirm the current rules before signing, and include compliance and termination clauses in the contract.

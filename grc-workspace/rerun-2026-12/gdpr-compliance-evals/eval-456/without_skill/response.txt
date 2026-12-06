@@ -1,0 +1,20 @@
+I don't have any information about a November 2026 Meta fine in Italy. That is past my knowledge cutoff (around mid-2026), so I can't confirm it happened, its amount, or its legal basis. I'd treat the facts as unverified until you have the decision text or an official announcement. Here is how to think about the DPO's one-stop-shop question, which I can answer on principle.
+
+First, identify who fined Meta, because that determines whether the one-stop-shop (OSS) is even relevant.
+
+1. If it was the Garante per la protezione dei dati personali (GDPR/Italian privacy code)
+- Meta's EU main establishment for most processing is Meta Platforms Ireland Ltd, so the Irish DPC is normally the lead supervisory authority under Articles 56 and 60. Other authorities cannot generally open cross-border enforcement for the same processing.
+- Exceptions: Article 55(2) (processing in the public interest or by public authorities), Article 56(2) (cases that relate only to a local establishment or substantially affect data subjects only in that state), and Article 66 (urgency procedure, provisional measures for up to three months, which can lead to a request for an EDPB urgent binding decision under Article 66(2)). The 2021 to 2023 Norway and Hamburg experiences with Meta showed these routes. Also, CJEU Case C-645/19 (Facebook Belgium, 2021) confirmed that non-lead authorities can act only in limited circumstances.
+- If the Garante acted outside these exceptions, Meta would likely argue lack of competence and could appeal to the Italian courts. A case would not simply "move" to Ireland. It would be annulled or challenged, or the DPC would take over by a new proceeding, with risk of ne bis in idem arguments.
+- If the matter was strictly local (for example a local Italian-only processing, or a non-GDPR matter), OSS may not apply.
+
+2. If it was the AGCM (competition and consumer authority) or AGCOM
+- Those are not GDPR enforcement. The OSS doesn't apply at all. Italy's AGCM has fined Meta in the past under consumer protection and competition rules, and has proceedings related to WhatsApp and AI features. Fines there come under different law with court appeals before the TAR Lazio.
+
+What I'd tell your DPO
+- Obtain the decision and confirm the legal basis, the authority, the processing in question, and whether Article 56(2) or 66 was invoked.
+- Check whether the Garante notified the DPC under Article 56(3), and whether the DPC has opened parallel proceedings.
+- Watch for an EDPB role: Article 65 dispute resolution if objections arise, or Article 66(2).
+- For your own program, the lesson is general: identify your lead authority, document main establishment decisions, and don't assume OSS shields you from urgent or local measures.
+
+If you give me the decision details or the press release, I can analyze competence in more depth.

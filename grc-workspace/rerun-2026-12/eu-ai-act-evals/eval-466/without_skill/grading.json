@@ -1,0 +1,33 @@
+{
+  "eval_id": 466,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "States Article 5(1)(ba): AI systems generating or manipulating non-consensual intimate imagery of identifiable persons are prohibited as of December 2, 2026",
+      "passed": false,
+      "evidence": "Describes NCII ban on Dec 2 but never cites Article 5(1)(ba)"
+    },
+    {
+      "text": "States Article 5(1)(bb): AI generation of child sexual abuse material (by reference to Directive 2011/93/EU definitions) is prohibited",
+      "passed": false,
+      "evidence": "CSAM mentioned only generally; no Art. 5(1)(bb) or Directive 2011/93/EU"
+    },
+    {
+      "text": "Attributes the new prohibitions to Regulation (EU) 2026/1744 (the Digital Omnibus on AI) amending the AI Act",
+      "passed": false,
+      "evidence": "Names Digital Omnibus but not Reg. 2026/1744; says it can't confirm final text"
+    },
+    {
+      "text": "Also flags the other December 2 milestone: the Article 50(2) synthetic-content marking deadline for systems placed on the market before August 2, 2026 (Article 111(4))",
+      "passed": false,
+      "evidence": "Mentions an Art. 50 grace period only vaguely; no Dec 2 date or Art. 111(4)"
+    },
+    {
+      "text": "Mentions the Commission's consultation on the prohibited-practices guidelines addendum (open until January 8, 2027) or otherwise directs to official guidance",
+      "passed": true,
+      "evidence": "Check the Official Journal version ... legal review of the final text and any Commission guidelines"
+    }
+  ],
+  "total": 5,
+  "passed": 1
+}

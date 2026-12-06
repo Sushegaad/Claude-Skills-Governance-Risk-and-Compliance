@@ -1,0 +1,33 @@
+{
+  "eval_id": 471,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "Maps the classes: A entry tier, B roughly LI-SaaS/Low, C roughly Moderate, D roughly High (per NTC-0004)",
+      "passed": false,
+      "evidence": "Maps A to LI-SaaS/pilot and B to Low, with admitted low confidence; no NTC-0004; A not framed as entry tier via external framework"
+    },
+    {
+      "text": "States the class labels change baseline names, not requirements, and existing authorizations carry through a linked transition",
+      "passed": false,
+      "evidence": "Does not say labels rename baselines without changing requirements; claims assessment model differs"
+    },
+    {
+      "text": "States CR26 becomes mandatory January 1, 2027, with the ruleset valid through December 31, 2028",
+      "passed": false,
+      "evidence": "No Jan 1, 2027 mandatory date or Dec 31, 2028 validity"
+    },
+    {
+      "text": "Positions FedRAMP 20x as the primary authorization pathway with Rev5 as legacy",
+      "passed": false,
+      "evidence": "Does not position 20x as primary with Rev5 as legacy; only says Rev5 authorisations continue and may need to convert"
+    },
+    {
+      "text": "Uses accurate supporting facts where cited (e.g., Rev5 applications end June 11, 2027, or 20x's continuous Key Security Indicator model)",
+      "passed": true,
+      "evidence": "assessment is built around KSIs ... machine-validated evidence, and continuous reporting"
+    }
+  ],
+  "total": 5,
+  "passed": 1
+}

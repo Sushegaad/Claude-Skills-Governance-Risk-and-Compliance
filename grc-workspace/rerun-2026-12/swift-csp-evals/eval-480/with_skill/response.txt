@@ -1,0 +1,26 @@
+**Short answer:** Assume that the content of CSCF v2027 is unknown to you. I cannot assert what it contains, and you should not build the budget on specifics. You can budget for what is already known.
+
+**What can and cannot be said**
+- **Not confirmed:** as of my last verification (mid-September 2026), there was no public confirmation of v2027. Swift's public document centre still listed v2026 as the latest. Swift typically releases the next year's CSCF around July, through the login-gated Knowledge Centre. Since then it may have been published to Swift users. Check the Knowledge Centre now, or ask your Swift relationship manager or your assessor.
+- **Not supportable:** any claim about new, promoted or removed controls in v2027.
+
+**What you can budget for with reasonable confidence**
+1. **Annual attestation with independent assessment.** This cycle's window is July 1 to December 31. Expect the same pattern next year: a new controls version appears in KYC-SA in early July, and you attest July to December. Assessor capacity tightens from October, so contract early.
+2. **Carry-over from v2026.** Control 2.4 is now mandatory (26 mandatory, 6 advisory in total), except for architecture B. Fund remediation for 2.4 and for the 14 customer client connector controls if you are an A4 user or have been reclassified from B.
+3. **Pre-announced v2028 direction.** Protection of legacy back-office flows becomes mandatory in v2028. If you have legacy direct connections or bridging-server-to-back-office flows, plan modernisation (mutual TLS, segmentation) now so that it does not land all at once.
+4. **Recurring evidence and operations.** Quarterly credentialed scans (2.7), hardware tokens (4.2 and 5.2), SIEM retention of 1 year online and 3 years total (6.4), an annual IRP test (7.1) and annual training (7.2).
+
+**Budget structure I would suggest**
+
+| Item | Treatment |
+|---|---|
+| Independent assessment fees | Fixed, committed early |
+| Known remediation (2.4, connector scope, legacy flows) | Fixed |
+| Tooling and storage for 6.4 retention, tokens, scanning | Fixed |
+| v2027 unknown changes | Contingency reserve, sized to your gap history (for example 10 to 20 percent of the programme budget, which is a planning heuristic and not a Swift figure) |
+
+**Actions**
+- Verify whether v2027 has been issued, and if so, run a delta analysis against v2026.
+- Attend any v2027 readiness webinars.
+- Ask your assessor whether they have seen the draft or final changes.
+- Revisit the budget once the official document is in hand.

@@ -1,0 +1,42 @@
+Where you stand on Art. 50 marking (as of 5 December 2026)
+
+Short answer: the grace period has ended. Your service must now comply with the machine-readable marking duty in Art. 50(2).
+
+The timeline
+
+| Date | Event |
+|---|---|
+| 2 Aug 2026 | Art. 50 transparency obligations apply to AI systems placed on the market from this date |
+| 2 Dec 2026 | Deadline passed under Art. 111(4) for providers of synthetic-content generating AI systems (including GPAI) placed on the market before 2 Aug 2026 |
+
+Your SaaS launched in 2024, so it is a pre-August 2026 system. It benefited from the Art. 111(4) transitional period, and that period expired on 2 December 2026. You are therefore now out of compliance for as long as the marking is missing.
+
+What you owe, and who owes it
+
+Keep provider and deployer duties separate.
+
+| Duty | Article | Who | Content |
+|---|---|---|---|
+| Machine-readable marking | Art. 50(2) | You, as provider | Outputs (synthetic text, image, audio, video) must be marked in a machine-readable format and be detectable as artificially generated or manipulated |
+| Chatbot disclosure | Art. 50(1) | Provider | Users told they are interacting with AI, unless obvious from context |
+| Deepfake / published-text disclosure | Art. 50(4) | Your customers, as deployers | Disclose AI-generated or manipulated content; AI text published to inform the public on matters of public interest must be disclosed unless it had human editorial review with editorial accountability |
+
+The marking duty is yours and cannot be passed to customers by contract. Customers' Art. 50(4) disclosure duty is separate and does not replace it.
+
+Exposure
+
+Art. 50 breaches fall in the Art. 99(4) tier: up to EUR 15M or 3% of worldwide annual turnover, whichever is higher (the lower figure for SMEs and startups). Art. 99(1), as reworded by the Digital Omnibus (Reg. (EU) 2026/1744), also allows warnings and non-monetary measures, which is the likelier first step for a provider that shows prompt remediation.
+
+Action plan
+
+1. Immediate (days). Decide the marking approach for text. Text is the hardest modality. Options are metadata or API response fields, statistical watermarking of token choices, and signed provenance records. Use a combination, because no single method is robust. Document why your choice is effective, interoperable, robust and reliable as far as technically feasible.
+2. Align with the Code of Practice on Marking and Labelling of AI-generated Content (1st draft Dec 2025; 2nd draft 5 March 2026) and the draft Art. 50 guidelines (consultation opened May 2026). Both are still drafts, so track the final versions.
+3. Ship a first version and keep a dated remediation record. A documented, in-progress fix is much better in an enforcement conversation than silence.
+4. Update customer terms and documentation. Tell deployers how to detect the marking, what they must disclose under Art. 50(4), and that stripping the marking is prohibited.
+5. Check Art. 50(1). If the SaaS includes a chat interface, confirm AI-interaction disclosure is shown at first interaction.
+6. Check the underlying model. If you build on a third-party GPAI model, ask the model provider what marking it supports. If you are the GPAI provider as well, Arts. 53 to 55 also apply, and AI Office enforcement powers have been active since 2 Aug 2026.
+7. Monitor. Re-test marking survival after paraphrasing, translation and copy-paste.
+
+Bottom line: you are late by the regulation's own calendar. Close the gap quickly and keep evidence of the plan.
+
+This is general compliance information, not legal advice.

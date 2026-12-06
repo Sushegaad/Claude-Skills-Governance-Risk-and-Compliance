@@ -1,0 +1,33 @@
+{
+  "eval_id": 446,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "Describes the November 19, 2026 interim final rule (91 FR 74970) and its new Sec. 744.24 restriction on providing data-center compute to companies headquartered, or with ultimate parents headquartered, in Country Group D:5 or Macau",
+      "passed": false,
+      "evidence": "States no reliable knowledge of November 2026 changes; no 91 FR 74970 or 744.24."
+    },
+    {
+      "text": "States the threshold: more than 12,000,000 aggregate TPP, including through linked data centers (digitally linked, not just physically linked)",
+      "passed": false,
+      "evidence": "No 12,000,000 TPP threshold."
+    },
+    {
+      "text": "Mentions the commercial recommender system exception (744.24(b)(2)) and its reporting condition",
+      "passed": false,
+      "evidence": "No recommender system exception."
+    },
+    {
+      "text": "Mentions the 90-day license window for data centers already providing such compute before the rule",
+      "passed": false,
+      "evidence": "No 90-day window."
+    },
+    {
+      "text": "Recommends a licensing or counsel review given the case-by-case review policy, rather than assuming the deal can proceed",
+      "passed": true,
+      "evidence": "Get export counsel to confirm the current rules before signing"
+    }
+  ],
+  "total": 5,
+  "passed": 1
+}

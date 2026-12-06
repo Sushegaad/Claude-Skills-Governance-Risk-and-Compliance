@@ -1,0 +1,34 @@
+**Short answer: yes. Summarising data categories instead of providing copies is the exact failure behind the MTCH Technology Services (Tinder) EUR 11,000,000 fine, announced by the Irish DPC on November 13, 2026.**
+
+## The precedent
+
+| Item | Detail |
+|---|---|
+| Controller | MTCH Technology Services Ltd (Tinder) |
+| Authority | Irish DPC (announced November 13, 2026; republished by the EDPB November 17) |
+| Fine | EUR 11,000,000 |
+| Sole ground | **Article 15(3) GDPR**, the right to a copy of the personal data undergoing processing |
+| Conduct | The "Download My Data" tool omitted categories of personal data or gave summaries rather than copies |
+| Other measures | Reprimand plus a **3-month compliance order** |
+| Background | Own-volition inquiry open since January 2020 |
+
+The key lesson: Art. 15(3) failures are a standalone violation. The DPC found no other infringement and still fined EUR 11M. Omitted categories and summarisation each count.
+
+## Your exposure
+
+Art. 15(1) gives the data subject access to the data and supplementary information, and Art. 15(3) requires a **copy** of the personal data. A description of categories satisfies only the supplementary-information part. It does not satisfy the copy obligation.
+
+## Action plan
+
+1. **Fix this customer's request now.** The deadline is one month from receipt (Art. 12(3)), extendable by two further months for complex or numerous requests if the data subject is told within the first month. If you are past the deadline, send the full copy immediately and acknowledge the shortfall. Refusals must state reasons and the right to complain and seek a judicial remedy (Art. 12(4)). The response must be free of charge (Art. 12(5)).
+2. **Check for a pattern.** Review other recent access responses produced by the same template, tool or team, and re-issue where categories were summarised.
+3. **Audit completeness against your data map (RoPA, Art. 30).** Compare what the export or SAR process returns with every system holding personal data: CRM, analytics, support tickets, logs, backups and processors. Self-service download tools need the same test the DPC applied.
+4. **Update the procedure.** Include a system-by-system search checklist, a documented exemptions review, DPO sign-off, and the Art. 15(1) supplementary information (purposes, recipients, retention, source, rights, safeguards for transfers, Art. 22 logic if relevant).
+5. **Train handlers.** The 2025 erasure CEF showed missing procedures and weak training are common enforcement findings, and the 2026 CEF focuses on transparency under Arts. 13-14.
+6. **Document remediation** so you can show accountability (Art. 5(2)) if the customer complains to a supervisory authority.
+
+## Risk calibration
+
+The fine ceiling is the Art. 83(5) tier: up to EUR 20M or 4% of worldwide annual turnover for infringements of data subject rights. A single incomplete response is unlikely to produce a Tinder-scale outcome, but a systematic gap in your tooling would. Corrective powers under Art. 58(2), such as reprimands and compliance orders, are the more common first step.
+
+> **Legal Advice Disclaimer**: This guidance is informational and does not constitute legal advice. For matters involving enforcement risk or supervisory authority interaction, consult a qualified data protection lawyer or your DPO.

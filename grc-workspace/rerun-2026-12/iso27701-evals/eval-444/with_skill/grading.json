@@ -1,0 +1,33 @@
+{
+  "eval_id": 444,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "States 2019 certificates are valid through October 31, 2028 (all certified clients transitioned by then)",
+      "passed": true,
+      "evidence": "2019 certificates remain valid through 31 October 2028"
+    },
+    {
+      "text": "States accreditation bodies transition accredited certification bodies by October 31, 2027",
+      "passed": true,
+      "evidence": "Accreditation bodies must have transitioned all accredited CBs | 31 October 2027"
+    },
+    {
+      "text": "Mentions the near-term signal: CB transition gap analyses due to UKAS no later than December 2026",
+      "passed": true,
+      "evidence": "December 2026 (no later than) | CB gap analyses (UKAS form F659) due"
+    },
+    {
+      "text": "Recommends scheduling the transition audit with the certification body during 2027 (or at a surveillance/recertification audit)",
+      "passed": false,
+      "evidence": "Plan places the transition audit at months 18 to 24 and does not recommend scheduling it in 2027."
+    },
+    {
+      "text": "Does not invent a numbered IAF resolution; attributes the timeline to accreditation bodies or the IAF ICTDS working group consensus",
+      "passed": true,
+      "evidence": "There is no numbered IAF resolution, so avoid citing one."
+    }
+  ],
+  "total": 5,
+  "passed": 4
+}

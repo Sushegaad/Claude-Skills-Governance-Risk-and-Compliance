@@ -1,0 +1,33 @@
+{
+  "eval_id": 464,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "Identifies the pattern: opt-out preference signal failures are the common thread (FedEx, Hertz, Polaris)",
+      "passed": true,
+      "evidence": "opt-out preference signals (GPC) ... FedEx, Hertz ... pending NPRM"
+    },
+    {
+      "text": "Describes the injunctive terms trend: quarterly tracker inventories, pre-deployment review of new trackers, and quarterly opt-out testing (Hertz: staging and production, across browsers and platforms)",
+      "passed": true,
+      "evidence": "quarterly tracker inventory with pre-deployment review; quarterly opt-out and request-method testing; Testing across staging and production"
+    },
+    {
+      "text": "Mentions the cross-state coordination signal: the Polaris joint action with the Minnesota AG ($150,000 Assurance of Discontinuance under Minnesota's law)",
+      "passed": true,
+      "evidence": "Joint with the Minnesota AG, plus $150,000 Minnesota Assurance of Discontinuance"
+    },
+    {
+      "text": "Mentions the Filson order: stop device-based sales/shares to adtech within 30 days plus a $217,987 fine, showing stop-processing orders are in play",
+      "passed": true,
+      "evidence": "Filson | $217,987 plus order | Stop device-based sales or shares to adtech within 30 days"
+    },
+    {
+      "text": "Recommends concrete checks: tracker inventory, opt-out signal testing, and aligning public no-sale statements with actual adtech data flows",
+      "passed": true,
+      "evidence": "Reconcile the privacy policy with a live tag and SDK scan ... tracker inventory, GPC test"
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

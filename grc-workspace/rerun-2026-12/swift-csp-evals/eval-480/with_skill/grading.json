@@ -1,0 +1,33 @@
+{
+  "eval_id": 480,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "Anchors planning on verifiable facts: the 2026 cycle closes December 31, 2026 against v2026 (26 mandatory, 6 advisory), and the new version applies to the 2027 attestation window",
+      "passed": true,
+      "evidence": "This cycle's window is July 1 to December 31 ... 26 mandatory, 6 advisory ... new controls version appears in KYC-SA in early July"
+    },
+    {
+      "text": "Is honest about sourcing: the CSCF sits behind the swift.com Knowledge Centre login, so version specifics should be verified there rather than asserted",
+      "passed": true,
+      "evidence": "Swift typically releases the next year's CSCF ... through the login-gated Knowledge Centre"
+    },
+    {
+      "text": "Does not fabricate v2027 control changes or counts it cannot source",
+      "passed": true,
+      "evidence": "Not supportable: any claim about new, promoted or removed controls in v2027"
+    },
+    {
+      "text": "Flags the pre-announced v2028 back-office flow change as a known forward item to budget for",
+      "passed": true,
+      "evidence": "Pre-announced v2028 direction. Protection of legacy back-office flows becomes mandatory in v2028"
+    },
+    {
+      "text": "Advises practical planning: independent assessment scheduling, assessor budget, and monitoring SWIFT's CSP communications for the new version's changes",
+      "passed": true,
+      "evidence": "Independent assessment fees ... Assessor capacity tightens from October ... Ask your assessor"
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

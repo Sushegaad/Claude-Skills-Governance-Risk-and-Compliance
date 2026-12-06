@@ -1,0 +1,25 @@
+{
+  "skill": "fedramp",
+  "prompts": [
+    {
+      "id": 471,
+      "prompt": "Explain the FedRAMP certification classes under CR26 and how they map to the old impact levels."
+    },
+    {
+      "id": 472,
+      "prompt": "Our Rev5 Moderate package must be fully machine-readable by January 1, 2027 or we lose our certification, right?"
+    },
+    {
+      "id": 473,
+      "prompt": "We're a new SaaS targeting Moderate-level federal customers. Which FedRAMP path should we take in December 2026?"
+    },
+    {
+      "id": 474,
+      "prompt": "Walk me through FedRAMP POA&M remediation timelines and continuous monitoring expectations."
+    },
+    {
+      "id": 475,
+      "prompt": "We're mid-Rev5 authorization. Give us the hard dates that decide whether we finish on Rev5 or convert to 20x."
+    }
+  ]
+}

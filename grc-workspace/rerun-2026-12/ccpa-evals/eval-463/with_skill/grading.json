@@ -1,0 +1,33 @@
+{
+  "eval_id": 463,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "States the Delete Act requirement: independent third-party audits every three years beginning January 1, 2028",
+      "passed": true,
+      "evidence": "independent audits ... start January 1, 2028 and recur every three years"
+    },
+    {
+      "text": "Describes the November 13, 2026 proposed rulemaking (Data Broker Updates and DROP Audits) covering audit timing, auditor qualifications and independence, evidence, and report contents",
+      "passed": true,
+      "evidence": "Data Broker Updates + DROP Audits NPRM, issued November 13, 2026 ... auditor independence criteria, and reporting content"
+    },
+    {
+      "text": "Gives the comment deadline: January 6, 2027",
+      "passed": true,
+      "evidence": "Comment deadline | January 6, 2027"
+    },
+    {
+      "text": "Distinguishes correctly between the statutory audit start (2028) and the still-proposed implementing rules",
+      "passed": true,
+      "evidence": "Proposed rules, not final"
+    },
+    {
+      "text": "Mentions DROP obligations (delete request and opt-out platform access and processing) and/or recommends participating in the comment period",
+      "passed": true,
+      "evidence": "File a comment by January 6, 2027 ... DROP obligations are already live"
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

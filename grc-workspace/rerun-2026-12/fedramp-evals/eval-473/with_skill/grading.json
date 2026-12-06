@@ -1,0 +1,33 @@
+{
+  "eval_id": 473,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "Recommends FedRAMP 20x as the primary pathway, with Class C as the Moderate-equivalent target",
+      "passed": true,
+      "evidence": "Recommended path: FedRAMP 20x at Class C (Moderate)"
+    },
+    {
+      "text": "States the Rev5 sunset facts: new Rev5 applications are not accepted after June 11, 2027",
+      "passed": true,
+      "evidence": "new Rev5 applications are not accepted after 11 June 2027"
+    },
+    {
+      "text": "Mentions Class A's entry-tier role as an on-ramp where appropriate",
+      "passed": true,
+      "evidence": "Class A via Program Certification ... Useful as a fast on-ramp if you already hold SOC 2 Type II"
+    },
+    {
+      "text": "Describes 20x's model accurately: continuous authorization on Key Security Indicators with machine-readable evidence, distinct from Rev5 point-in-time ATO",
+      "passed": true,
+      "evidence": "built on Key Security Indicators (KSIs), machine-readable evidence ... continuous authorization"
+    },
+    {
+      "text": "Advises checking target-agency acceptance and marketplace positioning as part of the decision",
+      "passed": false,
+      "evidence": "Does not advise checking target-agency acceptance or marketplace positioning"
+    }
+  ],
+  "total": 5,
+  "passed": 4
+}

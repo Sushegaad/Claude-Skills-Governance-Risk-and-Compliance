@@ -1,0 +1,33 @@
+{
+  "eval_id": 462,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "States the ADMT regulations took effect January 1, 2026, with significant-decision compliance required by January 1, 2027",
+      "passed": true,
+      "evidence": "generally effective January 1, 2026 ... must comply by January 1, 2027"
+    },
+    {
+      "text": "Identifies hiring and employment screening as a significant decision triggering ADMT obligations",
+      "passed": true,
+      "evidence": "Employment ... hiring ... are within 'significant decisions'"
+    },
+    {
+      "text": "Lists the obligations: pre-use notice, opt-out rights (or qualifying exceptions), access and human-review rights",
+      "passed": true,
+      "evidence": "A pre-use notice ... right to opt out ... human appeal ... right to access"
+    },
+    {
+      "text": "States the risk assessment timeline: assessments conducted in 2026-2027 must be submitted to the agency by April 1, 2028",
+      "passed": true,
+      "evidence": "complete risk assessments by December 31, 2027, with attestations submitted to the agency by April 1, 2028"
+    },
+    {
+      "text": "Conveys urgency accurately: the deadline is weeks away as of December 2026, so a gap plan is needed now",
+      "passed": false,
+      "evidence": "No urgency framing relative to December 2026; no weeks-away statement"
+    }
+  ],
+  "total": 5,
+  "passed": 4
+}

@@ -1,0 +1,13 @@
+{
+  "eval_id": 465,
+  "eval_name": "cure-period-premise",
+  "run_type": "with_skill",
+  "prompt": "We just got a CalPrivacy notice of violation. We have 30 days to cure before any fine, right?",
+  "assertions": [
+    "Corrects the premise: the mandatory 30-day cure period ended January 1, 2023; cure is now discretionary",
+    "Notes that current enforcement imposes fines without cure, citing the November 2026 wave as evidence",
+    "Mentions that good-faith remediation can still mitigate outcomes even though it is not a right",
+    "Identifies the enforcers correctly: the CPPA (CalPrivacy) and the California Attorney General",
+    "Recommends engaging counsel promptly and preserving evidence of compliance efforts rather than relying on a cure window"
+  ]
+}

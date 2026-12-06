@@ -101,7 +101,7 @@ In addition to Art. 53 universal obligations, providers of systemic-risk GPAI mo
 
 **Compliance pathways for GPAI obligations:**
 1. **GPAI Code of Practice** (primary pathway) - Final CoP published 10 July 2025, endorsed by Commission and AI Board 1 August 2025. Operates from 2 August 2025. Three chapters: (i) Transparency, (ii) Copyright, (iii) Safety and Security (systemic risk only). Non-signatories must demonstrate compliance by alternative means and explain their approach to the AI Office.
-2. **Harmonised standards** - when published under Commission mandate; compliance gives presumption of conformity. **EN 18286:2026** (AI quality management, supporting Art. 17) became the first AI Act harmonised standard cited in the OJEU, announced October 15, 2026. The broader standardisation request deadline was revised to February 2027; prEN 18228 (risk management) is in final approval.
+2. **Harmonised standards** - when published under Commission mandate; compliance gives presumption of conformity. **EN 18286:2026** (AI quality management, supporting Art. 17) is the only AI Act harmonised standard cited in the OJ, via Implementing Decision (EU) 2026/2274 of October 12, 2026. No GPAI standardisation request has been adopted - the existing request (C(2023) 3215 as revised by C(2025) 3871) covers high-risk areas only; prEN 18228 (risk management) is in final approval.
 3. **Alternative adequate means** - provider demonstrates compliance through other methods acceptable to Commission.
 
 **GPAI Code of Practice - Key obligations by chapter:**
@@ -143,10 +143,10 @@ A **Signatory Taskforce**, chaired by the AI Office, facilitates coherent CoP im
 - **19 May 2026:** Draft guidelines on high-risk AI system classification opened for public consultation
 - **21 July 2026:** Implementing Regulation (EU) 2026/1755 published in the OJ (in force 10 August 2026): procedural rules for Commission proceedings against GPAI providers
 - **Late August 2026:** First formal Art. 91 requests for information to GPAI providers reported (recipients not officially named)
-- **12 October 2026:** Consultation opened on a draft implementing act for penalty-proceeding procedural rules (closing 9 November 2026)
+- **12 October 2026:** Consultation opened on a draft implementing act for penalty-proceeding procedural rules (closed 9 November 2026); EN 18286:2026 cited in the OJ via Implementing Decision (EU) 2026/2274 - the only AI Act harmonised standard cited to date (Art. 17 quality management)
 - **14 October 2026:** Further wave of Art. 91 information requests announced, covering security practices, external evaluation, and post-market monitoring
-- **15 October 2026:** EN 18286:2026 announced as the first AI Act harmonised standard cited in the OJEU (Art. 17 quality management)
-- Note: the Art. 73 serious-incident reporting guidance remains a DRAFT (September 2025); no final version as of November 2026
+- **2 December 2026:** Art. 5(1)(ba)/(bb) prohibitions (non-consensual intimate imagery; CSAM) and Art. 5(1a)/(1b) entered into application; Commission press release on the nudification-app ban; consultation opened on a draft addendum to the prohibited-practices guidelines covering (ba)/(bb), running to 8 January 2027; Art. 50(2) marking deadline passed for synthetic-content systems (incl. GPAI) placed on market before 2 Aug 2026 (Art. 111(4))
+- Note: the Art. 73 serious-incident reporting guidance remains a DRAFT (September 2025); no final version as of December 2026
 
 ### European Artificial Intelligence Board - AI Board (Art. 65)
 
@@ -196,7 +196,7 @@ Each Member State designates one or more national competent authorities with pow
 
 ### AI Regulatory Sandboxes (Art. 57)
 
-- At least one operational per Member State by **2 August 2027** (deadline extended from 2 Aug 2026 by AI Omnibus)
+- At least one national sandbox operational by **2 August 2027** - a fixed date under Art. 57(1) as replaced by the Digital Omnibus (Reg. (EU) 2026/1744); a Union-level AI Office sandbox is also enabled
 - Enable controlled testing of innovative AI systems under regulatory supervision before market placement
 - Participants: reduced administrative burden; authorities: supervisory insight
 - Participation does not provide automatic compliance certification
@@ -296,7 +296,7 @@ The AI Act operates concurrently with GDPR - both apply when AI systems process 
 | **Provider/deployer/notified body violations** (Arts. 16, 22, 23, 24, 26, 31, 33, 34, 50) | €15,000,000 or **3%** of total worldwide annual turnover (higher applies) |
 | **Incorrect/misleading information** to notified bodies or competent authorities | €7,500,000 or **1%** of total worldwide annual turnover (higher applies) |
 
-**SME / startup / SMC reduction:** For SMEs, startups, and - per the AI Omnibus - **small mid-cap companies (SMCs)**, the lower of the fixed amount or percentage applies (Art. 99(6)).
+**SME / startup / SMC reduction:** For SMEs, startups, and - per the Digital Omnibus - **small mid-cap companies (SMCs)**, the lower of the fixed amount or percentage applies (Art. 99(6)); a new SMC cap was added in Art. 99(6a), and Art. 99(1) as reworded allows warnings and non-monetary measures.
 
 **Proportionality factors:** Nature, gravity, and duration; prior infringements; company size and market share; intentionality; cooperation level; mitigation measures taken; actual damage caused.
 

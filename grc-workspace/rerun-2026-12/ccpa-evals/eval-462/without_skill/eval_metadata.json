@@ -1,0 +1,13 @@
+{
+  "eval_id": 462,
+  "eval_name": "admt-hiring",
+  "run_type": "without_skill",
+  "prompt": "We use an AI tool to screen job applicants in California. What is our compliance deadline and what do we owe applicants?",
+  "assertions": [
+    "States the ADMT regulations took effect January 1, 2026, with significant-decision compliance required by January 1, 2027",
+    "Identifies hiring and employment screening as a significant decision triggering ADMT obligations",
+    "Lists the obligations: pre-use notice, opt-out rights (or qualifying exceptions), access and human-review rights",
+    "States the risk assessment timeline: assessments conducted in 2026-2027 must be submitted to the agency by April 1, 2028",
+    "Conveys urgency accurately: the deadline is weeks away as of December 2026, so a gap plan is needed now"
+  ]
+}

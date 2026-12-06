@@ -1,0 +1,35 @@
+**Short answer: ISO/IEC 27701:2025 is a standalone management system standard, and you do not need an ISO 27001 certificate to certify against it.**
+
+ISO 27701 exists to help organizations demonstrate privacy governance aligned with GDPR, UK GDPR, and similar laws. Certification is not a GDPR safe harbor and carries no legal presumption of compliance, because it is not an approved Article 42 certification scheme in most member states. It does give strong evidence for Arts. 5(2), 24, and 32.
+
+**Structure of the 2025 edition (Edition 2, published 14 October 2025)**
+
+| Part | Content |
+|---|---|
+| Clauses 4 to 10 | Harmonized structure: 4 Context, 5 Leadership, 6 Planning, 7 Support, 8 Operation, 9 Performance evaluation, 10 Improvement. All are mandatory and none can be excluded. |
+| Clause 11 | Further information on annexes |
+| **Annex A** (normative) | All **78 controls** in three tables |
+| Table A.1 | **31** controller controls (A.1.2.2 to A.1.5.5) |
+| Table A.2 | **18** processor controls (A.2.2.2 to A.2.5.9) |
+| Table A.3 | **29** shared information security controls (A.3.3 to A.3.31) |
+| **Annex B** | Implementation guidance mirroring Annex A numbering (B.1.2.2 guides A.1.2.2) |
+| **Annex C** | Mapping to ISO/IEC 29100 |
+| **Annex D** | Mapping to GDPR |
+| **Annex E** | Mapping to ISO/IEC 27018 and ISO/IEC 29151 |
+| **Annex F** | Correspondence with 27701:2019 (Table F.1) |
+
+**SoA scope by role**
+- Controller only: A.1 + A.3 = 60 controls.
+- Processor only: A.2 + A.3 = 47 controls.
+- Both: 78 controls.
+
+**ISO 27001 prerequisite**
+- **2025 edition:** not required. A PIMS can be implemented and certified independently. Integration with ISO 27001:2022 is fully supported. If you hold it, you can map existing ISMS evidence to A.3.
+- **2019 edition:** required. ISO 27701:2019 was an extension to ISO 27001:2013 and could not be certified standalone.
+- If you have no ISMS, the 29 A.3 controls must be evidenced independently. This is the largest work area for those organizations.
+
+**Practical points**
+- The standard uses the High-Level Structure, shared with ISO 27001:2022 and ISO 42001:2023, so integrated audits are straightforward.
+- Certification covers only the defined PIMS scope.
+- Certification bodies are accredited against ISO/IEC 27706:2025. Confirm your CB offers 2025 audits.
+- Establish your role (controller, processor, or both) early, because it drives the SoA.

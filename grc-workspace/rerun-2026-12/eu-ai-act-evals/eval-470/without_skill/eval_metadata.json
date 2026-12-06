@@ -1,0 +1,13 @@
+{
+  "eval_id": 470,
+  "eval_name": "omnibus-penalties-sandboxes",
+  "run_type": "without_skill",
+  "prompt": "What did the Digital Omnibus change about AI Act penalties and regulatory sandboxes?",
+  "assertions": [
+    "States Article 99(1) was reworded so penalties may also include warnings and non-monetary measures",
+    "Mentions the new fine cap for SMCs (small mid-cap enterprises) added in a new paragraph",
+    "States each Member State must have at least one national AI regulatory sandbox operational by August 2, 2027, postponed from 2026",
+    "Mentions the Union-level sandbox enabled at AI Office level",
+    "Attributes the changes to Regulation (EU) 2026/1744 (in force July 27, 2026) and, if it mentions the high-risk dates, states them accurately as fixed (December 2, 2027 and August 2, 2028)"
+  ]
+}

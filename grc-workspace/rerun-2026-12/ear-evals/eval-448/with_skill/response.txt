@@ -1,0 +1,30 @@
+Both references are obsolete. The November 19, 2026 interim final rule (91 FR 74970) formally rescinded the AI Diffusion Rule (90 FR 4544, January 15, 2025). Update the manual as follows.
+
+**Remove or retire**
+| Item | Status |
+|---|---|
+| Country tiers (Supplement No. 5 to Part 740) | Removed |
+| License Exception LPP (Sec. 740.29) | Removed |
+| License Exception AIA (Sec. 740.27) | Now reserved |
+| ECCN 4E091 and the "Model Weights" definition | Removed |
+| Red Flag 28 | Removed |
+| 734.9(l) model-weights foreign direct product rule | Removed |
+| Data Center Validated End User (Sec. 748.15, Supplements 8 and 10 to Part 748) and 748.3(f) | Removed |
+
+Any workflow, approval matrix, order-screening rule or training slide that uses tier logic or LPP/AIA eligibility must be withdrawn. Do not ship or approve on those bases; open transactions that relied on them need re-analysis.
+
+**Keep**
+- License Exception ACM (Sec. 740.28) remains in effect.
+- The worldwide advanced-computing FDP rule (734.9(h)(2)(i)) remains.
+
+**Add (new content)**
+1. Sec. 744.24: no knowing export, reexport or transfer for use in a data center, worldwide, providing more than 12,000,000 aggregate TPP (new Sec. 772.1 definition) to companies HQ'd, or with an ultimate parent HQ'd, in Macau or Country Group D:5. Exception for exclusive commercial recommender system compute (744.24(b)(2)), with reporting. Pre-existing arrangements must apply for a license within 90 days of November 19, 2026 (by February 17, 2027).
+2. Revised 742.6(a)(6)(iii)(A)(1): license requirement for 3A090/4A090 and .z items to Indonesia, Malaysia, Singapore, Thailand and Brazil; carve-out only for US-headquartered (or US ultimate parent) end users and conditioned on Sec. 743.10 reporting. The worldwide requirement at (A)(2) narrows to D:1, D:4 and D:5 excluding A:5/A:6 and the UAE.
+3. Fabricator/OSAT changes: Note 1 to 3A090.a amended; new 744.23(a)(3)(i)(C).
+4. Entity List additions, 91 FR 76148 (published November 25, 2026; effective November 23; savings clause December 23, 2026): 7 entities in Malaysia, Singapore and Thailand, all items subject to the EAR, presumption of denial.
+5. Affiliates Rule (90 FR 47201): stayed through January 10, 2027; build 50 percent ownership screening before then.
+
+**Process steps**
+- Update the ECP manual (Element 8), the classification database, the screening procedures and training (Element 5), and record the revision date.
+- Brief sales and distributor teams; re-paper distributor certifications.
+- Comments on the IFR are due January 19, 2027.

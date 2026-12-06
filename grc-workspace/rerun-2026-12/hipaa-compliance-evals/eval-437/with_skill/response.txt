@@ -1,0 +1,38 @@
+**Short answer:** Under the November 2026 final rule (91 FR 74848), an individual can generally get electronic access to her ePHI through a personal health app **at no charge**, and you must send it if it is readily producible. The rule is effective Jan. 19, 2027. **Compliance is required by July 19, 2027.**
+
+**App access (§164.524(c)(3))**
+- You must transmit ePHI to or through a **personal health application** if that is readily producible.
+- A personal health app is defined at §164.501. It is individual-managed and not maintained for a covered entity or another person.
+- "Electronic health record" is also now defined at §164.501.
+- Practical step: confirm your EHR's certified API and patient-access functionality can deliver to the app she names.
+
+**Fees (§164.524(c)(4))**
+
+| Situation | Fee |
+|---|---|
+| Individual inspects her own PHI | **Free** |
+| Internet-based electronic access: portal view, download, or transmit | **Free** |
+| Delivery to a personal health app via a certified API (§164.524(c)(4)(ii)) | **Free** |
+| Other copies (paper, media) | Reasonable, **cost-based** fee: copying labor, supplies, postage, and any agreed-upon summary. **No retrieval fees.** |
+
+So for this patient, delivery to her phone app through the API is free. The answer to "what can we charge" is nothing for that route.
+
+**Related changes**
+- The final rule **supersedes the 2016 fee guidance, including the .50 flat-fee method.** Remove it from any policy.
+- You must **post a fee schedule** on your website and make it available at the point of service (new §164.525).
+- Timing is **15 calendar days**, with one extension of up to 30 days given by written statement within the first 15 days (§164.524(b)(2)).
+- An anti-burden verification rule (§164.514(h)(2)(v)) bars unreasonable verification measures, such as requiring in-person ID checks for a portal or app request.
+
+**Caveats**
+- App access is not a transfer to a third party. The app is the patient's own tool. The separate right to direct a copy to another person or entity (§164.524(d)) is limited to **electronic copies from an EHR**.
+- Once the ePHI reaches a personal app, it is generally outside HIPAA. Explaining that to the patient is good practice, but you may not refuse delivery because of it.
+- The following proposals from the 2021 NPRM were **not finalized**, so do not apply them: itemized fee estimates, urgent-request prioritization, and the third-party fee cap.
+
+**Action items**
+1. Retire the .50 flat fee, and set a cost-based fee schedule for non-electronic copies.
+2. Publish the schedule (§164.525) by July 19, 2027.
+3. Configure the portal and certified API for free app delivery.
+4. Update the NPP so it states the access rights and fee information in the header.
+5. Train the front desk and release-of-information staff.
+
+*This guidance is for informational purposes only and does not constitute legal advice. For formal compliance determinations, consult a qualified HIPAA attorney or compliance officer.*

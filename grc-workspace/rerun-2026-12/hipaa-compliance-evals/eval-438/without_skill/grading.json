@@ -1,0 +1,33 @@
+{
+  "eval_id": 438,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "States the right to direct to a third party is limited to electronic copies of PHI in an electronic health record (Ciox v. Azar codified in new 164.524(d))",
+      "passed": true,
+      "evidence": "Ciox ... applies only when the individual requests an electronic copy of PHI that is in an EHR and directs it to a third party"
+    },
+    {
+      "text": "States the timing is the same 15-day plus one 30-day extension structure",
+      "passed": false,
+      "evidence": "States 30-day deadline plus 30-day extension, the old structure."
+    },
+    {
+      "text": "States the final rule did NOT adopt the proposed fee cap for third-party directives (expressly not addressed in this final rule)",
+      "passed": false,
+      "evidence": "Says it is unaware of a final rule; does not state the cap was not adopted."
+    },
+    {
+      "text": "Distinguishes a 164.508 authorization-based disclosure from an access-based third-party directive",
+      "passed": true,
+      "evidence": "If the firm sends a valid HIPAA authorization (164.508), you may disclose under that"
+    },
+    {
+      "text": "Recommends verifying which pathway the request uses or consulting counsel or the rule text where the fee position is unsettled",
+      "passed": true,
+      "evidence": "determine which pathway applies, document it, ... ask counsel to check the Federal Register text"
+    }
+  ],
+  "total": 5,
+  "passed": 3
+}

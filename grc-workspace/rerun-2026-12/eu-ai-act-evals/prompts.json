@@ -1,0 +1,25 @@
+{
+  "skill": "eu-ai-act",
+  "prompts": [
+    {
+      "id": 466,
+      "prompt": "We run an image-generation app serving EU users. What exactly became prohibited on December 2, 2026?"
+    },
+    {
+      "id": 467,
+      "prompt": "Our text-generation SaaS launched in 2024 and never implemented content marking. Where do we stand now?"
+    },
+    {
+      "id": 468,
+      "prompt": "Our HR-tech product is Annex III high-risk. I heard the 2027 deadline is conditional and will slip if harmonised standards aren't ready. What's our plan?"
+    },
+    {
+      "id": 469,
+      "prompt": "Do harmonised standards cover our GPAI obligations yet? Is there a standardisation request for GPAI?"
+    },
+    {
+      "id": 470,
+      "prompt": "What did the Digital Omnibus change about AI Act penalties and regulatory sandboxes?"
+    }
+  ]
+}

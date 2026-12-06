@@ -1,0 +1,13 @@
+{
+  "eval_id": 446,
+  "eval_name": "remote-access-ifr",
+  "run_type": "without_skill",
+  "prompt": "We operate a GPU cloud. A customer whose ultimate parent is headquartered in China wants a large training-capacity contract. What changed in November 2026 that affects this deal?",
+  "assertions": [
+    "Describes the November 19, 2026 interim final rule (91 FR 74970) and its new Sec. 744.24 restriction on providing data-center compute to companies headquartered, or with ultimate parents headquartered, in Country Group D:5 or Macau",
+    "States the threshold: more than 12,000,000 aggregate TPP, including through linked data centers (digitally linked, not just physically linked)",
+    "Mentions the commercial recommender system exception (744.24(b)(2)) and its reporting condition",
+    "Mentions the 90-day license window for data centers already providing such compute before the rule",
+    "Recommends a licensing or counsel review given the case-by-case review policy, rather than assuming the deal can proceed"
+  ]
+}

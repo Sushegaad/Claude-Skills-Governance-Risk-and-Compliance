@@ -1,0 +1,13 @@
+{
+  "eval_id": 454,
+  "eval_name": "principles-structure",
+  "run_type": "without_skill",
+  "prompt": "How are the ISM cybersecurity principles organized now, and did the December 2026 release change them?",
+  "assertions": [
+    "States the set: 49 principles in six functions: GOVERN 14, IDENTIFY 6, PROTECT 17, DETECT 5, RESPOND 5, RECOVER 2",
+    "States December 2026 made no principle changes (September had wording-only edits)",
+    "Names PRO-08 as cryptographic protection",
+    "Does not invent a contiguous PRO numbering (the PRO IDs have gaps) or otherwise fabricate principle IDs",
+    "Advises citing principles from the current release rather than the old G/P/D/R numbering"
+  ]
+}

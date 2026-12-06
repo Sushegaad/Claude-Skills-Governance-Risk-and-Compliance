@@ -1,9 +1,14 @@
 # ISO 27701:2025 Annex A — Complete Control Reference
 
-ISO/IEC 27701:2025 contains **78 controls** in three tables:
-- **A.1**: 31 controls for PII Controllers
-- **A.2**: 18 controls for PII Processors
-- **A.3**: 29 shared information security controls (both roles)
+ISO/IEC 27701:2025 holds ALL **78 controls** in Annex A (normative), in three tables:
+- **A.1**: 31 controls for PII Controllers (A.1.2.2 to A.1.5.5)
+- **A.2**: 18 controls for PII Processors (A.2.2.2 to A.2.5.9)
+- **A.3**: 29 shared information security controls, both roles (A.3.3 to A.3.31)
+
+**Other annexes:** Annex B gives implementation guidance mirroring the Annex A numbering
+(B.1.2.2 guides A.1.2.2); Annexes C, D, and E are mappings (ISO/IEC 29100, GDPR, and
+ISO/IEC 27018/29151 respectively); Annex F Table F.1 is the official correspondence
+with ISO/IEC 27701:2019.
 
 **Note on numbering:** Within each domain, .1 is the domain objective statement
 (not a numbered control). Controls begin at .2. For example, A.1.2.1 is the

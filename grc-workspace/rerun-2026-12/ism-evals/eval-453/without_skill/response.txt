@@ -1,0 +1,35 @@
+I don't have reliable knowledge of the December 2026 ISM. My knowledge ends around mid-2026, and I can't tell you what that release says about CI/CD. I would rather not invent control numbers or requirements, so here is what I can say with reasonable confidence about how the ISM treats this area, and how to check the new release.
+
+The ISM does not have a dedicated "CI/CD" chapter that I am aware of. Pipeline expectations are spread across several guideline areas:
+
+1. Guidelines for software development (secure software development)
+- Use a secure-by-design approach and a secure software development framework.
+- Separate development, testing and production environments, and restrict access between them.
+- Control access to source code repositories and build systems; apply version control.
+- Perform security testing (static and dynamic analysis, peer review, dependency checking) before release.
+- Manage third-party and open source components, including vulnerability tracking.
+- Protect and control the integrity of build artefacts, and sign code where appropriate.
+
+2. Guidelines for system hardening and system management
+- Harden build servers and runners, patch them on the same timeframes as other infrastructure (48 hours when exploited and internet-facing, otherwise two weeks to a month).
+- Application control and change management for pipeline tooling.
+
+3. Guidelines for personnel, access control and cryptography
+- Multi-factor authentication for privileged and remote access, including pipeline administrators.
+- Least privilege and just-in-time access for service accounts and deployment credentials.
+- Secrets must not be stored in code or plain text; use a secrets manager and rotate credentials.
+- Key management for signing keys.
+
+4. Guidelines for system monitoring, and for cloud/outsourced services
+- Log pipeline activity centrally, retain logs per ISM event logging requirements, and alert on anomalous behaviour.
+- If using hosted CI/CD (SaaS runners), the cloud service assessment (IRAP) and supply chain guidance apply.
+
+5. Guidelines for ICT equipment, supply chain and gateways
+- Supply chain risk management for tooling and dependencies, including SBOM-style visibility.
+
+How to confirm what changed in December 2026
+- Open the ISM release notes on cyber.gov.au and search for "development", "build", "pipeline", "source code", "DevSecOps" and "supply chain".
+- Compare the changed control list (added, modified, rescinded) against the previous edition.
+- Check ASD's companion publications on secure software development and software supply chain, which sometimes move into the ISM in later editions.
+
+If you can paste the relevant December 2026 text, I can map each requirement to your pipeline stages (source, build, test, artefact store, deploy) and draft evidence expectations. Without that, treat the points above as general ISM direction, not a statement of the December 2026 requirements.

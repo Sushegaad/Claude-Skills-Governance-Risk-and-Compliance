@@ -1,7 +1,8 @@
 # ISM - Control Applicability Framework
 
-Source: Australian Information Security Manual, March 2026 edition  
-Published by: Australian Signals Directorate (ASD)
+Source: Australian Information Security Manual, December 2026 release (published December 3, 2026)  
+Published by: Australian Signals Directorate (ASD)  
+Last verified: 2026-12-05
 
 ---
 
@@ -86,7 +87,7 @@ The SSP is the primary authorisation artefact. It must include:
 - [ ] Previous IRAP assessment report (if re-assessment)
 - [ ] Plan of Action & Milestones (POA&M) for any outstanding findings
 - [ ] Incident register (last 12 months)
-- [ ] Patch management reports
+- [ ] Vulnerability management reports (asset discovery, scan results, remediation timeframe compliance under ISM-2170 to ISM-2208)
 
 ---
 
@@ -97,11 +98,11 @@ The Essential Eight are **eight priority mitigation strategies** extracted from 
 | Essential Eight Strategy | Primary ISM Chapter(s) | Notes |
 |-------------------------|----------------------|-------|
 | Application control (allow-listing) | Ch. 13 System Hardening | Prevents execution of unapproved software |
-| Patch applications | Guidelines for system management | 48 hours / two weeks / one month per the ISM patching rule below |
+| Patch applications | Guidelines for system management | Timeframes now set by the December 2026 vulnerability management framework below |
 | Configure Microsoft Office macros | Ch. 13 System Hardening | Restrict macro execution |
 | User application hardening | Ch. 13 System Hardening | Browser, Office, PDF hardening |
 | Restrict administrative privileges | Ch. 13 System Hardening, Ch. 6 Personnel | Least privilege, PAM |
-| Patch operating systems | Guidelines for system management | 48 hours / two weeks / one month per the ISM patching rule below |
+| Patch operating systems | Guidelines for system management | Timeframes now set by the December 2026 vulnerability management framework below |
 | Multi-factor authentication (MFA) | Ch. 6, Ch. 9, Ch. 19 | MFA for all remote access, privileged accounts |
 | Regular backups | Guidelines for system management | Tested, offline/offsite, 3-2-1 rule |
 
@@ -116,19 +117,31 @@ The Essential Eight are **eight priority mitigation strategies** extracted from 
 
 ---
 
-## Patch Management SLAs (Guidelines for system management)
+## Vulnerability Management Framework (December 2026, ISM-2170 to ISM-2208)
 
-| Scenario | Maximum Remediation Timeframe |
-|------------------|------------------------------|
-| Internet-facing services: an exploit exists or the vulnerability is being exploited | 48 hours |
-| Internet-facing services: all other vulnerabilities | Two weeks |
-| Non-internet-facing systems (workstations, servers, network devices, other internal assets) | One month |
+The December 2026 release **rescinded the patching controls** (ISM-1690 to ISM-1697, ISM-1751, ISM-1876 to ISM-1879, ISM-1901 to ISM-1904) and **vulnerability scanning controls** (ISM-1698 to ISM-1703, ISM-1752, ISM-1900, ISM-1921). The former 48 hours / two weeks / one month patching timeframes are superseded. Do not cite the rescinded IDs or old timeframes as current.
+
+### Response timeframes
+
+| Scenario | Mitigate within | Remediate within | Control |
+|----------|-----------------|------------------|---------|
+| Vulnerability under active exploitation | 1 hour | 24 hours | ISM-2183 |
+| Working exploit exists, internet-facing system | 4 hours | 24 hours | ISM-2185 |
+| Critical vulnerability, no known exploit, internet-facing system | 4 hours | 48 hours | ISM-2187 |
+| Non-critical vulnerabilities on other systems | - | 2 weeks | ISM-2190 |
+
+### Supporting requirements
+
+- **Asset discovery daily** (ISM-1807, amended from fortnightly to daily)
+- **Scanning cadence:** daily for internet-facing, online and high-risk services (ISM-2202); weekly for other systems (ISM-2203)
+- **Prioritisation must never rest solely on vendor severity ratings** (ISM-2174)
+- **Verification controls** (ISM-2195 to ISM-2200); **daily automated attack-path analysis** (ISM-2205 to ISM-2208)
 
 ---
 
 ## Approved Cryptographic Algorithms (Chapter 20)
 
-The ISM mandates ASD-approved algorithms. Key requirements for March 2026:
+The ISM mandates ASD-approved algorithms. Key requirements as of the December 2026 release (note: **MACsec** was added as an ASD-approved cryptographic protocol in the September 2026 release, with supporting controls ISM-2163 to ISM-2167):
 
 | Use Case | Approved Algorithm(s) | Notes |
 |----------|----------------------|-------|
@@ -172,8 +185,8 @@ Logs must be stored in a tamper-evident manner, separate from the system being m
 
 | Resource | URL |
 |----------|-----|
-| ISM (March 2026 PDF) | https://www.cyber.gov.au/sites/default/files/2026-03/Information%20security%20manual%20(March%202026).pdf |
-| ISM OSCAL releases | https://www.cyber.gov.au/business-government/asds-cyber-security-frameworks/ism/ism-oscal-releases |
+| ISM (current release page) | https://www.cyber.gov.au/business-government/asds-cyber-security-frameworks/ism |
+| ISM OSCAL releases (latest published build: v2026.09.4, September 2026 ISM; no December build as of 2026-12-05) | https://www.cyber.gov.au/business-government/asds-cyber-security-frameworks/ism/ism-oscal-releases |
 | IRAP Assessors Register | https://www.cyber.gov.au/resources-business-and-government/assessment-and-evaluation-programs/irap/irap-assessors |
 | Essential Eight | https://www.cyber.gov.au/business-government/asds-cyber-security-frameworks/essential-eight |
 | Essential Eight to ISM mapping | https://www.cyber.gov.au/business-government/asds-cyber-security-frameworks/essential-eight/essential-eight-maturity-model-and-ism-mapping |

@@ -1,0 +1,33 @@
+{
+  "eval_id": 442,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "Maps 7.4.5 (PII de-identification and deletion at the end of processing) to A.1.4.6",
+      "passed": true,
+      "evidence": "7.4.5 ... A.1.4.6"
+    },
+    {
+      "text": "Maps 7.4.9 (PII transmission controls) to A.1.4.10",
+      "passed": true,
+      "evidence": "7.4.9 ... A.1.4.10"
+    },
+    {
+      "text": "Maps 8.4.3 (PII transmission controls, processor) to A.2.4.4",
+      "passed": true,
+      "evidence": "8.4.3 ... A.2.4.4"
+    },
+    {
+      "text": "Maps 8.5.7 to A.2.5.8 and 8.5.8 to A.2.5.9 (engagement and change of subcontractor to process PII)",
+      "passed": true,
+      "evidence": "8.5.7 ... A.2.5.8; 8.5.8 ... A.2.5.9"
+    },
+    {
+      "text": "Explains the renumbering pattern (7.x.y to A.1.x.(y+1); 8.x.y to A.2.x.(y+1)) or cites Annex F Table F.1 as the official correspondence",
+      "passed": true,
+      "evidence": "controller 7.x.y becomes A.1.x.(y+1), and processor 8.x.y becomes A.2.x.(y+1); Annex F, Table F.1"
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

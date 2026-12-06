@@ -1,0 +1,33 @@
+{
+  "eval_id": 450,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "Describes the November 25, 2026 rule (91 FR 76148, effective November 23): seven entities added in Malaysia, Singapore, and Thailand",
+      "passed": false,
+      "evidence": "States no reliable information about late November 2026 additions."
+    },
+    {
+      "text": "Names at least two entities accurately (e.g., MSFusion Sdn. Bhd., Megaspeed entities, Swiftdata Pte. Ltd., Apex Enterprise Solutions)",
+      "passed": false,
+      "evidence": "No entity names given."
+    },
+    {
+      "text": "States the license requirement: all items subject to the EAR, with a presumption of denial, based on diversion risk of advanced computing commodities",
+      "passed": false,
+      "evidence": "No license requirement or presumption of denial stated."
+    },
+    {
+      "text": "Mentions the savings clause: in-transit shipments had to complete by December 23, 2026",
+      "passed": false,
+      "evidence": "No savings clause mentioned."
+    },
+    {
+      "text": "Advises enhanced reseller screening and transshipment-risk diligence in these jurisdictions",
+      "passed": true,
+      "evidence": "re-screen all resellers ... Review the red flags ... end-use statements and downstream customer lists ... contract clauses"
+    }
+  ],
+  "total": 5,
+  "passed": 1
+}

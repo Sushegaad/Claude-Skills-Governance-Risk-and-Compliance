@@ -1,8 +1,9 @@
 # ISM - 22 Guideline Chapters Overview
 
-Source: Australian Information Security Manual, March 2026 edition  
+Source: Australian Information Security Manual, December 2026 release (published December 3, 2026)  
 Published by: Australian Signals Directorate (ASD)  
-URL: https://www.cyber.gov.au/business-government/asds-cyber-security-frameworks/ism
+URL: https://www.cyber.gov.au/business-government/asds-cyber-security-frameworks/ism  
+Last verified: 2026-12-05
 
 ---
 
@@ -23,7 +24,7 @@ URL: https://www.cyber.gov.au/business-government/asds-cyber-security-frameworks
 | 11 | IT Equipment | Protect | Hardware procurement, asset register, equipment disposal, TEMPEST |
 | 12 | Media | Protect | Removable media controls, media sanitisation, media destruction |
 | 13 | System Hardening | Protect | OS hardening, application hardening, firmware security, least privilege |
-| 14 | System Management | Protect | Patch management, change management, backups, configuration management |
+| 14 | System Management | Protect | Vulnerability management (December 2026 framework), change management, backups, configuration management |
 | 15 | System Monitoring | Detect | Logging requirements, SIEM, anomaly detection, audit log retention |
 | 16 | Software Development | Protect | Secure SDLC, code review, dependency management, vulnerability disclosure |
 | 17 | Database Systems | Protect | Database hardening, access controls, encryption at rest, query controls |
@@ -122,11 +123,13 @@ URL: https://www.cyber.gov.au/business-government/asds-cyber-security-frameworks
 - Key controls: OS hardening checklists, application allow-listing, firmware configuration, privileged access management
 
 ### Chapter 14 - System Management (the ISM names this "Guidelines for system management")
-- Patches must be applied within the ISM timeframes: 48 hours for internet-facing services when an exploit exists or the vulnerability is being exploited, otherwise two weeks; one month for non-internet-facing systems
+- The December 2026 release replaced the patching controls with a **vulnerability management framework (ISM-2170 to ISM-2208)**; the former patching controls (ISM-1690 to ISM-1697, ISM-1751, ISM-1876 to ISM-1879, ISM-1901 to ISM-1904) and scanning controls (ISM-1698 to ISM-1703, ISM-1752, ISM-1900, ISM-1921) are rescinded
+- Asset discovery runs daily (ISM-1807, amended from fortnightly to daily); vulnerability scanning runs daily for internet-facing, online and high-risk services (ISM-2202) and weekly for others (ISM-2203)
+- Response timeframes: active exploitation mitigate 1 hour / remediate 24 hours (ISM-2183); working exploit, internet-facing 4 hours / 24 hours (ISM-2185); critical no-exploit, internet-facing 4 hours / 48 hours (ISM-2187); non-critical on other systems 2 weeks (ISM-2190); prioritisation must not rest solely on vendor severity ratings (ISM-2174)
 - Change management must follow a documented and approved process
-- Backups must be tested regularly; backup media must be stored securely
+- Backups must be tested regularly; backup media must be stored securely; immutable backups and segregated backup infrastructure (ISM-2151 and ISM-2152, September 2026)
 - Configuration management must track all changes to system baseline
-- Key controls: patch management SLAs, backup testing schedule, change approval process
+- Key controls: vulnerability management timeframes, backup testing schedule, change approval process
 
 ### Chapter 15 - System Monitoring
 - Centralised event logging must be implemented (SIEM or equivalent)
@@ -138,9 +141,10 @@ URL: https://www.cyber.gov.au/business-government/asds-cyber-security-frameworks
 ### Chapter 16 - Software Development
 - Software development must follow a secure Software Development Life Cycle (SDLC)
 - Code reviews and vulnerability testing required before deployment
-- Third-party dependencies must be tracked and patched
+- Third-party dependencies must be tracked, pinned (ISM-2154) and kept current; builds should be reproducible (ISM-2155)
+- CI/CD and software supply chain controls (ISM-2210 to ISM-2230, December 2026): pipeline definitions as version-controlled code, non-author merge approval (ISM-2222), ephemeral build environments, pinned third-party actions, 90-day secret rotation, 24-hour quarantine of newly published third-party artefacts
 - Vulnerability disclosure policy required for externally facing systems
-- Key controls: SDLC documentation, code review evidence, dependency scanning, pen testing
+- Key controls: SDLC documentation, code review evidence, dependency pinning, CI/CD pipeline controls, pen testing
 
 ### Chapter 17 - Database Systems
 - Databases must be hardened (remove default accounts, disable unnecessary features)
@@ -158,9 +162,10 @@ URL: https://www.cyber.gov.au/business-government/asds-cyber-security-frameworks
 ### Chapter 19 - Networking
 - Network segmentation must separate sensitive systems from general-purpose networks
 - Firewall rule sets must be documented, reviewed, and audited
-- DNS security extensions (DNSSEC) recommended
+- DNSSEC now has dedicated controls (December 2026): sign zones (ISM-2231), resolvers validate DNSSEC (ISM-2232), fail on validation failure (ISM-2233)
+- Dedicated management network segments (ISM-2160, September 2026); MACsec controls (ISM-2163 to ISM-2167)
 - VPNs must use approved encryption standards
-- Key controls: network architecture diagram, firewall rule review schedule, DNSSEC configuration
+- Key controls: network architecture diagram, firewall rule review schedule, DNSSEC configuration, management network segmentation
 
 ### Chapter 20 - Cryptography
 - Only ASD-approved cryptographic algorithms must be used

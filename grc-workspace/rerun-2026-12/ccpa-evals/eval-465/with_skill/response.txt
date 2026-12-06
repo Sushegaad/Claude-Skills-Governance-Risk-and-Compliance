@@ -1,0 +1,30 @@
+**Short answer: no. That assumption is outdated. Since January 1, 2023 (the CPRA operative date), there is no mandatory 30-day cure period before the CPPA (CalPrivacy) or the Attorney General can impose penalties. Cure is only a discretionary factor.**
+
+## The rule
+
+| Item | Position |
+|---|---|
+| Mandatory cure for CPPA/AG enforcement | **None** since January 1, 2023 |
+| Role of cure | Discretionary factor the agency may consider (§1798.199.45) |
+| Where a 30-day cure still exists | Only the private data-breach action under §1798.150(b), and curing there blocks statutory damages only (actual damages still proceed) |
+
+So a notice of violation does not give you a free 30-day window. Fines can follow whether or not you fix the issue. Fixing it quickly still matters a great deal for how the agency exercises its discretion.
+
+## Exposure
+
+- Civil penalties (§1798.155): up to **$2,500 per violation** (unintentional) and up to **$7,500** (intentional, and minors' PI, which is always treated as intentional). Counting is per violation, often per consumer, so numbers scale quickly.
+- Recent outcomes show the range: FedEx $2,975,000 (Nov 10, 2026), Hertz $1.55M (Nov 17), Filson $217,987 plus a 30-day stop order, Polaris $910,986 (Nov 19), Disney $2.75M, PlayOn $1.1M, Ford $375K. Several included injunctive terms such as quarterly testing.
+- Note the contrast with the GDPR: no formal cure there either.
+
+## What to do in the first days
+
+1. **Calendar the response date in the notice** and preserve all documents. Check the deadline for responding in the notice itself, which is a separate matter from any statutory cure period.
+2. **Engage California privacy counsel immediately**, because communications with the agency shape the outcome.
+3. **Scope the violation.** Identify what the notice alleges (for example GPC handling, opt-out friction, request deadlines, notice content, or vendor contracts) and the period and number of consumers affected.
+4. **Remediate now and document it.** Prompt, verified cure is your best mitigation argument. Capture dated evidence: configuration changes, test results, updated policies, vendor contract amendments.
+5. **Look for the same defect elsewhere.** Agency orders suggest wide-scope remediation, such as tracker inventory and quarterly testing of opt-out and request methods, so show a program rather than a single patch.
+6. **Preserve a clean 24-month record** of consumer requests and responses (11 CCR 7101), which is likely to be requested.
+7. **Consider breach overlap.** If the allegation involves a security incident, separately track the §1798.150(b) 30-day notice and cure, which does apply to private suits.
+8. **Prepare for a negotiated resolution.** Settlements often include a fine, a compliance program, and reporting. Cooperation, speed of remediation, and size of harm drive the discount (Filson's fine was reduced on financials).
+
+> This is general compliance information, not legal advice. Consult qualified California privacy counsel before responding to the agency.

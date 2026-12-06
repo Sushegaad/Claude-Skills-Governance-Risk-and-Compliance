@@ -1,0 +1,38 @@
+Short answer: no. There are no harmonised standards for GPAI obligations, and no standardisation request has been adopted for GPAI.
+
+Current standards position (December 2026)
+
+| Item | Status |
+|---|---|
+| Harmonised standards cited in the OJ | Only one: EN 18286:2026 (AI quality management system, supporting Art. 17), cited by Implementing Decision (EU) 2026/2274 of 12 October 2026 |
+| What EN 18286:2026 covers | High-risk provider QMS under Art. 17. It gives a presumption of conformity for that QMS only. It does not address GPAI obligations under Arts. 53 to 55 |
+| Standardisation request for GPAI | None adopted. The existing request, C(2023) 3215 as revised by C(2025) 3871, covers high-risk areas only |
+| prEN 18228 (risk management) | In final approval, and again aimed at high-risk systems |
+
+What this means for you
+
+Because there is no GPAI standard, you cannot obtain a presumption of conformity through standards for Art. 53 or Art. 55. Your realistic pathways are these.
+
+1. The GPAI Code of Practice (primary route). The final Code was published 10 July 2025 and endorsed by the Commission and the AI Board on 1 August 2025. It has three chapters: Transparency, Copyright, and Safety and Security (systemic-risk models only). The Commission page updated 7 October 2026 lists 22 full signatories, including Anthropic, Google, Microsoft, OpenAI, Amazon, IBM and Mistral. xAI signed only the Safety and Security chapter.
+2. Alternative adequate means. If you are a non-signatory, you must demonstrate compliance by other means and explain your approach to the AI Office. Expect more scrutiny, because the Code is what the AI Office uses as its reference point.
+3. Harmonised standards. This route is not available for GPAI at present.
+
+Why timing matters
+
+AI Office enforcement powers over GPAI providers have applied since 2 August 2026: information requests (Art. 91), model evaluations (Art. 92), mitigation measures (Art. 93), and fines of up to EUR 15M or 3% of worldwide turnover. First Art. 91 requests were reported in late August 2026, with a further wave announced 14 October 2026 covering security practices, external evaluation and post-market monitoring. Procedures follow Implementing Regulation (EU) 2026/1755 (in force 10 August 2026), which sets out evaluation access, expert appointment, preliminary findings, a right to be heard, and a five-year limitation period.
+
+Practical checklist
+
+| Obligation | Article | Evidence to keep inspection-ready |
+|---|---|---|
+| Technical documentation | Art. 53, Annex XI | Development process, data, compute, evaluations |
+| Downstream provider information | Art. 53, Annex XII | Capabilities, limits, integration guidance |
+| Copyright policy (TDM opt-outs, Directive 2019/790 Art. 4(3)) | Art. 53 | Policy, robots.txt handling, complaints mechanism |
+| Public training-content summary (Commission template) | Art. 53 | Published summary |
+| If systemic risk (10^25 FLOPs presumption, Art. 51): evaluation and red-teaming, risk mitigation, incident reporting to AI Office, cybersecurity, Safety and Security Framework | Art. 55 | Reports and framework |
+
+Other points: models of 10^23 FLOPs or more are treated as GPAI under the Commission's July 2025 guidelines. Open-source models need only the copyright policy and training summary unless they have systemic risk. Legacy models placed on the market before 2 August 2025 have until 2 August 2027 to comply. A provider that reaches the systemic-risk threshold must notify the AI Office within 2 weeks.
+
+Recommendation: decide now whether to sign the Code (or the chapters that apply to you). Do not wait for standards.
+
+This is general compliance information, not legal advice.

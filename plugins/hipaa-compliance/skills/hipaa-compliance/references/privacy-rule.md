@@ -1,6 +1,8 @@
 # HIPAA Privacy Rule Reference
 ## 45 CFR Part 164, Subparts A and E
 
+> **Last verified:** 2026-12-05. Reflects the November 2026 Privacy Rule final rule (91 FR 74848, Nov. 19, 2026; effective Jan. 19, 2027; compliance July 19, 2027).
+
 ---
 
 ## Table of Contents
@@ -50,6 +52,7 @@ A CE/BA may not use or disclose PHI except as permitted or required by the Priva
 
 ### Required Disclosures (§164.502(a)(2))
 - To the **individual** (upon request for access or accounting)
+- To the **individual's designee** under the new right to direct electronic EHR copies (§164.502(a)(2)(ii), added by the November 2026 final rule)
 - To **HHS** for compliance investigations/enforcement
 
 ### Consent vs. Authorization vs. Agreement
@@ -66,7 +69,10 @@ A CE/BA may not use or disclose PHI except as permitted or required by the Priva
 ### Treatment, Payment, Operations (TPO) (§164.506)
 - **Treatment**: Providing, coordinating, managing healthcare
 - **Payment**: Billing, claims processing, utilization review
-- **Operations**: Quality assessment, training, auditing, legal, business planning
+- **Operations**: Quality assessment, training, auditing, legal, business planning; the November 2026 final rule adds **individual-level care coordination** to the "health care operations" definition
+
+### Care Coordination (new §164.506(c)(6), effective Jan. 19, 2027)
+The November 2026 final rule (91 FR 74848) adds an express permission to disclose PHI to **social services agencies, community-based organizations, and HCBS providers** for individual-level care coordination and case management. Note: the proposed minimum-necessary exception for these disclosures was **NOT finalized**, so the minimum necessary standard still applies.
 
 ### Other Permitted Disclosures (§164.512)
 | Purpose | Requirements |
@@ -93,13 +99,18 @@ Permitted if:
 ## 4. Patient Rights
 
 ### Right of Access (§164.524)
-- Individuals have the right to inspect and obtain a copy of their PHI in a **designated record set**
-- **Timeline**: Provide access within **30 days** (one 30-day extension permitted with written notice)
-- **Format**: Must provide in format requested if readily producible; electronic if requested
-- **Fees**: May charge a reasonable, cost-based fee (labor + supplies + postage only); no retrieval fees
-- **Denials**: Permitted for psychotherapy notes, information compiled for legal proceedings, PHI that could endanger life/safety; some denials are reviewable
 
-> **Fee limits - current state**: The patient rate limitations apply to requests by the individual for access to their own records. In *Ciox Health v. Azar* (D.D.C. 2020), the court vacated the extension of the fee cap to third-party directives. The December 2020 access-rights NPRM (published January 2021) was never finalized, so there are no finalized 2021 Privacy Rule amendments.
+> **Current law**: The November 2026 Privacy Rule final rule (91 FR 74848, Nov. 19, 2026) rewrote the access provisions. Effective date: **January 19, 2027**; compliance date: **July 19, 2027**. Existing BAAs get a transition under revised §164.532(e): deemed compliant until the earlier of renewal/modification on or after July 19, 2027 or **January 18, 2028** at the latest. The pre-2026 rules below are noted only where needed for context.
+
+- Individuals have the right to inspect and obtain a copy of their PHI in a **designated record set**
+- **Timeline (§164.524(b)(2))**: "As soon as practicable, but no later than **15 calendar days**"; **one** extension of up to 30 days is permitted, with a written statement provided within the initial 15 days. This replaces the prior 30-day + 30-day-extension structure. Where another law sets a shorter period, that shorter period is deemed practicable. The same timing structure applies to the new right to direct copies to a third party (§164.524(d)(5)(ii))
+- **Format**: Must provide in format requested if readily producible; electronic if requested. A CE must transmit ePHI to or through a **personal health application** (defined at §164.501: individual-managed, not maintained for a CE or another person) if readily producible (§164.524(c)(3)). "Electronic health record" is also now defined at §164.501
+- **Fees (§164.524(c)(4))**: Access is **free** when the individual inspects their own PHI or accesses ePHI via an internet-based method: portal view/download/transmit, or a personal health app via a certified API (§164.524(c)(4)(ii)). Otherwise a reasonable, cost-based fee limited to copying labor, supplies, postage, and agreed-upon summaries; no retrieval fees. The final rule **supersedes the 2016 access-fee guidance, including the $6.50 flat-fee method**
+- **Posted fee schedule (new §164.525)**: CEs must post a fee schedule on their website and make it available at the point of service
+- **Right to direct to a third party (new §164.524(d))**: codifies *Ciox Health v. Azar* (D.D.C. 2020), which vacated the extension of the patient fee cap to third-party directives. The right to direct is limited to **electronic copies of PHI in an EHR**. The proposed fee cap for third-party directives (proposed §164.524(d)(6)) was **NOT adopted**
+- **Denials**: Permitted for psychotherapy notes, information compiled for legal proceedings, PHI that could endanger life/safety; some denials are reviewable. A new anti-burden verification rule (§164.514(h)(2)(v)) bars unreasonable verification measures
+
+> **NOT finalized (do not present as law)**: The final rule did not adopt several 2021 NPRM (86 FR 6446) proposals: the right-to-inspect modifications (including personal-device capture), the urgent-request prioritization policy, oral third-party-directive requests, the Requestor-Recipient submission duty, individualized fee estimates and itemized statements, the third-party-directive fee cap, the minimum-necessary exception for care coordination, the "good faith belief" standard replacing professional judgment, the §164.512(j) "reasonably foreseeable" threat standard, and the onsite contact person requirement.
 
 ### Right to Amend (§164.526)
 - Individual may request amendment to their PHI in a designated record set
@@ -132,6 +143,13 @@ Permitted if:
 
 ### Required for: All Covered Entities (not BAs)
 
+> **November 2026 final rule changes (91 FR 74848, compliance by July 19, 2027; no NPP-specific transition extension)**:
+> - The **written-acknowledgment requirement for direct treatment providers is REMOVED** (no more signed NPP acknowledgment or documentation of good-faith efforts)
+> - New required content: the individual's **right to discuss the notice with a designated contact person** (name or title, phone number, and email address); the access rights, including the right to direct electronic copies from an EHR to a third party; and **fee information in the header**
+> - The header must say "**Health**" information, not "Medical" information
+> - The **inmate exception is removed**
+> - Update NPPs by **July 19, 2027**
+
 ### Must Be Provided (§164.520(c)):
 - At first service delivery (in-person)
 - On request
@@ -139,13 +157,13 @@ Permitted if:
 - Health plans: at enrollment; a reminder of the notice's availability and how to obtain it at least once every 3 years (regardless of whether the notice changed); and, after a material revision, redistribution or posting duties within 60 days (§164.520(c)(1))
 
 ### Required NPP Contents (§164.520(b)):
-1. **Header**: "THIS NOTICE DESCRIBES HOW MEDICAL INFORMATION ABOUT YOU MAY BE USED AND DISCLOSED AND HOW YOU CAN GET ACCESS TO THIS INFORMATION. PLEASE REVIEW IT CAREFULLY."
+1. **Header**: "THIS NOTICE DESCRIBES HOW HEALTH INFORMATION ABOUT YOU MAY BE USED AND DISCLOSED AND HOW YOU CAN GET ACCESS TO THIS INFORMATION. PLEASE REVIEW IT CAREFULLY." ("Health" replaces "Medical" under the November 2026 final rule; the header must also include fee information)
 2. Description of how CE may use/disclose PHI (with examples of TPO + other)
 3. Description of other uses requiring authorization
-4. Individual rights (access, amendment, accounting, restrictions, confidential comms, opt-out of fundraising)
+4. Individual rights (access, including the right to direct electronic EHR copies to a third party; amendment, accounting, restrictions, confidential comms, opt-out of fundraising)
 5. CE's duties (maintain privacy, notify of breaches, abide by NPP)
 6. How to complain (to CE and to HHS; no retaliation)
-7. Contact person/office for more information
+7. Right to discuss the notice with a designated contact person, with that person's name or title, phone number, and email address
 8. Effective date
 
 ### Electronic NPP:
@@ -215,7 +233,7 @@ These categories receive **heightened protection** (often under state law as wel
 | **HIV/AIDS information** | Most states have additional restrictions beyond HIPAA |
 | **Substance use disorder** (42 CFR Part 2) | Separate federal law with stricter rules than HIPAA |
 | **Mental health records** | State law often adds restrictions |
-| **Reproductive health** | The April 2024 reproductive health Privacy Rule amendments were **vacated nationwide in June 2025** (*Purl v. HHS*), except the 42 CFR Part 2 and Notice of Privacy Practices provisions, which survive. Do not present the vacated disclosure restrictions as current law; check state law |
+| **Reproductive health** | Most of the April 2024 reproductive health Privacy Rule was **vacated in June 2025** (*Purl v. HHS*, N.D. Tex.). The 42 CFR Part 2 NPP provisions were NOT vacated and their **February 16, 2026 compliance date stands**; within §164.520, only §164.520(b)(1)(ii)(F)-(H) was vacated. The November 2026 final rule does **not** reinstate the vacated provisions. Do not present the vacated disclosure restrictions as current law; check state law |
 | **Genetic information** (GINA) | Cannot be used for underwriting by health plans |
 | **Minors** | Generally parents are personal representatives; exceptions for emancipated minors, sensitive services |
 

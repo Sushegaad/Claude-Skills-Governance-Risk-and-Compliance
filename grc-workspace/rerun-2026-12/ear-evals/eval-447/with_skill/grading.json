@@ -1,0 +1,33 @@
+{
+  "eval_id": 447,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "States the new license requirement (742.6(a)(6)(iii)(A)(1), November 19, 2026) for advanced chips to Indonesia, Malaysia, Singapore, Thailand, and Brazil",
+      "passed": true,
+      "evidence": "revised Sec. 742.6(a)(6)(iii)(A)(1) imposes a license requirement ... Indonesia, Malaysia, Singapore, Thailand and Brazil"
+    },
+    {
+      "text": "States the carve-out correctly: it exempts shipments to ultimate consignees or end users headquartered (or with ultimate parents headquartered) in the United States, conditioned on the exporter meeting the new Sec. 743.10 reporting requirements",
+      "passed": true,
+      "evidence": "only to US-headquartered end users (or end users with a US ultimate parent), and it is conditioned on ... Sec. 743.10 reporting"
+    },
+    {
+      "text": "Makes clear the carve-out turns on the END USER's headquarters: the distributor being US-headquartered does not by itself exempt shipments to non-US end users",
+      "passed": true,
+      "evidence": "Your US headquarters does not by itself help. The carve-out is based on the end user, not the exporter."
+    },
+    {
+      "text": "Mentions the November 25 Entity List additions in Malaysia, Singapore, and Thailand (seven entities, presumption of denial) as screening context",
+      "passed": true,
+      "evidence": "BIS added 7 entities in Malaysia, Singapore and Thailand ... presumption of denial"
+    },
+    {
+      "text": "Mentions case-by-case review or the January 19, 2027 comment deadline accurately",
+      "passed": true,
+      "evidence": "Comments on the IFR are due January 19, 2027."
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

@@ -1,0 +1,33 @@
+{
+  "eval_id": 475,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "States CR26 becomes mandatory for everyone January 1, 2027",
+      "passed": false,
+      "evidence": "No CR26 Jan 1, 2027 mandatory date given"
+    },
+    {
+      "text": "States new Rev5 applications stop being processed June 11, 2027",
+      "passed": false,
+      "evidence": "'I do not know whether a firm cutoff was published'; no June 11, 2027"
+    },
+    {
+      "text": "States the machine-readable dates per NTC-0009: semi-structured for Classes A/B/C from January 1, 2027; comprehensive for Class D from May 1, 2027",
+      "passed": false,
+      "evidence": "Says it cannot confirm Jan 1, 2027; no class split or May 1, 2027"
+    },
+    {
+      "text": "Mentions Rev5-to-20x transition paths promised by end of FY27",
+      "passed": false,
+      "evidence": "No end-of-FY27 transition paths"
+    },
+    {
+      "text": "Gives decision criteria: authorization progress, agency sponsor commitment, and timeline risk against those dates",
+      "passed": true,
+      "evidence": "If you have ... signed sponsorship, a finished SAR within a few months ... finishing on Rev5 is usually lower risk"
+    }
+  ],
+  "total": 5,
+  "passed": 1
+}

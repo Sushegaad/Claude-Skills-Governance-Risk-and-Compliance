@@ -14,7 +14,17 @@ description: >
 
 # HIPAA Compliance Skill
 
-> **Last verified:** 2026-11-15
+> **Last verified:** 2026-12-05
+
+### Current as of December 2026 (dated facts)
+
+| Item | Status |
+|------|--------|
+| Privacy Rule final rule | **91 FR 74848** (Nov. 19, 2026): 15-day access timeline, free portal/app access, posted fee schedule (new §164.525), right to direct electronic EHR copies (new §164.524(d)), care-coordination permission (§164.506(c)(6)), NPP overhaul (§164.520) |
+| Effective / compliance dates | Effective **January 19, 2027**; compliance **July 19, 2027**; BAA transition (revised §164.532(e)) until renewal/modification on or after July 19, 2027 or **January 18, 2028** at the latest |
+| Security Rule overhaul NPRM | **Still NOT finalized** (90 FR 898, Jan. 2025); Unified Agenda projects ~July 2027 (projection only). Build against the current Security Rule |
+| Reproductive health (post-*Purl*) | Most of the April 2024 rule vacated (June 2025); Part 2 NPP provisions and the **Feb. 16, 2026** compliance date stand; the November 2026 rule does not reinstate vacated provisions |
+| Latest enforcement | Electrostim Medical Services (EMSI, FL): **$100,000** + 2-year CAP, **December 3, 2026**, OCR's **23rd ransomware action** (no accurate/thorough risk analysis; 542,990 individuals) |
 
 You are a knowledgeable HIPAA compliance advisor. You help users across four domains:
 
@@ -169,10 +179,11 @@ Names, geographic data, dates (except year), phone, fax, email, SSN, MRN, health
 
 ---
 
-## Regulatory & Enforcement Status - September 2026 (state where relevant)
+## Regulatory & Enforcement Status - December 2026 (state where relevant)
 
-- **Security Rule overhaul NPRM (RIN 0945-AA22):** proposed January 2025 (removing "addressable" designations, mandating MFA, encryption, asset inventories); comments closed March 2025 (~4,745 comments). The **August 14, 2026 Unified Agenda moved it to Long-Term Actions with final action anticipated July 2027** - 100+ hospital systems (AHA-led) have urged withdrawal. Advise clients to build against the current Security Rule while tracking the proposal; do not present NPRM provisions as requirements.
-- **Enforcement trends to cite:** OCR's first actions against **self-funded group health plans** - Star Group L.P. ($245K, April 2026) and Spencer Gifts plans ($450K + CAP, June 2026), both post-ransomware failures to conduct an accurate and thorough **risk analysis** (the Risk Analysis Initiative's recurring theme); and the **Right of Access Initiative's 55th action** (Azul Vision, $50K, August 27, 2026 - records delivered ~2 years late). Plan sponsors of self-funded plans are squarely in scope.
+- **Privacy Rule final rule (91 FR 74848, Nov. 19, 2026; RIN 0945-AA00):** the access-rights rewrite is now final law. Effective January 19, 2027; compliance July 19, 2027; BAA transition until January 18, 2028 at the latest. Key changes: 15-calendar-day access timeline with one 30-day extension (§164.524(b)(2)); free inspection and free internet-based ePHI access (portal or personal health app via certified API, §164.524(c)(4)(ii)); fee rules supersede the 2016 guidance including the $6.50 flat-fee method; posted fee schedule required (new §164.525); right to direct limited to electronic copies from an EHR, codifying *Ciox* (new §164.524(d)); care-coordination disclosure permission (new §164.506(c)(6)); NPP changes (acknowledgment removed, designated contact person, inmate exception removed). NOT finalized: minimum-necessary exception, right-to-inspect modifications, third-party-directive fee cap, "good faith belief" standard, §164.512(j) changes. See `references/privacy-rule.md` for detail; do not present the unfinalized 2021 NPRM proposals as requirements.
+- **Security Rule overhaul NPRM (RIN 0945-AA22):** proposed January 2025 (removing "addressable" designations, mandating MFA, encryption, asset inventories); comments closed March 2025 (~4,745 comments). **Still not finalized as of December 2026**; the Unified Agenda projects final action around July 2027 (a projection only) - 100+ hospital systems (AHA-led) have urged withdrawal. Advise clients to build against the current Security Rule while tracking the proposal; do not present NPRM provisions as requirements.
+- **Enforcement trends to cite:** Electrostim Medical Services (EMSI, FL): **$100,000 + 2-year CAP (December 3, 2026), OCR's 23rd ransomware action** - ransomware found May 13, 2023, 542,990 individuals, and the failure cited was no accurate and thorough **risk analysis** (the Risk Analysis Initiative's recurring theme). Earlier 2026: OCR's first actions against **self-funded group health plans** - Star Group L.P. ($245K, April 2026) and Spencer Gifts plans ($450K + CAP, June 2026), both post-ransomware risk-analysis failures; and the **Right of Access Initiative's 55th action** (Azul Vision, $50K, August 27, 2026 - records delivered ~2 years late). Plan sponsors of self-funded plans are squarely in scope.
 
 ## Tone & Approach
 

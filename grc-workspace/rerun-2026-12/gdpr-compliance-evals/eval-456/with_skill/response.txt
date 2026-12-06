@@ -1,0 +1,32 @@
+**Short answer for your DPO: No. The one-stop-shop will not move this case to Ireland, because the fine was not imposed under the GDPR.**
+
+## What happened
+
+| Item | Detail |
+|---|---|
+| Authority | Italian Garante |
+| Decision date | November 13, 2026 (Garante release November 14; EDPB news item November 18) |
+| Fine | EUR 805,000,000 (roughly 0.47% of Meta's worldwide turnover) |
+| Feature | Facebook Android app "camera roll suggestions" |
+| Conduct | Since 2023 the app accessed device photos, videos and metadata without specific informed consent. The setting was on by default. |
+| Affected users | About 20 million Italian Android users |
+| Orders | Within 60 days: obtain separate, specific consent; make the feature off by default, including for users who previously granted access. Reports to the Garante at 30 and 90 days. |
+
+## Why the one-stop-shop does not apply
+
+The legal basis is **Article 122 of the Italian Data Protection Code**, which is the national implementation of the ePrivacy rules on accessing information stored on a user's device. It is not a GDPR article. The one-stop-shop (GDPR Arts. 55-56 and 60) lets the lead supervisory authority of a controller's main EU establishment run cross-border processing cases. It applies only to GDPR processing. The ePrivacy Directive has no one-stop-shop of its own, so each national authority enforces its own transposition. That is why the Garante could act alone, even though Meta's EU establishment is in Ireland. Nothing in the case needs to be, or can be, transferred to the Irish DPC.
+
+Practical consequence: any EU member state authority can enforce device-access and tracking rules against you directly, with national fine scales, and without coordinating with your lead authority.
+
+## What this means for your organisation
+
+1. **Device-access features need consent regardless of your GDPR lawful-basis analysis.** Camera roll, contacts, clipboard, and similar features are caught by national ePrivacy law. A legitimate-interests assessment will not solve this.
+2. **Defaults were central to the violation.** Review every feature that reads data from the device and confirm that it is off until the user opts in, with a specific consent for that feature (not bundled).
+3. **Plan for multi-country exposure.** Inventory device-access features and trackers per market, since each Member State's transposition differs. Note also that the ePrivacy Regulation proposal was withdrawn in February 2025, and the Digital Omnibus proposal to move cookie rules into GDPR (new Arts. 88a and 88b) is still only a proposal. Today, national ePrivacy law governs.
+4. **Re-consent legacy users.** The Garante's order covers users who previously granted access, so earlier "consent" obtained through a default setting is unlikely to be treated as valid.
+
+## One caution on how to describe it
+
+It is the third-largest fine ever issued by an EU data protection authority (behind Meta EUR 1.2bn and Uber EUR 825M), but it is an ePrivacy fine and should not be described as a GDPR fine in internal or board materials.
+
+> **Legal Advice Disclaimer**: This guidance is informational and based on the GDPR text and established regulatory guidance. It does not constitute legal advice. For matters involving significant compliance risk or supervisory authority interaction, consult a qualified data protection lawyer or your DPO.

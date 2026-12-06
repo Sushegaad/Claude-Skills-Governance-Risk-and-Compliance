@@ -1,0 +1,25 @@
+**Short answer:** Your architecture type is set by how much SWIFT-related infrastructure you own and operate. It decides which controls are mandatory, advisory or not applicable, so confirm it before you assess any control.
+
+**How to determine it**
+
+| Type | What you own |
+|---|---|
+| **A1** | Both the messaging interface and the communication interface, on your premises. This is the fullest footprint. |
+| **A2** | The messaging interface. The communication interface is at a service provider. |
+| **A3** | A SWIFT connector on your premises for application-to-application connectivity. You have no full interfaces locally. |
+| **A4** | Your own customer connector (server or application) that connects application-to-application to a provider's or SWIFT's services, including API-based connectors. |
+| **B** | No SWIFT-specific local footprint. You use a GUI or browser, or you are fully outsourced (for example to a service bureau). |
+
+**Practical steps**
+1. Inventory every SWIFT-related component: interfaces, connectors, HSMs, operator workstations and middleware. Record where each one is hosted and who operates it.
+2. Map your connectivity, covering SWIFT-facing flows and any provider, bureau or cloud involvement.
+3. Match this to the definitions above. If you use a provider, identify exactly which layer is yours.
+4. Get the result agreed by your SWIFT programme owner, your assessor and, where relevant, your provider. Check Swift's official CSCF v2026 architecture definitions in the Knowledge Centre.
+
+**Why it matters**
+- **Scope.** For example, Control 1.2 (OS Privileged Account Control) is not applicable to A3 or A4 in the skill's matrix. Control 2.4 (Back-Office Data Flow Security) is mandatory for A1 to A4 but not applicable to B.
+- **Reclassification risk in v2026.** Customer client connectors are now in mandatory assessment scope under 14 controls (1.2, 1.3, 1.4, 2.2, 2.3, 2.6, 2.7, 3.1, 4.1, 4.2, 5.1, 5.4, 6.1, 6.4). Some users who thought they were B now classify as A4, which adds controls such as 2.4.
+- **Attestation accuracy.** Attesting against the wrong type means attesting against the wrong control set. Counterparties and supervisors see the result, and your assessor will challenge it.
+- **Outsourcing.** Using a service bureau does not transfer accountability. Under Control 2.8 you remain responsible, you must review the bureau's own attestation annually, and your contracts must carry CSP obligations.
+
+Per-control applicability can change between cycles, so verify the matrix against the official document before relying on it. With about 26 days left in the attestation window, settle your architecture type this week. Everything else depends on it.

@@ -1,0 +1,25 @@
+{
+  "skill": "gdpr-compliance",
+  "prompts": [
+    {
+      "id": 456,
+      "prompt": "Tell me about the November 2026 Meta fine in Italy. Our DPO asked whether the one-stop-shop will move the case to Ireland."
+    },
+    {
+      "id": 457,
+      "prompt": "Where does the new Meta fine rank among the biggest EU privacy fines? I'm building a board slide."
+    },
+    {
+      "id": 458,
+      "prompt": "What did the EDPB adopt in November 2026 that affects our processor BCR program and our AI hiring tool?"
+    },
+    {
+      "id": 459,
+      "prompt": "A customer got a data access response from us that summarized some data categories instead of providing copies. Any recent enforcement we should worry about?"
+    },
+    {
+      "id": 460,
+      "prompt": "I read that the EDPB banned legitimate interest for marketing in its new guidelines. Do we need consent for everything now?"
+    }
+  ]
+}

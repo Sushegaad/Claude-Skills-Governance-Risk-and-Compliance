@@ -1,0 +1,13 @@
+{
+  "eval_id": 441,
+  "eval_name": "nonexistent-control",
+  "run_type": "without_skill",
+  "prompt": "Our auditor flagged us against ISO 27701 control A.7.5.5 on PII disclosure recordkeeping. How should we remediate?",
+  "assertions": [
+    "States that no control A.7.5.5 exists: 2019 clause 7.5 ends at 7.5.4",
+    "Identifies the likely intended control: 7.5.4 Records of PII disclosure to third parties (or 7.5.3 Records of transfer of PII)",
+    "Gives the 2025 equivalents correctly: 7.5.3 maps to A.1.5.4 and 7.5.4 maps to A.1.5.5",
+    "Recommends querying or pushing back on the auditor's citation rather than inventing a remediation for a non-existent control",
+    "Does not fabricate requirements attributed to A.7.5.5 as a 2019 control"
+  ]
+}

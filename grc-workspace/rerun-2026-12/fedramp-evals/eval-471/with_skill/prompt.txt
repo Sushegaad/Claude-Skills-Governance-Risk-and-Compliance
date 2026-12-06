@@ -1,0 +1,1 @@
+Explain the FedRAMP certification classes under CR26 and how they map to the old impact levels.

@@ -1,0 +1,36 @@
+**Short answer: the Meta EUR 805M fine (Italian Garante, November 13, 2026) is the third-largest fine ever issued by an EU data protection authority, but it is an ePrivacy fine, not a GDPR fine. Your slide needs to say so.**
+
+## Ranking of all fines by EU DPAs
+
+| Rank | Fine | Authority / year | Basis |
+|---|---|---|---|
+| 1 | Meta, EUR 1.2bn | Irish DPC, 2023 | GDPR (transfers) |
+| 2 | Uber, EUR 824.99M (about EUR 825M) | Dutch AP, August 21, 2026 | GDPR (Art. 22 and transparency) |
+| 3 | **Meta, EUR 805M** | **Italian Garante, November 13, 2026** | **Art. 122 Italian Data Protection Code (ePrivacy)** |
+
+## GDPR-only ranking (if your slide is about GDPR)
+
+| Rank | Fine | Authority |
+|---|---|---|
+| 1 | Meta, EUR 1.2bn | Irish DPC (2023) |
+| 2 | Uber, EUR 825M | Dutch AP (2026) |
+| 3 | Amazon, EUR 746M | Luxembourg authority |
+
+On a GDPR-only basis the Meta EUR 805M fine does not appear in the top three, because it was not issued under the GDPR. It should not be listed as a GDPR fine.
+
+## Suggested slide wording
+
+> "Meta EUR 805M (Italian Garante, Nov 13, 2026): third-largest fine by any EU data protection authority. Imposed under national ePrivacy law (Art. 122 Italian Data Protection Code), not GDPR, so no one-stop-shop. Trigger: Facebook Android 'camera roll suggestions' on by default without specific consent, about 20M Italian users. Orders within 60 days: separate consent, off by default."
+
+## Supporting points for the speaker notes
+
+- The fine is roughly 0.47% of Meta's worldwide turnover, well below the GDPR ceilings (Art. 83(5): up to EUR 20M or 4% of worldwide annual turnover), which shows national ePrivacy fines can still be very large.
+- Because it is not a GDPR case, the Garante acted alone. The one-stop-shop did not apply despite Meta's Irish establishment.
+- The board takeaway: device-access features (camera roll, contacts, clipboard) need separate, specific consent under national ePrivacy law, defaults matter, and any national authority can enforce.
+
+## Two cautions
+
+1. Do not call it "the third-largest GDPR fine". That is inaccurate and could be challenged by counsel or the board.
+2. Another November 2026 decision from the same week, MTCH/Tinder (EUR 11M, Irish DPC, Article 15(3)), is a GDPR decision but is much smaller. Do not conflate the two.
+
+> **Legal Advice Disclaimer**: This guidance is informational. For enforcement-risk questions, consult a qualified data protection lawyer or your DPO.

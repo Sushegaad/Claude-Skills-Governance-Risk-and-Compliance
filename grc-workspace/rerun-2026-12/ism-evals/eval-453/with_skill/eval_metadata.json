@@ -1,0 +1,13 @@
+{
+  "eval_id": 453,
+  "eval_name": "cicd-controls",
+  "run_type": "with_skill",
+  "prompt": "What does the December 2026 ISM require for our CI/CD pipelines?",
+  "assertions": [
+    "Pipeline definitions maintained as version-controlled source code with the same review and approval as application code (ISM-2210)",
+    "Code merged to release or integration branches reviewed and approved by an authorised reviewer other than the author (ISM-2222)",
+    "Ephemeral per-build environments provisioned per build and destroyed afterwards (ISM-2216), isolated from the control plane (ISM-2217)",
+    "Third-party actions and plugins pinned to approved versions (ISM-2220) and a 24-hour quarantine on newly published third-party artefacts (ISM-2230)",
+    "Pipeline credentials least-privilege and short-lived (ISM-2225) with stored secrets rotated at least every 90 days (ISM-2228)"
+  ]
+}

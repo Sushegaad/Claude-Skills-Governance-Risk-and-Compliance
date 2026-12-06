@@ -1,0 +1,16 @@
+Under the SWIFT Customer Security Programme (CSP), all SWIFT users must submit an annual attestation against the current Customer Security Controls Framework (CSCF) via the KYC Security Attestation (KYC-SA) application, with the submission window typically running from around July to December 31. Since CSCF v2024, the attestation has had to be supported by an independent assessment.
+
+If you don't complete it by December 31:
+1. Your attestation lapses. Attestations are valid for 12 months. Without a fresh one, your status in KYC-SA becomes "expired" or "not attested", and that is visible to counterparties.
+2. Counterparty visibility. Your counterparties can query your attestation status and compliance data in KYC-SA. Under the CSP policy, SWIFT can report non-compliance, including users who have failed to submit, to the relevant local supervisors or regulators. This reporting is part of the CSCF's compliance enforcement and applies to non-attesting users and, from the 2022 cycle onward, to users who attest to non-compliance with mandatory controls.
+3. Commercial and regulatory consequences. Partners may restrict or review exposure, request additional assurance, or apply enhanced due diligence. Regulators (for example, national central banks and payment system overseers) can ask about it. Some banks make attestation a contractual or onboarding condition.
+4. SWIFT's remedy. SWIFT's policy states that it may report users who have not submitted to the community and supervisors. I'm not aware of SWIFT disconnecting a user solely for late attestation. The usual sanction is reputational and supervisory.
+5. Self-attestation of non-compliance. If you cannot meet a mandatory control, you should still submit by the deadline, showing the control as non-compliant with a plan. That is better than not submitting.
+
+If you are close to the deadline:
+- Submit what you have, with an honest status, and update later. You can revise before the deadline. After the deadline, you could usually submit late, but you will have a gap.
+- Contact your SWIFT account manager.
+- Make sure your independent assessment is documented and signed.
+- Keep evidence for each mandatory control.
+
+I'd confirm current deadlines and policy wording in the SWIFT Customer Security Programme documents (the Customer Security Controls Policy), since details are updated annually.

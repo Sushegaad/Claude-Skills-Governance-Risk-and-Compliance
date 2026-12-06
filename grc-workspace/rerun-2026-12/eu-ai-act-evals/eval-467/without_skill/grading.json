@@ -1,0 +1,33 @@
+{
+  "eval_id": 467,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "States Article 50(2) applies to synthetic TEXT as well as audio, image, and video content",
+      "passed": true,
+      "evidence": "generate synthetic audio, image, video or text to ensure outputs are marked"
+    },
+    {
+      "text": "States the legacy-system deadline: providers of systems placed on the market before August 2, 2026 had to comply by December 2, 2026, so the deadline has passed",
+      "passed": false,
+      "evidence": "Says grace period runs to about February 2, 2027 and that they are still inside it; wrong"
+    },
+    {
+      "text": "Attributes the deadline to Article 111(4) as added by Regulation (EU) 2026/1744",
+      "passed": false,
+      "evidence": "No Art. 111(4) or Reg. 2026/1744"
+    },
+    {
+      "text": "Advises immediate remediation: implement machine-readable marking now and document the remediation timeline",
+      "passed": false,
+      "evidence": "Advises implementing before a (wrongly assumed) grace period ends; does not treat as already overdue"
+    },
+    {
+      "text": "Notes the obligation covers GPAI-based systems and that transparency-obligation penalties are the exposure",
+      "passed": false,
+      "evidence": "No mention of GPAI-based systems; penalties noted but assertion needs both"
+    }
+  ],
+  "total": 5,
+  "passed": 1
+}

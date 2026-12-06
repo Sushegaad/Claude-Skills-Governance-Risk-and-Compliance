@@ -1,0 +1,29 @@
+Since CSCF v2024, SWIFT requires that the annual attestation be supported by an independent assessment, either internal (a second or third line function independent of the team that operates the controls, such as internal audit or compliance) or external (a third-party assessor, such as an audit firm or a SWIFT-listed CSP assessment provider). Here is a preparation plan.
+
+1. Fix the scope.
+- Confirm your architecture type (A1 to A4 or B), your SWIFT BICs and environments, and the CSCF version in force.
+- List all in-scope components: interfaces, HSMs, operator PCs, jump servers, middleware, back-office connectors, and the service providers involved.
+- Draw a network and data-flow diagram showing the secure zone.
+
+2. Pick the assessor.
+- Check independence (no operational involvement), competence (relevant certifications such as CISA, CISSP, CISM, or SWIFT-specific experience), and objectivity. For external assessors, check their experience with CSP assessments. Keep their credentials as part of the record.
+
+3. Build the control evidence pack. For each applicable mandatory control (and any advisory ones you attest to):
+- Control description and owner, implementation narrative.
+- Evidence: configurations, screenshots, policies, access reviews, patch records, vulnerability scan reports, logs, incident response plans and test results.
+- Tests the assessor will perform: inspection, inquiry, observation, re-performance.
+Pay special attention to commonly-failed controls: 1.1 (environment segregation), 1.2 (privileged account control), 2.2 (security updates), 2.7 (vulnerability scanning), 4.2 (multi-factor authentication), 5.1 (logical access control), 5.4 (physical and logical password storage), 6.4 (logging and monitoring), and 7.1 (incident response planning). Also, check 2.1 (internal data flow security) and 2.6.
+
+4. Do a pre-assessment.
+- Self-assess against each control, fix gaps, and track remediation with owners and dates. Don't leave gaps for the assessor to find.
+
+5. Run the assessment.
+- Walkthroughs, evidence requests, testing, and a findings report with a rating for each control (compliant, non-compliant, not applicable with justification).
+- Agree on the remediation and re-test process.
+
+6. Attest and submit.
+- Senior management reviews the results, and the attestation is submitted in KYC-SA by December 31. The assessor's details and the independent assessment confirmation are included. Keep the assessment report for counterparties and supervisors, because they may request it, and SWIFT can run a community-standard assessment review.
+
+7. Timing. Start 4 to 6 months before the deadline, with the fieldwork in Q3, so you leave time for remediation.
+
+Check SWIFT's Independent Assessment Framework for the expected assessment procedures and templates.

@@ -1,0 +1,33 @@
+{
+  "eval_id": 461,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "Corrects the premise: honoring opt-out preference signals is mandatory under the CCPA regulations, and November 2026 enforcement targeted exactly this",
+      "passed": false,
+      "evidence": "Corrects premise but cites no November 2026 enforcement; says it cannot speak to late 2026"
+    },
+    {
+      "text": "Cites FedEx: $2,975,000 (November 10, 2026) for OOPS failures and claiming not to sell or share while running cross-context behavioral advertising",
+      "passed": false,
+      "evidence": "FedEx not cited"
+    },
+    {
+      "text": "Cites Hertz ($1.55 million, November 17) and/or Polaris ($910,986 joint action with the Minnesota AG, November 19)",
+      "passed": false,
+      "evidence": "Hertz/Polaris not cited"
+    },
+    {
+      "text": "Mentions the December 4, 2026 rulemaking to expressly recognize GPC and require honoring signals before deploying trackers, and/or the Opt Me Out Act (browsers must offer signals, January 2027)",
+      "passed": false,
+      "evidence": "No December 4 rulemaking or Opt Me Out Act"
+    },
+    {
+      "text": "Does not call FedEx the largest CalPrivacy fine; recommends immediate GPC implementation with testing",
+      "passed": true,
+      "evidence": "Implement GPC detection ... Test it with a GPC-enabled browser and keep evidence"
+    }
+  ],
+  "total": 5,
+  "passed": 1
+}

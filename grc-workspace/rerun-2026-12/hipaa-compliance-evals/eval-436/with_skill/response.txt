@@ -1,0 +1,42 @@
+**Short answer: No. The new rule does not give you 60 days. It shortens the access deadline to 15 calendar days.**
+
+**Plain-language summary:** The November 2026 Privacy Rule final rule (91 FR 74848, published Nov. 19, 2026) rewrote the right of access at 45 CFR §164.524. The old structure was 30 days plus one 30-day extension, which is 60 days at most. The new structure is faster, not slower.
+
+**What the final rule requires (§164.524(b)(2))**
+- Respond "as soon as practicable, but no later than **15 calendar days**."
+- You may take **one** extension of up to 30 days. You must give the individual a written statement of the reason within the initial 15 days.
+- If another law (for example, a state law) sets a shorter period, that shorter period is treated as practicable. Your policy should follow the shortest applicable deadline.
+
+**Where the "60 days" probably came from**
+- The 60-day periods still apply to the **right to amend (§164.526)** and the **accounting of disclosures (§164.528)**. Each allows 60 days plus one 60-day extension.
+- The old access rule (30 days plus a 30-day extension) also totals 60 days. That is the superseded structure.
+- The breach notification outer limit is 60 days (§164.404). It is unrelated to access.
+
+**Key dates for your policy update**
+
+| Milestone | Date |
+|---|---|
+| Final rule published | Nov. 19, 2026 |
+| Effective date | **Jan. 19, 2027** |
+| Compliance date | **July 19, 2027** |
+| BAA transition (revised §164.532(e)) | Until renewal or modification on or after July 19, 2027, or **Jan. 18, 2028** at the latest |
+
+Until July 19, 2027, the current timing continues to apply. Do not write 60 days into the new policy. Write 15 calendar days plus one 30-day extension, effective July 19, 2027.
+
+**Other access-policy changes to build in at the same time**
+1. Free inspection, and free internet-based access to ePHI (portal, or a personal health app via certified API) (§164.524(c)(4)(ii)).
+2. A fee schedule posted on your website and available at the point of service (new §164.525).
+3. A right to direct electronic copies from an EHR to a third party (new §164.524(d)), with the same 15 plus 30 day timing.
+4. A bar on unreasonable verification measures (§164.514(h)(2)(v)).
+5. The .50 flat-fee method and the 2016 fee guidance are superseded.
+
+**Action items**
+1. Update the access procedure and staff scripts to 15 calendar days plus one written 30-day extension.
+2. Build tracking in your EHR or request log so the day-15 trigger and the extension notice are visible.
+3. Check state law for shorter deadlines.
+4. Update the NPP, fee schedule, and BAAs on the timeline above.
+5. Retrain the workforce before July 19, 2027, and keep the training records for 6 years.
+
+OCR is actively enforcing access timeliness. Its Right of Access Initiative reached its 55th action in August 2026 (Azul Vision, 0,000, records delivered about 2 years late).
+
+*This guidance is for informational purposes only and does not constitute legal advice. For formal compliance determinations, consult a qualified HIPAA attorney or compliance officer.*

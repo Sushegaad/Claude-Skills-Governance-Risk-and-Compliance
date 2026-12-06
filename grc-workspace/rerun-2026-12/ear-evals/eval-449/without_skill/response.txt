@@ -1,0 +1,17 @@
+It is quite urgent, and I would treat it as a high priority gap, with one caveat about what the rules currently require. I cannot confirm the status of the rule in December 2026, so verify.
+
+Why it matters:
+- Historically, the Entity List restrictions applied only to the listed entity itself. BIS guidance (the 2014 guidance on Entity List, Unverified List, and MEU) said that entities owned 50 percent or more by listed parties were not automatically restricted, though BIS urged caution, and it was a red flag.
+- On September 29, 2025, BIS issued an interim final rule, commonly called the Affiliates Rule, extending Entity List and Military End User List license requirements to entities that are 50 percent or more owned, directly or indirectly, individually or in the aggregate, by one or more listed parties. That is the type of calculation (aggregate ownership across multiple listed parties, indirect chains) that a screening tool without rollups cannot do.
+- After the US-China trade arrangement, BIS suspended the rule for one year starting around November 10, 2025. That suspension would be set to end around November 2026, unless it was extended, modified, or terminated. I do not know what happened, so check the Federal Register right away. If the rule resumed, then every party with 50 percent aggregate ownership by listed entities carries the same license requirement as the Entity List party.
+
+Even with the rule suspended, your gap remains a risk:
+- BIS enforcement uses knowledge standard and red flags. Shipping to an unlisted subsidiary majority owned by a listed party is a classic red flag, and OFAC's own 50 percent rule is already the standard for sanctions, so a tool lacking ownership rollups is also weak for OFAC compliance.
+- Penalties under ECRA can reach about 300,000 dollars per violation or twice the transaction value, plus potential criminal liability and denial of export privileges.
+
+What to do:
+1. Confirm the current status of the Affiliates Rule today.
+2. In the short term, add a manual ownership check for high-risk transactions (China, Hong Kong, Macau, Russia, and transshipment hubs), using sources such as corporate registries and commercial ownership databases (for example Dun and Bradstreet, Orbis, or Sayari).
+3. Obtain ownership certifications from customers and distributors.
+4. Select or upgrade a screening tool that supports ownership data and aggregated 50 percent logic, and run a lookback screening on your customer base.
+5. Document the interim controls and the remediation plan, and include it in your compliance program and training.

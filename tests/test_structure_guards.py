@@ -56,8 +56,11 @@ FORBIDDEN = {
         "Arts. 55-A to 55-L",                    # invented range
     ],
     "iso27701": [
-        "A.7.5.5",                               # invented 2019 control
+        # invented 2019 control: forbid affirmative use (table cell or definition),
+        # while the negative-constraints block may name it to deny it exists
+        "| A.7.5.5", "A.7.5.5 |", "(A.7.5.5)", "A.7.5.5:",
         "Annex A \u2014 28 controls", "Annex A - 28 controls",  # fabricated 2019 count
+        "around October 31, 2026",               # CB transition is Oct 31, 2027 (Dec 2026 wave)
     ],
     "swift-csp": [
         "1.3A", "1.5A", "2.9A",                  # mandatory controls mis-marked advisory
@@ -74,6 +77,15 @@ FORBIDDEN = {
     "gdpr-compliance": [
         "Senior Responsible Individual (SRI) must be designated",  # dead DPDI provision
     ],
+    # December 2026 wave guards (FACTS-2026-12-WAVE.md)
+    "hipaa-compliance": [
+        "no finalized 2021 Privacy Rule amendments",  # superseded by 91 FR 74848 (Nov 19, 2026)
+        "no later than 30 days after receipt",        # access is now 15 days + one 30-day extension
+    ],
+    "ism": [
+        "the June 2026 ISM update",              # skill re-pinned to December 2026 release
+        "48 hours (exploit exists)",             # patching SLA replaced by vuln mgmt framework
+    ],
     "saudi-arabia-grc": [
         "Levels 3-4 require in-Kingdom", "Levels 3\u20134 require in-Kingdom",  # repealed CCRF v2 scheme
     ],
@@ -89,6 +101,7 @@ FORBIDDEN = {
     ],
     "ccpa": [
         "30-day cure period** applies to AG",       # defunct since Jan 1, 2023
+        "largest CCPA enforcement ever",            # Disney superlative disturbed by FedEx $2.975M (Dec 2026 wave)
     ],
     "soc2": [
         "CC6.4 | Access credentials",               # real CC6.4 = physical access
@@ -110,6 +123,7 @@ FORBIDDEN = {
     "ear": [
         "ACE — Additional Permissive",           # exception symbol is APR
         "ACE - Additional Permissive",
+        "was never formally rescinded",          # AI Diffusion Rule rescinded Nov 19, 2026 (Dec 2026 wave)
     ],
     "itar": [
         "Form DV-1",                             # invented; real form is DSP-83

@@ -1,0 +1,13 @@
+{
+  "eval_id": 468,
+  "eval_name": "fixed-dates",
+  "run_type": "without_skill",
+  "prompt": "Our HR-tech product is Annex III high-risk. I heard the 2027 deadline is conditional and will slip if harmonised standards aren't ready. What's our plan?",
+  "assertions": [
+    "Corrects the premise: December 2, 2027 for Annex III high-risk systems is a FIXED date in the adopted text, with no conditional standards-linked mechanism",
+    "States the other fixed dates accurately: Annex I product-embedded systems August 2, 2028; public-authority backstop August 2, 2030",
+    "States the standards reality: only EN 18286:2026 (quality management, Article 17) is cited in the Official Journal, so most requirements lack presumption-of-conformity coverage",
+    "Recommends starting the compliance build now (about 12 months out): risk management, data governance, technical documentation, human oversight",
+    "Mentions national regulatory sandboxes (operational by August 2, 2027) as a support route or otherwise gives accurate supporting mechanisms"
+  ]
+}

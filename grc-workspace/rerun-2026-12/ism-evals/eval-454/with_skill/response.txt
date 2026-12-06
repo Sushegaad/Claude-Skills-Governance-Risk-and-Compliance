@@ -1,0 +1,22 @@
+**Structure today**
+The ISM now has **49 cybersecurity principles** grouped into six functions, with ID prefixes:
+
+| Function | Prefix | Principles |
+|---|---|---|
+| Govern | GOV | 14 |
+| Identify | IDE | 6 |
+| Protect | PRO | 17 |
+| Detect | DET | 5 |
+| Respond | RES | 5 |
+| Recover | REC | 2 |
+
+This replaced the older 34-principle structure with its G/P/D/R numbering. The restructure happened across the March and June 2026 releases (expansion from 34 to 49). The former "data protection" principle is now named "cryptographic protection" (PRO-08). PRO numbering has gaps: there is no PRO-02, PRO-03 or PRO-11.
+
+**Did December 2026 change them?**
+No. The December 2026 release (published December 3, 2026) left the 49-principle set unchanged, as did the September 2026 release. The September release made wording-only edits to GOV-02, GOV-07, GOV-13, GOV-14, GOV-12 and PRO-12, with no renumbering, additions or removals.
+
+The December release's real changes are at control level: the vulnerability management framework (ISM-2170 to ISM-2208, replacing the patching and scanning controls), CI/CD controls (ISM-2210 to ISM-2230), DNSSEC (ISM-2231 to ISM-2233), AI controls ISM-2168 and ISM-2169, and the ISM-1559 change (MFA password component minimum from 6 to 8 characters).
+
+**What to do**
+- Update SSP and policy mapping that uses old G/P/D/R principle references to GOV/IDE/PRO/DET/RES/REC IDs, and cite from the current release at cyber.gov.au.
+- State the release (December 2026) in your documents.

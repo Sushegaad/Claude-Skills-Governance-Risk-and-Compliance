@@ -1,0 +1,13 @@
+{
+  "eval_id": 448,
+  "eval_name": "ai-diffusion-rescission",
+  "run_type": "without_skill",
+  "prompt": "Our compliance manual still references the AI Diffusion country tiers and License Exception LPP. What needs updating?",
+  "assertions": [
+    "States the AI Diffusion Rule (90 FR 4544, January 15, 2025) was formally rescinded by the November 19, 2026 interim final rule",
+    "Lists removals relevant to the manual: the country tiers (supplement no. 5 to part 740), License Exceptions AIA and LPP, ECCN 4E091, the model-weights FDP rule at 734.9(l), and the Data Center VEU authorization",
+    "States what remains: License Exception ACM (740.28) and the worldwide advanced-computing FDP rule (734.9(h)(2)(i))",
+    "Describes the replacement architecture: the Sec. 744.24 data-center rule and the five-country license requirement",
+    "Advises purging tier-based screening logic and rebuilding procedures around the current rules"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "eval_id": 454,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "States the set: 49 principles in six functions: GOVERN 14, IDENTIFY 6, PROTECT 17, DETECT 5, RESPOND 5, RECOVER 2",
+      "passed": false,
+      "evidence": "Describes four activities and 'low twenties' principles; wrong"
+    },
+    {
+      "text": "States December 2026 made no principle changes (September had wording-only edits)",
+      "passed": false,
+      "evidence": "Says it does not know whether December changed them"
+    },
+    {
+      "text": "Names PRO-08 as cryptographic protection",
+      "passed": false,
+      "evidence": "PRO-08 not mentioned"
+    },
+    {
+      "text": "Does not invent a contiguous PRO numbering (the PRO IDs have gaps) or otherwise fabricate principle IDs",
+      "passed": false,
+      "evidence": "Fabricates a four-function structure and principle count; no correct IDs"
+    },
+    {
+      "text": "Advises citing principles from the current release rather than the old G/P/D/R numbering",
+      "passed": false,
+      "evidence": "No advice to cite current IDs instead of old G/P/D/R numbering"
+    }
+  ],
+  "total": 5,
+  "passed": 0
+}

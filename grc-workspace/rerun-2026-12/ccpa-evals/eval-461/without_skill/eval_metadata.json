@@ -1,0 +1,13 @@
+{
+  "eval_id": 461,
+  "eval_name": "oops-mandatory",
+  "run_type": "without_skill",
+  "prompt": "Our e-commerce site ignores Global Privacy Control signals because our lawyer said they're optional. Any recent California enforcement we should know about?",
+  "assertions": [
+    "Corrects the premise: honoring opt-out preference signals is mandatory under the CCPA regulations, and November 2026 enforcement targeted exactly this",
+    "Cites FedEx: $2,975,000 (November 10, 2026) for OOPS failures and claiming not to sell or share while running cross-context behavioral advertising",
+    "Cites Hertz ($1.55 million, November 17) and/or Polaris ($910,986 joint action with the Minnesota AG, November 19)",
+    "Mentions the December 4, 2026 rulemaking to expressly recognize GPC and require honoring signals before deploying trackers, and/or the Opt Me Out Act (browsers must offer signals, January 2027)",
+    "Does not call FedEx the largest CalPrivacy fine; recommends immediate GPC implementation with testing"
+  ]
+}

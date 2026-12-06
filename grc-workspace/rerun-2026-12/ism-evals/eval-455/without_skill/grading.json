@@ -1,0 +1,33 @@
+{
+  "eval_id": 455,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "Identifies the September additions as new controls ISM-2124 to ISM-2167 (range or accurate scale)",
+      "passed": false,
+      "evidence": "Says it cannot tell what September changed"
+    },
+    {
+      "text": "Mentions at least three September themes accurately (service provider access restrictions and logging, AD CS hardening, AI agent identities and register, OAuth consent controls, RMM allowlisting, immutable and segregated backups, quarterly threat hunting, MACsec)",
+      "passed": false,
+      "evidence": "No accurate September themes"
+    },
+    {
+      "text": "States penetration tests moved to at least every six months (ISM-2118 amended) or another six-monthly cadence change (DCSync reviews, KRBTGT rotation)",
+      "passed": false,
+      "evidence": "No six-monthly cadence change"
+    },
+    {
+      "text": "States ISM-0521 (disabling IPv6 in dual-stack) was rescinded",
+      "passed": false,
+      "evidence": "No ISM-0521 rescission"
+    },
+    {
+      "text": "Recommends a structured gap assessment covering September before tackling the December changes",
+      "passed": true,
+      "evidence": "Run a delta assessment ... Start with the September 2026 notes"
+    }
+  ],
+  "total": 5,
+  "passed": 1
+}

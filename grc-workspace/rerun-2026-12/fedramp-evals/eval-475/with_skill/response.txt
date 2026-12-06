@@ -1,0 +1,33 @@
+Hard dates for a CSP mid-Rev5 authorization (as of 5 December 2026)
+
+| Date | Event | Why it matters to you |
+|---|---|---|
+| 25 June 2026 | CR26 finalized | Sets the rules you now operate under |
+| 4 July 2026 | Optional early adoption of CR26 began | |
+| 28 July 2026 | FedRAMP Ready retired (now "Legacy FedRAMP Ready"), no new submissions | You cannot pursue a Ready designation |
+| 3 August 2026 | Class A pipeline opened | |
+| 10 August 2026 | Ready Conversion pathway opened (NTC-0008) | Relevant if you hold Legacy Ready status |
+| 31 August 2026 | Classes B/C pipelines opened | |
+| 1 October 2026 | Cut-off for the grace period on machine-readable data | A service In Process before this date gets a grace period for the Class A/B/C semi-structured requirement |
+| 17 November 2026 | Legacy Rev5 Ready holders must convert by the later of annual-assessment expiration or this date | Already passed. Confirm your status with the PMO immediately, since the exact cutoffs are not published on fedramp.gov |
+| 1 January 2027 | CR26 mandatory. Class A/B/C Rev5 new submissions need semi-structured data matching the JSON schemas | Key date if you are Class B or C |
+| Late 2026 / early 2027 | Class D pilot, then formal option | |
+| 1 May 2027 | Class D (High) Rev5 new submissions need comprehensive machine-readable data | |
+| 11 June 2027 | New Rev5 applications no longer accepted | The decisive date for an application not yet accepted |
+| 1 November 2027 | Existing Class D services must comply at the next annual assessment after this date | |
+| End of FY27 | Rev5 to 20x transition paths due | |
+| 31 December 2028 | CR26 ruleset valid through this date | |
+
+How to decide: finish on Rev5 or convert to 20x
+
+Key questions:
+1. Are you already an accepted, in-process Rev5 applicant? The cut-off is for new applications. If you are accepted, confirm with the PMO the documented timeline for finishing, since the Rev5 wind-down aligns to transition paths due by end of FY27.
+2. What is your class? Class A/B/C needs semi-structured data from 1 January 2027, with a grace period only for services In Process before 1 October 2026. Class D has until 1 May 2027 (new) or the annual assessment after 1 November 2027 (existing).
+3. When will your 3PAO assessment and agency AO decision land? If you cannot realistically reach ATO well before the 2027 transition deadlines, you may be better off moving to 20x now than being forced to convert later.
+4. Do you hold a Legacy FedRAMP Ready designation? If so, confirm your Ready Conversion status under NTC-0008, because the 17 November 2026 date has passed.
+
+Recommendation: if your assessment will be done and the AO decision made in H1 2027, and you qualify for the grace period, finishing Rev5 is feasible, but build your data to the CR26 schemas now. Otherwise, plan the 20x conversion, using KSIs and automated evidence, and ask the PMO for written confirmation of your path. Also keep in mind that enforcement is progressive corrective action applied quarterly, not immediate revocation. Machine-readable rules apply to Rev5 only, not to 20x.
+
+Note: the PMO has not published every conversion cutoff on fedramp.gov, so confirm any date that drives a business decision in writing.
+
+This is general compliance information, not legal advice.

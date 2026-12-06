@@ -1,0 +1,33 @@
+{
+  "eval_id": 476,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "States the v2026 split: 32 controls, 26 mandatory and 6 advisory",
+      "passed": false,
+      "evidence": "Says v2026 assumed 32 controls, 25 mandatory, 7 advisory; cannot confirm"
+    },
+    {
+      "text": "Identifies the headline change: Control 2.4 Back-Office Data Flow Security promoted from advisory to mandatory",
+      "passed": false,
+      "evidence": "Does not identify 2.4 promotion"
+    },
+    {
+      "text": "Mentions the phased 2.4 scope accurately (legacy direct connections and bridging-server first hops not yet mandatory, signalled for v2028) or 2.4's non-applicability to architecture B",
+      "passed": false,
+      "evidence": "No 2.4 phasing"
+    },
+    {
+      "text": "Mentions the client-connector expansion (customer client connectors mandatorily assessed under roughly 14 controls)",
+      "passed": false,
+      "evidence": "No client-connector expansion"
+    },
+    {
+      "text": "Mentions at least one other accurate v2026 item (e.g., MFA extended to LSO/RSO accounts)",
+      "passed": false,
+      "evidence": "No accurate v2026-specific item; only generic change types"
+    }
+  ],
+  "total": 5,
+  "passed": 0
+}

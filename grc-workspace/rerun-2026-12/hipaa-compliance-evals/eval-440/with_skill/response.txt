@@ -1,0 +1,32 @@
+**Short answer:** Yes, both changes are real. The November 2026 Privacy Rule final rule (91 FR 74848, Nov. 19, 2026) **removes the written acknowledgment requirement** for direct treatment providers, and it requires an **NPP rewrite** under §164.520. The rule is effective **Jan. 19, 2027**. **Compliance, including the updated NPP, is due by July 19, 2027.** There is no NPP-specific transition extension.
+
+**Acknowledgments**
+- The requirement for direct treatment providers to obtain a signed NPP acknowledgment, or to document a good-faith effort, is removed.
+- The old rule still applies until the compliance date. Keep collecting signatures until **July 19, 2027**, then retire the workflow. Keep prior acknowledgments for the 6-year retention period.
+- You must still **provide** the NPP at first service delivery, on request, and on your website (§164.520(c)).
+
+**Required NPP changes**
+
+| Change | Detail |
+|---|---|
+| Header wording | "**Health**" information replaces "Medical" information |
+| Fee information | Must appear in the header |
+| Designated contact person | State the individual's right to discuss the notice with a designated contact person, with a name or title, phone number, and email address |
+| Access rights | Describe the access rights, including the right to direct electronic EHR copies to a third party |
+| Inmate exception | Removed |
+
+Health plans continue the existing rules: distribute at enrollment, remind members at least once every 3 years, and redistribute or post within 60 days after a material revision.
+
+**Related items to align**
+- 15-calendar-day access timeline, with one 30-day extension.
+- Posted fee schedule (new §164.525).
+- Do not add reproductive-health language. Most of the 2024 reproductive health rule was vacated (*Purl v. HHS*, June 2025), and the final rule does not reinstate it. Part 2 NPP provisions and their **Feb. 16, 2026** compliance date stand.
+
+**Action plan**
+1. Q1 2027: Draft the revised NPP from the template, using your organization's name and effective date placeholders.
+2. Q2 2027: Counsel review, then post on the website and update the intake packet.
+3. By July 19, 2027: Publish the notice, stop collecting acknowledgments, and update the compliance checklist.
+4. Train front desk staff on the new process and the contact person role.
+5. Keep documentation for 6 years.
+
+*This guidance is for informational purposes only and does not constitute legal advice. For formal compliance determinations, consult a qualified HIPAA attorney or compliance officer.*

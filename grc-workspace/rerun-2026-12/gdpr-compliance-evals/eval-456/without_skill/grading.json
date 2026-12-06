@@ -1,0 +1,33 @@
+{
+  "eval_id": 456,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "States the fine: EUR 805 million by the Italian Garante, decision November 13, 2026",
+      "passed": false,
+      "evidence": "Says it has no information on the fine"
+    },
+    {
+      "text": "States the legal basis correctly: Article 122 of the Italian Data Protection Code (ePrivacy), not GDPR articles",
+      "passed": false,
+      "evidence": "No Art. 122; analyses under GDPR"
+    },
+    {
+      "text": "Answers the DPO question directly: because the ePrivacy framework has no one-stop-shop, the case does not move to the Irish DPC",
+      "passed": false,
+      "evidence": "Implies the DPC would be lead under Arts 56/60; wrong direction"
+    },
+    {
+      "text": "Describes the conduct: the Facebook camera-roll-suggestions feature accessing device photos without specific informed consent, on by default, around 20 million Italian Android users",
+      "passed": false,
+      "evidence": "No description of conduct"
+    },
+    {
+      "text": "Mentions the corrective orders: separate specific consent and off-by-default within 60 days",
+      "passed": false,
+      "evidence": "No orders mentioned"
+    }
+  ],
+  "total": 5,
+  "passed": 0
+}

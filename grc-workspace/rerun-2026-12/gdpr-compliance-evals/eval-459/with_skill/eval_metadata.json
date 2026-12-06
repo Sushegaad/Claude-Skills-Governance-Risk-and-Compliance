@@ -1,0 +1,13 @@
+{
+  "eval_id": 459,
+  "eval_name": "dsar-copies",
+  "run_type": "with_skill",
+  "prompt": "A customer got a data access response from us that summarized some data categories instead of providing copies. Any recent enforcement we should worry about?",
+  "assertions": [
+    "Cites the MTCH (Tinder) decision: EUR 11 million, Irish DPC, announced November 13, 2026",
+    "States the ground: Article 15(3), the right to obtain a COPY of personal data, with summaries or omitted categories without notice being the violation",
+    "Mentions the reprimand and the order to bring processing into compliance within 3 months",
+    "Advises providing actual copies unless a documented exception applies, and noting any omissions with reasons to the data subject",
+    "Recommends remediating the DSAR workflow or template promptly given the direct parallel"
+  ]
+}

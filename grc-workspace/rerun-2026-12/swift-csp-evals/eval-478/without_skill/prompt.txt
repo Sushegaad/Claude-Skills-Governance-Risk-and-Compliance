@@ -1,0 +1,1 @@
+How do we determine our SWIFT architecture type, and why does it matter?

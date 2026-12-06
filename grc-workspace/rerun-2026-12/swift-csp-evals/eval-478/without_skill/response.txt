@@ -1,0 +1,22 @@
+SWIFT classifies each user's local SWIFT infrastructure into an architecture type. The type determines which CSCF controls apply, and whether they are mandatory or advisory for you.
+
+The types (as defined in recent CSCF versions):
+- A1: Full stack. You own or control the entire SWIFT infrastructure stack, including the messaging interface, the communication interface, SWIFT-connected applications, and the secure zone. The largest control set.
+- A2: Partial stack. You have a messaging interface and communication interface but connect the SWIFT-related applications differently (e.g. the general-purpose or middleware layer is partly outside), meaning part of the stack runs in your environment.
+- A3: Connector architecture. You use a connector (e.g. a SWIFT Alliance Lite2 AutoClient or a third-party connector) to link your own back-office applications to a service provider's SWIFT interface.
+- A4: Connector architecture, with a lighter footprint where the user has a messaging interface at a service provider and connects through a connector on a user-operated machine.
+- B: No local SWIFT user footprint; the user connects via a service bureau or other user and has no user-operated SWIFT infrastructure. The smallest control set.
+(Note: my recollection of the exact A2/A3/A4 definitions is imperfect, so treat my descriptions as indicative and confirm against the CSCF's architecture diagrams.)
+
+How to determine yours:
+1. Identify every SWIFT-related component: interfaces (Alliance Access, Alliance Gateway, Alliance Web Platform, Alliance Lite2), the HSM, the connector and the service-provider boundary.
+2. Map the data flow from your back office to SWIFT, and determine where the messaging interface and communication interface are hosted and by whom.
+3. Compare your setup to the CSCF's architecture diagrams, which show the user-controlled components for each type.
+4. If you use multiple setups (for example, a main bank with a connector for a subsidiary), SWIFT expects the attestation to reflect the highest-risk architecture or to be done per BIC or environment.
+5. Confirm with your SWIFT account manager or service bureau, and document your rationale.
+
+Why it matters:
+- Scoping of mandatory and advisory controls. For example, a user in type B would not need to apply controls that concern the local operator PC or the secure zone to the same degree.
+- Your attestation is filed against that type. A wrongly chosen type could mean under-scoping controls, which an independent assessor or counterparty could flag.
+- Assessment effort and cost scale with type.
+- Service providers that host your infrastructure carry some responsibility, but you remain accountable for attesting that their controls meet CSCF requirements, so you need evidence from them.

@@ -1,0 +1,20 @@
+**What happened**
+A BIS final rule, 91 FR 76148, published November 25, 2026 and effective November 23, 2026, added 7 entities in Malaysia, Singapore and Thailand to the Entity List (Supplement No. 4 to Part 744):
+- Malaysia: MSFusion Sdn. Bhd., PT Megaspeed International, Speedmatrix Sdn Bhd
+- Singapore: Apex Enterprise Solutions (Singapore) Private Limited, Megaspeed International Pte. Ltd., Swiftdata Pte. Ltd.
+- Thailand: Megaspeed (Thailand) Co., Ltd.
+
+License requirement: all items subject to the EAR (including EAR99), with a presumption of denial review policy. License exceptions are generally unavailable. Savings clause: December 23, 2026 (shipments already en route or contracted under the savings provisions only to that date; verify eligibility carefully).
+
+**Why your reseller channel is exposed**
+Your Malaysian and Thai resellers could sell to, or be owned by, these entities, and servers may contain advanced chips. Also, since the November 19, 2026 IFR (91 FR 74970), a license is required for 3A090/4A090 and .z items to Indonesia, Malaysia, Singapore, Thailand and Brazil unless the US-headquartered end-user carve-out applies with Sec. 743.10 reporting. Servers with such chips sold through resellers need an authorization path regardless of the Entity List.
+
+**What to do**
+1. Immediately screen all customers, resellers, consignees and end users in the region against the 7 names, aliases and addresses; use the Consolidated Screening List.
+2. Look back: review shipments since mid-2026 to Malaysia, Singapore and Thailand for any dealings with these parties. If you find unlicensed shipments, stop the flow, preserve records and evaluate a voluntary self-disclosure to OEE under Sec. 764.5 (initial notification promptly, full submission within 180 days).
+3. Freeze open orders involving matches. Do not ship or service them; escalate to the export control officer.
+4. Obtain reseller end-user and end-use statements and downstream sales certifications; require disclosure of ultimate customers for advanced servers; add termination and audit rights.
+5. Ownership: the Affiliates Rule (50 percent ownership) is stayed to January 10, 2027, so build ownership rollups into screening before then, and apply them now to Megaspeed-linked structures as a risk-based measure.
+6. Red flags (Supp. 3 to Part 732): reluctance on end-use, unusual routing through Singapore/Malaysia/Thailand, payments from third countries. Document your review.
+7. Classify your server SKUs (3A090/4A090/.z or other) and record the authorization determination per order.
+8. Keep records for 5 years (Part 762) and update the ECP manual and training.

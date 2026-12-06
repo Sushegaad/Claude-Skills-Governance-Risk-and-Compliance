@@ -1,0 +1,28 @@
+**Short answer: your consultant's claim is not supported. ISO/IEC 27701:2025 did not add new AI or cloud privacy controls.**
+
+ISO 27701 helps organizations demonstrate privacy governance aligned with GDPR and similar laws. For the 2025 edition (published 14 October 2025), the controls break down as follows.
+
+**What the 2025 edition actually contains**
+- **78 controls** in Annex A: A.1 controller (31), A.2 processor (18), A.3 shared security (29).
+- **No new privacy controls.** The 31 controller and 18 processor controls carry over 1:1 from 2019 under new numbering (see Annex F, Table F.1).
+- **A.3** is a rationalization of the 2019 Clause 6 security guidance (90+ sub-clauses) into 29 standalone controls drawn from ISO 27001/27002:2022. It is a restructuring, not wholesale new requirements.
+- Changes that are real: standalone status (ISO 27001 not required), its own Clauses 4 to 10, Annex B implementation guidance, and mapping annexes C (29100), D (GDPR), E (27018/29151), F (2019 correspondence).
+
+**Where cloud and AI topics already sit**
+
+| Topic | Existing controls |
+|---|---|
+| Cloud providers and sub-processors | A.1.2.7, A.2.5.7 to A.2.5.9, A.3.10 (supplier agreements) |
+| Cross-border cloud transfers | A.1.5.2 to A.1.5.4, A.2.5.2 and A.2.5.3 |
+| Encryption and keys | A.3.26 |
+| Logging and access | A.3.25, A.3.9 |
+| AI profiling, automated decisions | A.1.3.11 (automated decision making), A.1.2.6 (DPIA), A.1.4.3 (limit processing) |
+| Test and training data | A.3.31, A.1.4.2, A.1.4.5 |
+
+**Recommended response to the consultant**
+1. Ask for the specific control IDs and clause numbers they are citing.
+2. Check them against Table F.1 and the Annex A tables. Any unnumbered "AI control" cannot be verified.
+3. If your concern is AI governance, the appropriate management system is a separate standard, ISO/IEC 42001:2023. It shares the High-Level Structure with 27701, so integration is possible.
+4. Do not add controls to your SoA that are not in the standard. Use existing controls to cover AI and cloud risks, and document the rationale in the risk treatment plan.
+
+Your real transition work is renumbering and A.3 evidence mapping before **31 October 2028**.

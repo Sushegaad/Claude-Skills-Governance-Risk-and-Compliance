@@ -1,0 +1,36 @@
+Recommended path: FedRAMP 20x at Class C (Moderate)
+
+Why
+
+- FedRAMP 20x is now the primary authorization pathway, built on Key Security Indicators (KSIs), machine-readable evidence, modular API-driven submissions and automated validation.
+- The Rev5 route is winding down: new Rev5 applications are not accepted after 11 June 2027. A new SaaS that starts Rev5 now would spend 2027 trying to beat that cut-off and would then face a transition to 20x by the end of FY27.
+- Legacy FedRAMP Ready is gone. It was retired and relabelled Legacy FedRAMP Ready on 28 July 2026, with no new submissions. There is no Ready step to plan for.
+- JAB P-ATO is fully suspended, and the FedRAMP PMO is the sole authorization body. Do not plan around a JAB route.
+
+Your target
+
+Moderate maps to Class C under CR26 (NTC-0004). The Class B and C pipelines opened on 31 August 2026, so you can enter now. CR26 becomes mandatory on 1 January 2027.
+
+Option comparison
+
+| Option | Fit for you |
+|---|---|
+| Class C via FedRAMP 20x (full certification) | Best match for Moderate customers, with continuous authorization and automated evidence |
+| Class A via Program Certification | Open since 3 August 2026. Entry through an external framework (initially SOC 2 Type II). Once a federal customer uses the service you have 12 months to begin transition to Class B or higher. Useful as a fast on-ramp if you already hold SOC 2 Type II, but it is not a Moderate authorization |
+| Rev5 legacy package | Possible for complex systems during the transition, but not recommended for a new entrant given the 11 June 2027 cut-off |
+
+A sensible sequence: if you hold a SOC 2 Type II and need a federal pilot customer quickly, take Class A while building toward Class C. Otherwise go straight to Class C.
+
+Action plan (next 90 days)
+
+1. Define the authorization boundary. Everything that processes, stores or transmits federal data must be inside it. Document external services, or ensure they are FedRAMP-authorized.
+2. Choose a FedRAMP-authorized IaaS (for example AWS GovCloud or Azure Government) so you can inherit physical, and some network, controls. Use GovCloud region endpoints and FIPS endpoints.
+3. Run a readiness and gap assessment against NIST SP 800-53 Rev 5 Moderate (323 controls and enhancements). Pay particular attention to MFA on all accounts, FIPS 140-2/3 validated cryptography, TLS 1.2 or higher, 100 percent vulnerability scan coverage, audit logs retained 90 days online and 1 year in total, and the new PT and SR families.
+4. Set up the Security Inbox (required since 5 January 2026, no CAPTCHAs or barriers).
+5. Map your evidence to KSIs and the CR26 JSON schemas. Class C semi-structured data applies to new Rev5 submissions from 1 January 2027, and 20x has its own machine-readable model.
+6. Engage a FedRAMP-recognized 3PAO. Under A2LA R311, a 3PAO that helped write your SSP cannot assess the same CSO for 2 years.
+7. Plan for ConMon from day one: monthly scans, POA&M updates, and an annual assessment.
+
+Caveat: some CR26 and 20x details, such as class-based control counts, are still being published, so confirm current requirements with the PMO and fedramp.gov before committing budget.
+
+This is general compliance information, not legal advice.

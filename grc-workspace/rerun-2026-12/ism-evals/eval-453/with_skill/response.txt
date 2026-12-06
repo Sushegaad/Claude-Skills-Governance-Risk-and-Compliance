@@ -1,0 +1,28 @@
+The December 2026 ISM (published December 3, 2026) adds a software supply chain and CI/CD control set, **ISM-2210 to ISM-2230**, under the software development guidelines (Chapter 16). Key requirements:
+
+| Area | Requirement | Control |
+|---|---|---|
+| Pipeline as code | Pipeline definitions maintained as version-controlled code, with the same review as application code | ISM-2210 |
+| Execution | Pipelines run only by authorised identities and triggers | ISM-2212 |
+| Stage integrity | Stage sequence enforced | ISM-2214 |
+| Bypass | Emergency bypasses time-limited and logged | ISM-2215 |
+| Build isolation | Ephemeral, per-build environments | ISM-2216 |
+| Third-party actions | Pinned to approved versions | ISM-2220 |
+| Code review | Non-author review and approval before merge to release or integration branches | ISM-2222 |
+| Signing | Release signing centrally logged | ISM-2223 |
+| Deployment | No self-authorised production deployments | ISM-2224 |
+| Credentials | Least-privilege, short-lived pipeline credentials | ISM-2225 |
+| Secrets | Pipeline secrets rotated at least every 90 days | ISM-2228 |
+| Artefacts | 24-hour quarantine on newly published third-party artefacts | ISM-2230 |
+
+These build on September 2026 controls: dependency pinning (ISM-2154) and reproducible builds (ISM-2155). Also relevant: workload credential controls (ISM-2141 to ISM-2148) and, for AI-assisted development, ISM-2168 and ISM-2169.
+
+**Implementation steps**
+1. Move pipeline configuration into repositories with branch protection and CODEOWNERS; require a reviewer other than the author.
+2. Use ephemeral runners, short-lived OIDC or dynamic credentials, and a secrets manager with 90-day maximum rotation.
+3. Pin actions and dependencies by version or digest; add a 24-hour hold before consuming newly published packages.
+4. Enforce environment protections so the person who approves a deployment is not the one who triggers it.
+5. Centralise logs for signing, bypasses, approvals and deployments.
+
+**Audit evidence**
+Branch protection settings, pipeline definitions with commit history, approval records, runner configuration, secret rotation logs, bypass register, signing logs and artefact quarantine settings. Pair this with vulnerability management evidence under ISM-2170 to ISM-2208, since hardening and pipeline answers include remediation timeframes and status reporting (for example, active exploitation: mitigate in 1 hour, remediate in 24 hours, ISM-2183).

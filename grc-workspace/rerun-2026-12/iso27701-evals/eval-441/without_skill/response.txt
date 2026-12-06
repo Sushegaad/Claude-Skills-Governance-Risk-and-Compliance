@@ -1,0 +1,22 @@
+A caveat first: I do not recall a control numbered A.7.5.5 in the 2019 edition of ISO/IEC 27701, so please confirm which edition and which control your auditor means.
+
+In ISO/IEC 27701:2019, Annex A (controllers) clause A.7.5 covers PII sharing, transfer and disclosure, with these controls as I remember them:
+- A.7.5.1 Identify and document basis for PII transfer between jurisdictions
+- A.7.5.2 Countries and international organizations to which PII can be transferred
+- A.7.5.3 Records of transfer of PII
+- A.7.5.4 Records of PII disclosure to third parties
+
+The recordkeeping control on disclosure is A.7.5.4 (and the processor equivalent in Annex B is B.8.5.3 on records of PII disclosure to third parties). If the auditor cited A.7.5.5, they may be using the 2025 edition numbering, a transposed number, or a typo, and you should ask for the exact control text and the finding wording. The 2025 edition was restructured and renumbered, so use its mapping table.
+
+Whatever the numbering, remediation for a disclosure-records finding usually looks like this:
+1. Understand the gap. Ask the auditor what was missing: no records at all, incomplete fields, records not covering all disclosures (legal requests, subprocessors, regulators), or no review.
+2. Define the scope. Include every disclosure of PII to third parties: processors and subprocessors, affiliates, law enforcement and legal requests, auditors, and any transfers.
+3. Create a disclosure register with fields such as date and time, what PII categories and data subjects, which recipient, purpose, legal basis, who authorized, method of transfer, the contract or DPA reference, whether it was cross-border and the transfer mechanism, and a retention date.
+4. Link to the data inventory and ROPA so the records agree with Article 30 type documentation if GDPR applies.
+5. Build the process. Make recording part of onboarding vendors, change management, and legal request handling. Automate logging where possible, for example from DLP, API gateways, and ticketing.
+6. Assign ownership and a review cadence (for example quarterly reconciliation against the vendor list).
+7. Protect the records and keep them for a defined period, aligned with your retention schedule.
+8. Document the corrective action under clause 10 (nonconformity and root cause analysis), update the Statement of Applicability, and capture evidence: the policy, the register with sample entries, and the review records.
+9. Test with a sample trace from a vendor contract to a register entry before the follow-up audit.
+
+Present the root cause and corrective action plan to your certification body with dates.

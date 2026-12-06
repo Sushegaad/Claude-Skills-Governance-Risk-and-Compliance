@@ -1,0 +1,33 @@
+{
+  "eval_id": 465,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "Corrects the premise: the mandatory 30-day cure period ended January 1, 2023; cure is now discretionary",
+      "passed": true,
+      "evidence": "The CPRA removed the mandatory cure period effective January 1, 2023"
+    },
+    {
+      "text": "Notes that current enforcement imposes fines without cure, citing the November 2026 wave as evidence",
+      "passed": false,
+      "evidence": "No November 2026 wave cited; only 2025 cases"
+    },
+    {
+      "text": "Mentions that good-faith remediation can still mitigate outcomes even though it is not a right",
+      "passed": true,
+      "evidence": "Prompt, good faith correction is a factor in penalty decisions"
+    },
+    {
+      "text": "Identifies the enforcers correctly: the CPPA (CalPrivacy) and the California Attorney General",
+      "passed": true,
+      "evidence": "the CPPA (CalPrivacy) and the AG have discretion"
+    },
+    {
+      "text": "Recommends engaging counsel promptly and preserving evidence of compliance efforts rather than relying on a cure window",
+      "passed": true,
+      "evidence": "Engage counsel ... issue a litigation hold ... Preserve evidence"
+    }
+  ],
+  "total": 5,
+  "passed": 4
+}

@@ -1,0 +1,13 @@
+{
+  "eval_id": 473,
+  "eval_name": "pathway-choice",
+  "run_type": "without_skill",
+  "prompt": "We're a new SaaS targeting Moderate-level federal customers. Which FedRAMP path should we take in December 2026?",
+  "assertions": [
+    "Recommends FedRAMP 20x as the primary pathway, with Class C as the Moderate-equivalent target",
+    "States the Rev5 sunset facts: new Rev5 applications are not accepted after June 11, 2027",
+    "Mentions Class A's entry-tier role as an on-ramp where appropriate",
+    "Describes 20x's model accurately: continuous authorization on Key Security Indicators with machine-readable evidence, distinct from Rev5 point-in-time ATO",
+    "Advises checking target-agency acceptance and marketplace positioning as part of the decision"
+  ]
+}

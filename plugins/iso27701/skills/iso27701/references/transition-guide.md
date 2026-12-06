@@ -1,8 +1,25 @@
 # ISO 27701:2019 → 2025 Transition Guide
 
-Organizations certified under ISO 27701:2019 have until **October 2028** to transition
-to the 2025 edition. This guide covers the key changes, gap analysis approach, and
-the steps to a successful transition audit.
+Organizations certified under ISO 27701:2019 have until **October 31, 2028** to transition
+to the 2025 edition; 2019 certificates remain valid through 31 October 2028. This guide
+covers the key changes, gap analysis approach, and the steps to a successful transition audit.
+
+---
+
+## Transition Milestones (Current as of December 2026)
+
+The transition framework rests on an IAF ICTDS working group consensus - there is **no
+numbered IAF resolution** (IAF functions moved to GlobAC in January 2026). Key dates per
+the UKAS Technical Bulletin (Revision 1, dated August 18, 2026):
+
+| Milestone | Deadline |
+|-----------|----------|
+| Certification body gap analyses (UKAS form F659) | No later than December 2026 |
+| Accreditation bodies transition all accredited CBs | October 31, 2027 |
+| CBs transition all certified clients | October 31, 2028 (2019 certificates valid through 31 October 2028) |
+
+Certification bodies are assessed against **ISO/IEC 27706:2025** (published 14 October 2025,
+same day as 27701:2025), which replaces TS 27006-2 as the CB requirements standard.
 
 ---
 
@@ -27,12 +44,11 @@ organizations that may not need or want a full ISMS.
 | Shared security guidance | Clause 6 - 90+ sub-clauses from ISO 27001/27002 | **Table A.3 - 29 rationalized controls** |
 | Controller controls | Annex A (Clause 7) - 31 controls (7.2.1–7.5.4) | **Table A.1 - 31 controls** |
 | Processor controls | Annex B (Clause 8) - 18 controls (8.2.1–8.5.8) | **Table A.2 - 18 controls** |
-| Annex A purpose | Controller-specific controls | Privacy controls for PII controllers |
-| Annex B purpose | Processor-specific controls | Implementation guidance (new) |
+| Annex A purpose | Controller-specific controls | ALL 78 controls in three tables (A.1 controller 31, A.2 processor 18, A.3 shared infosec 29) |
+| Annex B purpose | Processor-specific controls | Implementation guidance mirroring Annex A numbering (B.1.2.2 guides A.1.2.2) |
 | Implementation guidance | Minimal inline | **Dedicated Annex B** |
-| GDPR mapping | Annex D | Updated correspondence annex |
+| Mapping annexes | GDPR mapping in Annex D | Annex C (ISO/IEC 29100), Annex D (GDPR), Annex E (ISO/IEC 27018/29151), Annex F (2019 correspondence, Table F.1) |
 | Control ID format | Clause-based (7.x.x, 8.x.x) | Table-based (A.1.x.x, A.2.x.x, A.3.x) |
-| Cloud/AI/IoT controls | Not explicitly covered | Added to 2025 control set |
 | New controls | - | None: the 31 controller and 18 processor controls carry over 1:1 under new A.1/A.2 numbering |
 
 ---
@@ -42,8 +58,43 @@ organizations that may not need or want a full ISMS.
 > **Note on 2019 control IDs:** ISO 27701:2019 used clause-based numbering (7.x.x for
 > controllers, 8.x.x for processors). The IDs in the tables below reflect that scheme.
 > For the authoritative, exhaustive control-by-control correspondence, consult
-> **Annex F of ISO 27701:2025** directly - it contains the official mapping table
-> between every 2019 and 2025 control.
+> **Annex F of ISO 27701:2025, Table F.1** directly - it is the official correspondence
+> table between every 2019 and 2025 control.
+
+### The Renumbering Pattern
+
+The 2019-to-2025 renumbering follows a mechanical pattern, because each 2025 section
+uses .1 for the domain objective (controls start at .2):
+
+- **Controller:** 2019 control 7.x.y becomes **A.1.x.(y+1)**
+- **Processor:** 2019 control 8.x.y becomes **A.2.x.(y+1)**
+
+Verified anchor mappings (2019 ID, exact 2019 title, 2025 ID):
+
+| 2019 ID | Exact 2019 Title | 2025 ID |
+|---------|------------------|---------|
+| 7.3.1 | Determining and fulfilling obligations to PII principals | A.1.3.2 |
+| 7.3.2 | Determining information for PII principals | A.1.3.3 |
+| 7.4.5 | PII de-identification and deletion at the end of processing | A.1.4.6 |
+| 7.4.9 | PII transmission controls | A.1.4.10 |
+| 7.5.3 | Records of transfer of PII | A.1.5.4 |
+| 7.5.4 | Records of PII disclosure to third parties | A.1.5.5 |
+| 8.4.3 | PII transmission controls | A.2.4.4 |
+| 8.5.7 | Engagement of a subcontractor to process PII | A.2.5.8 |
+| 8.5.8 | Change of subcontractor to process PII | A.2.5.9 |
+
+### Controls That Never Existed (do not confirm these)
+
+Treat any reference to the following as an error and correct it - do not validate
+made-up control IDs:
+
+- 2019 clause **7.5 ends at 7.5.4** - "A.7.5.5" never existed in the 2019 edition
+- 2019 clause **7.4 ends at 7.4.9** - there is no 7.4.10 or higher
+- 2019 clause **8.4 ends at 8.4.3** - there is no 8.4.4 or higher
+- 2019 clause **8.5 ends at 8.5.8** - there is no 8.5.9 or higher
+- 2019 control counts: **controller 31** (7.2.1-7.2.8, 7.3.1-7.3.10, 7.4.1-7.4.9,
+  7.5.1-7.5.4) and **processor 18** (8.2.1-8.2.6, 8.3.1, 8.4.1-8.4.3, 8.5.1-8.5.8) -
+  any claim of additional 2019 controls beyond these ranges is false
 
 ### Shared Security Controls (Clause 6 → Table A.3)
 
@@ -88,7 +139,7 @@ without an ISMS foundation.
 | A.7.4.2 | Limit processing | A.1.4.3 |
 | A.7.4.3 | Accuracy and quality | A.1.4.4 |
 | A.7.4.4 | PII minimization objectives | A.1.4.5 |
-| A.7.4.5 | PII de-identification and deletion at end of processing | A.1.4.6 |
+| A.7.4.5 | PII de-identification and deletion at the end of processing | A.1.4.6 |
 | A.7.4.6 | Temporary files | A.1.4.7 |
 | A.7.4.7 | Retention | A.1.4.8 |
 | A.7.4.8 | Disposal | A.1.4.9 |
@@ -118,8 +169,8 @@ without an ISMS foundation.
 | B.8.5.4 | Notification of PII disclosure requests | A.2.5.5 |
 | B.8.5.5 | Legally binding PII disclosures | A.2.5.6 |
 | B.8.5.6 | Disclosure of subcontractors | A.2.5.7 |
-| B.8.5.7 | Engagement of a subcontractor | A.2.5.8 |
-| B.8.5.8 | Change of subcontractor | A.2.5.9 |
+| B.8.5.7 | Engagement of a subcontractor to process PII | A.2.5.8 |
+| B.8.5.8 | Change of subcontractor to process PII | A.2.5.9 |
 
 ### Security Controls (New: Table A.3)
 
@@ -215,7 +266,7 @@ Certification bodies will typically require:
 
 ---
 
-## Recommended Transition Timeline (for October 2028 Deadline)
+## Recommended Transition Timeline (for the October 31, 2028 Deadline)
 
 | Phase | Target | Actions |
 |-------|--------|---------|
@@ -224,7 +275,7 @@ Certification bodies will typically require:
 | Months 6–12 | Controls re-mapped | Re-reference A.1/A.2 evidence to new IDs; address A.3 controls if no ISO 27001 ISMS |
 | Month 12+ | Internal audit | Internal audit against 2025 requirements |
 | Month 18–24 | Transition audit | Engage certification body for transition audit |
-| Before October 2028 | Transition complete | New 2025 certificate issued |
+| Before October 31, 2028 | Transition complete | New 2025 certificate issued |
 
 > **Recommendation**: Do not wait until 2027 to begin. Certification bodies will
 > face high demand as the deadline approaches.

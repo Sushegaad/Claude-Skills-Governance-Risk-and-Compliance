@@ -19,19 +19,19 @@
 
 ## Risk Tier Overview
 
-> ⚠️ **AI Omnibus (May 2026):** Extended Annex III deadline to **2 Dec 2027** and Annex I deadline to **2 Aug 2028**. The original 2 Aug 2026 and 2027 dates in the regulation text are superseded.
+> ⚠️ **Digital Omnibus (Reg. (EU) 2026/1744, in force July 27, 2026):** Extended the Annex III deadline to **2 Dec 2027** and the Annex I deadline to **2 Aug 2028**, as **fixed calendar dates** with no conditional standards-linked mechanism. The original 2 Aug 2026 and 2027 dates in the regulation text are superseded. A backstop requires high-risk systems used by public authorities to comply by **2 Aug 2030** (Art. 111(2)).
 
 | Tier | Regulation Path | Key Obligation | Applies From |
 |------|----------------|----------------|--------------|
-| **Prohibited** | Art. 5 | Complete ban - 8 categories from 2 Feb 2025; 9th (nudification/CSAM) from 2 Dec 2026 | 2 Feb 2025 / 2 Dec 2026 |
-| **High Risk - Annex III** | Art. 6(2) + Annex III | Full conformity regime | **2 Dec 2027** (AI Omnibus) |
-| **High Risk - Annex I** | Art. 6(1) + Annex I | Full conformity regime | **2 Aug 2028** (AI Omnibus) |
-| **Limited Risk** | Art. 50 | Transparency disclosure only | 2 Aug 2026 (new systems); 2 Dec 2026 grace period for pre-existing |
+| **Prohibited** | Art. 5 | Complete ban - original 8 categories from 2 Feb 2025; Art. 5(1)(ba)/(bb) (nudification/CSAM) in force since 2 Dec 2026 | 2 Feb 2025 / 2 Dec 2026 (both in force) |
+| **High Risk - Annex III** | Art. 6(2) + Annex III | Full conformity regime | **2 Dec 2027** (fixed; Digital Omnibus) |
+| **High Risk - Annex I** | Art. 6(1) + Annex I | Full conformity regime | **2 Aug 2028** (fixed; Digital Omnibus) |
+| **Limited Risk** | Art. 50 | Transparency disclosure only | 2 Aug 2026 (new systems); pre-Aug 2026 systems: Art. 50(2) marking deadline passed 2 Dec 2026 (Art. 111(4)) |
 | **Minimal / No Risk** | - | Voluntary codes of conduct | - |
 
 ---
 
-## Art. 5 - Prohibited AI Practices (applies from 2 February 2025 for original 8; 2 Dec 2026 for 9th)
+## Art. 5 - Prohibited AI Practices (original 8 apply since 2 February 2025; Art. 5(1)(ba)/(bb) since 2 December 2026)
 
 **Commission guidance:** The AI Office published guidelines on all prohibited AI practices on **4 February 2025**, with practical examples for each category. Commission also published three studies on Art. 5 in **May 2026**. Always consult these alongside the article text.
 
@@ -66,8 +66,12 @@ Real-time RBI systems in publicly accessible spaces for law enforcement purposes
 
 **Procedural requirements for exceptions:** Prior judicial or independent administrative body authorization (post-hoc authorization within 24 hours for urgency); fundamental rights impact assessment; registration in EU AI database; report to market surveillance authority after each use. **Prohibited:** use to identify protected attributes.
 
-### 5(1)(i) - Non-Consensual Sexually Explicit / Intimate Imagery and CSAM *(AI Omnibus, applies from 2 Dec 2026)*
-AI systems capable of generating **non-consensual sexually explicit or intimate imagery** (including so-called "nudification" or "nudify" applications), or **child sexual abuse material (CSAM)**.
+### 5(1)(ba) and 5(1)(bb) - Non-Consensual Sexually Explicit / Intimate Imagery and CSAM *(Digital Omnibus, in force since 2 Dec 2026)*
+Two prohibitions added by Reg. (EU) 2026/1744, applying since **2 December 2026** (Art. 113 third para point (a) as amended), together with supporting paragraphs Art. 5(1a)/(1b):
+- **Art. 5(1)(ba):** AI systems capable of generating **non-consensual sexually explicit or intimate imagery** (including so-called "nudification" or "nudify" applications)
+- **Art. 5(1)(bb):** AI systems capable of generating **child sexual abuse material (CSAM)**, per Directive 2011/93/EU Arts. 2(c)/(e)
+
+The Commission issued a press release on the nudification-app ban on December 2, 2026, and opened a consultation the same day on a draft addendum to the prohibited-practices guidelines covering (ba)/(bb), running to January 8, 2027.
 
 **Safe harbour:** A system benefits from a safe harbour if it has **effective technical safeguards** that reliably prevent the prohibited outputs from being generated, even when the user attempts to do so. The safe harbour is lost if the safeguards are bypassed or deactivated.
 
@@ -172,7 +176,7 @@ AI safety components managing or used in safety-critical management of: road tra
 
 ## Art. 50 - Limited Risk Transparency Obligations (applies from 2 August 2026)
 
-> **Implementation status (May 2026):** The AI Office published a **Code of Practice on Marking and Labelling of AI-generated Content** (1st draft Dec 2025; 2nd draft 5 March 2026; finalisation expected Q2 2026) and opened consultation on **draft Art. 50 transparency guidelines in May 2026**. No formal implementing act has been adopted yet. For pre-existing systems on market before 2 Aug 2026, a grace period applies until **2 December 2026** for the machine-readable marking requirement (Art. 50(2)).
+> **Implementation status (December 2026):** The AI Office published a **Code of Practice on Marking and Labelling of AI-generated Content** (1st draft Dec 2025; 2nd draft 5 March 2026) and opened consultation on **draft Art. 50 transparency guidelines in May 2026**. For systems placed on the market before 2 Aug 2026, the grace period for the machine-readable marking requirement (Art. 50(2)) **ended on 2 December 2026** (Art. 111(4)) - providers of synthetic-content generating AI systems, including GPAI, must now comply.
 
 ### Chatbots and AI Interaction Systems (Art. 50(1))
 Providers must ensure users are informed they are interacting with an AI system, unless:

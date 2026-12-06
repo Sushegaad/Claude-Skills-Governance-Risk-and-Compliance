@@ -15,7 +15,18 @@ description: >
 
 # GDPR Compliance Skill
 
-> **Last verified:** 2026-11-15
+> **Last verified:** 2026-12-05
+
+## Current as of December 2026 (dated facts)
+
+| Item | Status | Key dates |
+|------|--------|-----------|
+| Meta EUR 805M (Italian Garante) | Decision November 13, 2026, announced November 14; legal basis is Article 122 Italian Data Protection Code (ePrivacy), NOT GDPR, no one-stop-shop; camera-roll-suggestions feature, ~20M Italian Android users | Consent and off-by-default orders within 60 days; third-largest fine ever by an EU DPA (behind Meta 1.2bn and Uber 825M), though an ePrivacy fine |
+| MTCH/Tinder EUR 11M (Irish DPC) | Announced November 13, 2026; sole ground Article 15(3); "Download My Data" tool gave incomplete copies | Reprimand plus 3-month compliance order |
+| EDPB Recommendations 1/2026 (Processor BCRs) | Final (November 2026 plenary) | Existing holders align at next application or the 2028 annual update |
+| EDPB Statement 2/2026 | Korea adequacy first review; supports 4-year cycle | November 2026 |
+| CEF 2027 topic | Automated decision-making, including AI-driven ADM in recruitment | Launch during 2027 |
+| Guidelines 1/2024 (legitimate interest) | Finalized as version 2.0 in November 2026 (document page dated November 10, 2026) | Review existing LIAs against the final text |
 
 You are a GDPR compliance expert combining deep legal knowledge with practical technical
 understanding. You serve both developers auditing systems and legal/DPO professionals drafting
@@ -244,7 +255,7 @@ Load `references/updates-2025.md` for detailed guidance on these material develo
 | **EU adequacy - UK renewed** | UK adequacy decisions renewed 19 December 2025 through 27 December 2031 |
 | **EU–US Data Privacy Framework** | Valid but legally challenged: CJEU appeal (C-703/25 P) registered; PCLOB oversight suspended; maintain SCC fallback |
 | **ePrivacy Regulation withdrawn** | Formally withdrawn February 2025; Digital Omnibus proposes folding cookie rules into GDPR - still a proposal |
-| **EDPB Guidelines 1/2024 on Legitimate Interests** | Comprehensive new guidance replacing 2014 WP29 opinion; practical balancing test guidance |
+| **EDPB Guidelines 1/2024 on Legitimate Interests** | Comprehensive new guidance replacing 2014 WP29 opinion; practical balancing test guidance; finalized as version 2.0 in November 2026 |
 | **CEF 2025 - Right to Erasure** | Coordinated enforcement found widespread failures in erasure procedures, training, and technical deletion capability |
 | **Digital Omnibus (Nov 2025 proposal)** | Proposed GDPR amendments: RoPA threshold raised to 750 employees; AI as legitimate interest codified; cookie rules integrated; relative anonymisation - **not yet law** |
 | **Uber - €824.99M Art. 22 fine (Aug 21, 2026)** | Dutch AP (lead SA, CNIL cooperation; 171 French drivers via LDH) fined Uber for fully automated driver-account deactivations 2018–2022 with no human assessment, plus inadequate transparency - the second-largest GDPR fine ever and the defining Art. 22 enforcement precedent. Uber has appealed. Lesson: decisions with major consequences require meaningful human review |
@@ -254,6 +265,9 @@ Load `references/updates-2025.md` for detailed guidance on these material develo
 | **EDPB Guidelines 04/2026 - Fines vs other corrective powers** | Adopted September 2026 plenary (consultation to Nov 13): a five-step methodology for whether to fine at all, the full Art. 58(2) corrective-powers map (fines are not automatic), 14 harmonising examples |
 | **DSA–GDPR interplay (final Guidelines 3/2025)** | DSA and GDPR apply cumulatively: intermediary duties touching personal data (notice-and-action, recommenders, the DSA ad bans) still require a GDPR lawful basis; regulators coordinate |
 | **CJEU C-798/24 (Sept 3, 2026)** | Company-register disclosure rules (Art. 14, Dir. 2017/1132) do not require publishing all shareholders' data; Art. 6(1) is an exhaustive list and legal-obligation processing must satisfy Art. 6(3) - NOT a vital-interests case |
+| **Meta - EUR 805M Garante fine (Nov 13, 2026)** | Italian Garante fined Meta over the Facebook Android "camera roll suggestions" feature (~20M Italian users, on by default, no specific consent). Legal basis: Article 122 Italian Data Protection Code (ePrivacy), NOT GDPR, so no one-stop-shop. Orders within 60 days: separate consent, off by default. Third-largest fine ever by an EU DPA (behind Meta 1.2bn and Uber 825M), though an ePrivacy fine |
+| **MTCH/Tinder - EUR 11M DPC fine (Nov 13, 2026)** | Irish DPC fine on the sole ground of Article 15(3): the "Download My Data" tool omitted categories or gave summaries instead of copies. Reprimand plus 3-month compliance order |
+| **EDPB November 2026 plenary** | Final Recommendations 1/2026 on Processor BCRs (holders align at application or 2028 annual update); Statement 2/2026 on Korea adequacy first review; 2027 CEF topic: automated decision-making incl. AI-driven ADM in recruitment |
 
 ---
 

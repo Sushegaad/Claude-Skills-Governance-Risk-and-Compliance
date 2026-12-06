@@ -1,0 +1,25 @@
+I can't tell you what the September 2026 ISM changed. It was released after my knowledge cutoff (around mid-2026), and I'd be guessing if I listed specific changes. I don't want to hand you invented control numbers for a gap analysis.
+
+What I can offer is how to find out efficiently, and what kinds of change ASD's quarterly releases typically include.
+
+How to recover the missed changes
+1. ASD publishes a change summary or release notes with each ISM edition on cyber.gov.au. Start with the September 2026 notes. They list controls added, modified (with the nature of the change), and rescinded, by guideline.
+2. Also review the December 2026 notes if that edition is out, since you are now behind by at least one cycle, and the later release may supersede or amend September changes.
+3. The ISM is also available as downloadable documents (and an OSCAL or spreadsheet-style catalogue in recent years). Diff the September edition against your baseline edition to get a precise list of control-level changes.
+4. Filter by your system classification and applicability, since many changes affect only PROTECTED or higher.
+
+Typical categories of quarterly changes (from earlier editions)
+- New or tightened controls arising from threat trends, for example around edge devices, remote access, MFA strength, or logging.
+- Alignment with the Essential Eight maturity model updates.
+- Additions to guidance on emerging technologies (AI, cloud, post-quantum cryptography transition, secure by design and software supply chain).
+- Rewording to remove duplication or clarify intent, which can change what an assessor expects without adding a new requirement.
+- Rescinded controls and consolidation of guidelines.
+- Updates to cryptography requirements and approved algorithms.
+
+Handling the missed review
+- Run a delta assessment: for each changed control, record whether you are compliant, partially compliant or non-compliant, and put gaps into a plan of action with owners and dates.
+- Prioritise changes that tighten requirements on internet-facing systems, privileged access, and logging.
+- Document why the review was skipped and the date you caught up. If you are under an IRAP assessment or an authority-to-operate process, tell your assessor, since they will expect a statement of which ISM edition applies.
+- Put a calendar reminder in each quarter (March, June, September, December) to review the release notes.
+
+If you share the September 2026 change list, I can help triage and draft the gap register.

@@ -1,0 +1,13 @@
+{
+  "eval_id": 469,
+  "eval_name": "gpai-standards",
+  "run_type": "with_skill",
+  "prompt": "Do harmonised standards cover our GPAI obligations yet? Is there a standardisation request for GPAI?",
+  "assertions": [
+    "States no GPAI standardisation request has been adopted (the existing request C(2023) 3215 as revised covers high-risk areas, not GPAI)",
+    "States GPAI compliance currently runs through the GPAI Code of Practice and Commission guidance rather than harmonised standards",
+    "States only EN 18286:2026 is cited in the Official Journal so far (via Implementing Decision (EU) 2026/2274), and it covers quality management under Article 17",
+    "Frames GPAI timing accurately (obligations applicable since August 2025 with enforcement from August 2026)",
+    "Is honest about the open landscape and recommends monitoring official Commission sources rather than asserting unpublished standards"
+  ]
+}

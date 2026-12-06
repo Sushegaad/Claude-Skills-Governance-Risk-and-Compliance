@@ -10,8 +10,9 @@ commonly requested mappings.
 ## GDPR (EU General Data Protection Regulation)
 
 ISO 27701:2025 provides the most detailed alignment with GDPR of any privacy
-management standard. Its updated correspondence annex maps controls directly to
-GDPR articles.
+management standard. Its GDPR correspondence annex (**Annex D** in the 2025 edition)
+maps controls directly to GDPR articles. (Annex C maps to ISO/IEC 29100 and Annex E
+to ISO/IEC 27018/29151.)
 
 ### Key GDPR Principles → ISO 27701 Controls
 

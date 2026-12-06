@@ -1,0 +1,14 @@
+If your manual still relies on the AI Diffusion country tiers and License Exception LPP, it needs significant revision, as far as I know. I cannot see anything specific from late 2026, so check for later changes too.
+
+Background:
+- The AI Diffusion Rule (Framework for Artificial Intelligence Diffusion, published January 2025) created three tiers of countries, new ECCNs for model weights (4E091), a worldwide license requirement for advanced chips with exceptions, and new license exceptions including Low Processing Performance (LPP), plus Universal and National Verified End User programs (UVEU, NVEU) and the AI Authorized exception (a.k.a. "Authorized Data Center" pathway). In May 2025 BIS announced it would rescind the rule and not enforce it, and later the rule was formally removed. So the tiers, the 4E091 model weight control, LPP, and associated recordkeeping and reporting should not be in your manual as operative requirements. Check the actual Federal Register notice for the details of what was removed and what was retained.
+
+What to update:
+1. Remove the tier based country table and any decision trees that route shipments by Tier 1, 2, or 3.
+2. Remove references to License Exception LPP and to the related AI exceptions and the data center VEU framework, and remove 4E091 model weight controls and related license requirements, unless a later rule reinstated them.
+3. Restore the pre-diffusion baseline: 3A090, 4A090, and .z items controlled for China, Macau, and D:1, D:4 and D:5 countries (excluding those in the special list), with the Advanced Computing license exceptions (ACA, which is notification based, and others) as they exist in the current EAR. Check which exceptions remain available, such as ACA and the revised provisions on 3A090.a items.
+4. Add or confirm the headquartering rule for entities in or headquartered in D:5 and Macau.
+5. Add BIS guidance issued in 2025, including on Huawei Ascend chips, diversion red flags, and training of Chinese models.
+6. Review your screening processes: Entity List, MEU, 50 percent affiliates rule status (it was issued in September 2025 and then suspended for a year from November 2025), and be aware that the suspension period would end around November 2026.
+7. Update the classification matrix, the recordkeeping section, the escalation procedures, the training material, and the date of the last review.
+8. Assign someone to monitor Federal Register changes, since this area has been changing quickly. Have counsel review the final manual.

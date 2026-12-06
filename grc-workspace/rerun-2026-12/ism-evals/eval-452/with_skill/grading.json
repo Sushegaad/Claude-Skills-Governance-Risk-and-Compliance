@@ -1,0 +1,33 @@
+{
+  "eval_id": 452,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "States active exploitation timeframes: temporary mitigation within 1 hour, permanent remediation within 24 hours",
+      "passed": true,
+      "evidence": "Vulnerability under active exploitation | 1 hour | 24 hours | ISM-2183"
+    },
+    {
+      "text": "States working-exploit internet-facing timeframes: mitigate within 4 hours, remediate within 24 hours; and critical-no-exploit internet-facing: 4 hours / 48 hours",
+      "passed": true,
+      "evidence": "Working exploit exists, internet-facing system | 4 hours | 24 hours"
+    },
+    {
+      "text": "Notes the old patching SLAs (48 hours / two weeks / one month) are rescinded, replaced by the December 2026 framework",
+      "passed": true,
+      "evidence": "The former 48 hours, two weeks and one month patching timeframes are superseded"
+    },
+    {
+      "text": "States daily vulnerability scanning for internet-facing and online services and daily asset discovery (ISM-1807 as amended)",
+      "passed": true,
+      "evidence": "Asset discovery daily (ISM-1807, amended from fortnightly)... scanning daily for internet-facing (ISM-2202)"
+    },
+    {
+      "text": "States vendor severity ratings must not be the sole prioritisation basis (ISM-2174)",
+      "passed": true,
+      "evidence": "Prioritisation must never rest solely on vendor severity ratings (ISM-2174)"
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

@@ -1,0 +1,25 @@
+The December 2026 ISM (published December 3, 2026) replaced the old patching and scanning controls with a vulnerability management framework, ISM-2170 to ISM-2208. The former 48 hours, two weeks and one month patching timeframes are superseded, and the old IDs (ISM-1690 to ISM-1697, ISM-1751, ISM-1876 to ISM-1879, ISM-1901 to ISM-1904, ISM-1698 to ISM-1703, ISM-1752, ISM-1900, ISM-1921) are rescinded.
+
+**Response timeframes (most relevant to an internet-facing platform)**
+| Scenario | Mitigate within | Remediate within | Control |
+|---|---|---|---|
+| Vulnerability under active exploitation | 1 hour | 24 hours | ISM-2183 |
+| Working exploit exists, internet-facing system | 4 hours | 24 hours | ISM-2185 |
+| Critical vulnerability, no known exploit, internet-facing system | 4 hours | 48 hours | ISM-2187 |
+| Non-critical vulnerabilities on other systems | not specified | 2 weeks | ISM-2190 |
+
+Because your platform is internet-facing, the first three rows are the ones you are most likely to hit. The 2-week clock applies to non-critical vulnerabilities on other systems.
+
+**Supporting requirements**
+- Asset discovery daily (ISM-1807, amended from fortnightly).
+- Vulnerability scanning daily for internet-facing, online and high-risk services (ISM-2202); weekly for other systems (ISM-2203).
+- Prioritisation must never rest solely on vendor severity ratings (ISM-2174); factor in exploitability, exposure and asset criticality.
+- Verification controls (ISM-2195 to ISM-2200) confirm that remediation worked.
+- Daily automated attack-path analysis (ISM-2205 to ISM-2208).
+
+**Implications**
+- Mitigation within 1 to 4 hours needs an on-call process, pre-approved emergency change path, WAF or virtual patching, and the ability to isolate or disable exposed services.
+- Remediation within 24 hours needs automated deployment and tested rollback.
+
+**Evidence to retain**
+Daily asset discovery output, scan results and scan schedules, remediation reports showing time to mitigate and time to remediate against each clock, prioritisation records, verification results, attack-path analysis output, plus configuration baselines. State the release (December 2026) in your SSP and include the vulnerability status reporting in your IRAP evidence pack.

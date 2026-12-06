@@ -1,0 +1,33 @@
+{
+  "eval_id": 443,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "States it is a standalone management system standard certifiable without an ISO 27001 certificate (harmonized clauses 4-10)",
+      "passed": true,
+      "evidence": "standalone management system standard, and you do not need an ISO 27001 certificate; Clauses 4 to 10"
+    },
+    {
+      "text": "States Annex A (normative) holds all 78 controls in three tables: A.1 controller (31), A.2 processor (18), A.3 shared information security (29)",
+      "passed": true,
+      "evidence": "Annex A (normative) All 78 controls ... A.1 31, A.2 18, A.3 29"
+    },
+    {
+      "text": "States Annex B is implementation guidance mirroring the control numbering, not a set of processor controls",
+      "passed": true,
+      "evidence": "Annex B Implementation guidance mirroring Annex A numbering"
+    },
+    {
+      "text": "Mentions the mapping annexes: C (ISO/IEC 29100), D (GDPR), E (27018/29151), F (correspondence with 27701:2019)",
+      "passed": true,
+      "evidence": "Annex C ISO/IEC 29100; D GDPR; E 27018 and 29151; F Correspondence with 27701:2019"
+    },
+    {
+      "text": "Mentions ISO/IEC 27706:2025 as the standard for bodies auditing and certifying PIMS",
+      "passed": true,
+      "evidence": "Certification bodies are accredited against ISO/IEC 27706:2025"
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

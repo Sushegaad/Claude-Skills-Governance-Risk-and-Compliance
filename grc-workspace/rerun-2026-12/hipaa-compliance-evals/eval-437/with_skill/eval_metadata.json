@@ -1,0 +1,13 @@
+{
+  "eval_id": 437,
+  "eval_name": "fees-and-apps",
+  "run_type": "with_skill",
+  "prompt": "A patient wants her records sent to her phone health app and asks what we can charge. What does the 2026 Privacy Rule final rule say about fees and app access?",
+  "assertions": [
+    "States access to ePHI via an internet-based method (patient portal view/download/transmit or a personal health application) must be free of charge",
+    "States in-person inspection of one's own PHI must also be free",
+    "Explains the cost-based fee limits (copying labor, supplies, postage, agreed summaries) and that the prior 2016 fee guidance including the $6.50 flat-fee method is superseded",
+    "Mentions the new fee schedule posting requirement (45 CFR 164.525: website and point of service)",
+    "Describes the personal health application transmission duty: transmit to or through the app if readily producible (164.524(c)(3))"
+  ]
+}

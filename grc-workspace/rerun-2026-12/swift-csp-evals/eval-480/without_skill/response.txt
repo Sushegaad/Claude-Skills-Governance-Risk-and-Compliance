@@ -1,0 +1,16 @@
+I don't have reliable details of CSCF v2027, so here is how I would budget based on the pattern of past versions, with explicit uncertainty.
+
+What the pattern suggests:
+1. SWIFT publishes the CSCF annually, usually in the first half of the year (often around March to July), and it applies to the attestation window running to December 31 that year (and the following July to December window). A version published in 2026 is typically the basis for the end-2026 attestation; the next version (v2027) would be released during 2026 or early 2027 and used for the attestation at end-2027, though check the version SWIFT designates for each cycle.
+2. Versions have been evolutionary. Changes are typically a few control promotions from advisory to mandatory, wording clarifications, updated guidance and scoping, and changes in the assessment framework. The structure has been stable at 32 controls (25 mandatory, 7 advisory) for several versions.
+3. Direction of travel: tighter independent assessment expectations, more emphasis on evidence and testing, closer alignment with ISO 27001, NIST CSF and related frameworks, and attention to supply chain and service-provider risk and to the newer SWIFT products and connectivity models.
+
+Budget assumptions I'd use:
+- Base case: no wholesale change. Same architecture mapping, a handful of clarifications, and perhaps one or two advisory controls becoming mandatory. Assume 5 to 15% more assessment effort in the first year of any new mandatory control, depending on how mature you are.
+- Plan an annual independent assessment (external fees often range from the low tens of thousands to well above that depending on scale, architecture, number of BICs and geographies; get quotes). Internal assessments still consume audit hours.
+- Include remediation costs for gap areas, such as MFA, vulnerability scanning, logging and monitoring, and incident response exercises.
+- Include internal time for evidence collection, which is often underestimated.
+- Reserve a contingency (roughly 10 to 20%) for newly mandatory controls or changes to the scope of assessment.
+- Consider tools for continuous evidence collection, which reduces cost each cycle.
+
+Actions: subscribe to SWIFT's CSP updates, review the draft or preview of v2027 when released (SWIFT has typically previewed changes in advance), run a gap check against any newly promoted advisory controls, treat advisory controls as if mandatory in your roadmap, and ask your assessor for quotes with a clause for scope changes. I'd verify the actual publication date and contents before finalising the budget.

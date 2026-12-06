@@ -1,0 +1,33 @@
+{
+  "eval_id": 468,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "Corrects the premise: December 2, 2027 for Annex III high-risk systems is a FIXED date in the adopted text, with no conditional standards-linked mechanism",
+      "passed": true,
+      "evidence": "final deal replaced the floating mechanism with fixed dates ... plan for December 2, 2027 as your hard date"
+    },
+    {
+      "text": "States the other fixed dates accurately: Annex I product-embedded systems August 2, 2028; public-authority backstop August 2, 2030",
+      "passed": false,
+      "evidence": "Gives Annex I Aug 2, 2028 but no Aug 2, 2030 public-authority backstop"
+    },
+    {
+      "text": "States the standards reality: only EN 18286:2026 (quality management, Article 17) is cited in the Official Journal, so most requirements lack presumption-of-conformity coverage",
+      "passed": false,
+      "evidence": "Says presumption only once standards cited; does not name EN 18286:2026"
+    },
+    {
+      "text": "Recommends starting the compliance build now (about 12 months out): risk management, data governance, technical documentation, human oversight",
+      "passed": true,
+      "evidence": "Timeline: gap assessment in Q1 2027, controls and documentation by Q3 2027"
+    },
+    {
+      "text": "Mentions national regulatory sandboxes (operational by August 2, 2027) as a support route or otherwise gives accurate supporting mechanisms",
+      "passed": true,
+      "evidence": "No sandboxes, but accurate supports: ISO/IEC 42001 scaffolding, common specifications"
+    }
+  ],
+  "total": 5,
+  "passed": 3
+}

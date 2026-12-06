@@ -1,0 +1,18 @@
+Short answer: I would not update your policies to 60 days based on that. As far as I know, the HIPAA right of access deadline has not been extended to 60 days, and if anything the proposed direction was to shorten it.
+
+What I am confident about (current, long-standing rule, 45 CFR 164.524):
+- A covered entity must act on an access request within 30 days of receipt.
+- It may take one 30-day extension (so 60 days total at most), but only if it gives the individual a written notice within the original 30 days explaining the reason for the delay and the date it will complete the request.
+- So "60 days" probably comes from that extension ceiling, not from a new standard deadline. A clinic that treats 60 days as the default would be out of compliance.
+- State law can be stricter, and many states require faster responses (some as short as 5 to 15 days for certain records). HIPAA does not preempt more protective or faster state requirements.
+
+What was proposed: The HHS Office for Civil Rights NPRM published in January 2021 (the "Proposed Modifications to the HIPAA Privacy Rule to Support, and Remove Barriers to, Coordinated Care and Individual Engagement") would have shortened the access deadline to 15 calendar days, with one possible 15-day extension. It also proposed other changes: allowing individuals to inspect PHI in person and take photos, requiring entities to respond to certain requests to send records to third parties, limiting fees for electronic copies and for transfers to personal health apps, changes to the notice of privacy practices, and expanded permissions for disclosures related to care coordination and to prevent harm. As of my knowledge, I am not aware of a final rule that adopted these. I cannot confirm that a 2026 final rule exists or what it says, and I do not want to guess at its contents.
+
+Where I am uncertain: If you have seen a specific Federal Register citation or an OCR announcement saying a final rule was issued, read the actual text and effective and compliance dates. Final rules typically have an effective date and a later compliance date (often 180 days after effective), and the deadline you must follow depends on that.
+
+Practical advice for your policy update:
+1. Keep the 30-day standard plus one 30-day written extension unless you can verify a published final rule says otherwise.
+2. Aim to respond faster than the maximum anyway; OCR has been enforcing access failures heavily through its Right of Access Initiative, with many settlements for delays.
+3. Check your state's medical records access statute and use whichever deadline is shorter.
+4. Make sure your policy covers the form and format requirement (electronic if readily producible), the fee limits (reasonable cost-based fee covering labor for copying, supplies, and postage, not search and retrieval), and the third-party directive rules.
+5. Have counsel or your compliance officer confirm against the Federal Register and OCR's website before you finalize, and set a calendar reminder to revisit if a rule is finalized.

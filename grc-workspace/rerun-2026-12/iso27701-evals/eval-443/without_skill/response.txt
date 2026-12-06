@@ -1,0 +1,13 @@
+ISO/IEC 27701:2025 was published in 2025 (I believe in October) and changed the standard's nature. The details below are from memory, so verify exact clause and annex content against the published text.
+
+Structure:
+- It is now a standalone privacy information management system (PIMS) standard, not an extension of ISO/IEC 27001 and 27002 as the 2019 edition was.
+- It follows the harmonized structure for management system standards (Annex SL): Clause 1 Scope, 2 Normative references, 3 Terms and definitions, 4 Context of the organization, 5 Leadership, 6 Planning, 7 Support, 8 Operation, 9 Performance evaluation, 10 Improvement.
+- The privacy controls sit in normative annexes: Annex A for organizations acting as PII controllers and Annex B for PII processors. The controls are organized into themes (for example conditions for collection and processing, obligations to PII principals, privacy by design and default, and sharing, transfer and disclosure for controllers, with an analogous processor set).
+- Further informative annexes provide guidance and mappings, including to ISO/IEC 27001 and 27002 and other privacy frameworks and regulations such as GDPR. I am not sure of the exact annex letters beyond A and B.
+- Because it is no longer tied to the 27001 clause numbering, the 2019 clauses 5 and 6 (with "PIMS-specific requirements related to ISO/IEC 27001") no longer exist as such.
+
+Do you need an ISO 27001 certificate?
+No, as I understand it. Since the 2025 edition is a standalone management system standard, an organization can be certified against ISO/IEC 27701:2025 without holding ISO/IEC 27001 certification. Under the 2019 edition, certification to 27701 effectively required an ISMS meeting 27001, as it was an extension. The new standard does include security-related expectations and cross-references to ISO/IEC 27002 for information security controls, so you still need appropriate security controls, and many organizations will still choose to hold both, and an integrated audit is efficient. Certification bodies will specify the audit requirements through ISO/IEC 27006-2, the accreditation requirements standard for PIMS certification bodies, and its revision, so check what your chosen certification body requires, and confirm that they are accredited for 27701:2025.
+
+Practical advice: ask your certification body for scope and prerequisites in writing, obtain the standard and the mapping annexes, and run a gap assessment against Clause 4 to 10 plus Annex A or B.

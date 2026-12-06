@@ -1,0 +1,33 @@
+{
+  "eval_id": 459,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "Cites the MTCH (Tinder) decision: EUR 11 million, Irish DPC, announced November 13, 2026",
+      "passed": false,
+      "evidence": "No MTCH/Tinder decision; says it cannot point to recent enforcement"
+    },
+    {
+      "text": "States the ground: Article 15(3), the right to obtain a COPY of personal data, with summaries or omitted categories without notice being the violation",
+      "passed": true,
+      "evidence": "Article 15(3) requires 'a copy of the personal data' ... not a mere list of categories"
+    },
+    {
+      "text": "Mentions the reprimand and the order to bring processing into compliance within 3 months",
+      "passed": false,
+      "evidence": "No reprimand or 3-month order"
+    },
+    {
+      "text": "Advises providing actual copies unless a documented exception applies, and noting any omissions with reasons to the data subject",
+      "passed": true,
+      "evidence": "Send a supplemental response with the actual copy ... Article 15(4) redaction ... say so explicitly"
+    },
+    {
+      "text": "Recommends remediating the DSAR workflow or template promptly given the direct parallel",
+      "passed": true,
+      "evidence": "fix your DSAR template and procedure to deliver copies, not summaries"
+    }
+  ],
+  "total": 5,
+  "passed": 3
+}

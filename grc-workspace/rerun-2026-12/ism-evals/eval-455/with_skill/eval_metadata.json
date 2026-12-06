@@ -1,0 +1,13 @@
+{
+  "eval_id": 455,
+  "eval_name": "september-catchup",
+  "run_type": "with_skill",
+  "prompt": "We skipped the September 2026 ISM review entirely. What were the biggest changes we missed?",
+  "assertions": [
+    "Identifies the September additions as new controls ISM-2124 to ISM-2167 (range or accurate scale)",
+    "Mentions at least three September themes accurately (service provider access restrictions and logging, AD CS hardening, AI agent identities and register, OAuth consent controls, RMM allowlisting, immutable and segregated backups, quarterly threat hunting, MACsec)",
+    "States penetration tests moved to at least every six months (ISM-2118 amended) or another six-monthly cadence change (DCSync reviews, KRBTGT rotation)",
+    "States ISM-0521 (disabling IPv6 in dual-stack) was rescinded",
+    "Recommends a structured gap assessment covering September before tackling the December changes"
+  ]
+}

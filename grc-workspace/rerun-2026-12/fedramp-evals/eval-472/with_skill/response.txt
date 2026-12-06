@@ -1,0 +1,32 @@
+No, that is not correct on three counts: the format, the date, and the consequence.
+
+1. Moderate (Class C) does not need to be "fully machine-readable"
+
+The machine-readable rule (RFC-0024, finalized by NTC-0009) applies to the Rev5 process only, not FedRAMP 20x. It has two tiers.
+
+| Class | Requirement | Applies from |
+|---|---|---|
+| Classes A, B, C (Moderate is Class C) | Semi-structured text conforming to published JSON schemas | New submissions from 1 January 2027, with a grace period for services already In Process before 1 October 2026 |
+| Class D (High) | Comprehensive machine-readable certification data | New submissions from 1 May 2027; existing Class D services at their next annual assessment after 1 November 2027 |
+
+Your Moderate package therefore needs semi-structured data that matches the CR26 schemas. It does not need comprehensive machine-readable data. Comprehensive machine-readable data is required for Class D only.
+
+2. The 1 January 2027 date applies to new submissions
+
+The January 2027 date applies to new submissions. It is not a cliff for an existing, authorized package. Whether and when an existing Class C service has to refresh its data is tied to your assessment and monitoring cycle, so confirm the specifics with the PMO. If you are still in process, check whether you qualify for the grace period (In Process before 1 October 2026).
+
+3. You do not lose certification on 1 January
+
+Enforcement is progressive corrective action applied quarterly, not immediate revocation. Non-compliance leads to escalating corrective steps. It is still worth meeting the requirement, because repeated or ignored corrective actions can end in more serious consequences.
+
+Also note: there is no blanket OSCAL mandate. FedRAMP works with the OSCAL Foundation, but you should build against the published CR26 schemas and the FedRAMP validator. The traditional DOCX and XLSX templates are retired for Rev5, and the SSP is replaced by the Certification Package Overview and the Security Decision Record.
+
+What to do before 1 January 2027
+
+1. Confirm whether you are covered by the "In Process before 1 October 2026" grace period.
+2. Pull the published JSON schemas and validator from fedramp.gov, and map your SSP, SAP, SAR and POA&M data to them.
+3. Make sure your data is consistent: boundary, inventory (IIW), CIS/CRM and control narratives must agree with each other.
+4. Pick tooling (OSCAL-capable GRC tools or the FedRAMP automation GitHub repo) and test a validation run now.
+5. Plan for the Rev5 wind-down. New Rev5 applications are not accepted after 11 June 2027, and Rev5 to 20x transition paths are due by the end of FY27. Consider whether moving to 20x is better than investing in Rev5 data work.
+
+This is general compliance information, not legal advice. Verify against fedramp.gov before acting.

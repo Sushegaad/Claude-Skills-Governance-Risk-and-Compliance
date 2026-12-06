@@ -1,0 +1,33 @@
+{
+  "eval_id": 464,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "Identifies the pattern: opt-out preference signal failures are the common thread (FedEx, Hertz, Polaris)",
+      "passed": false,
+      "evidence": "States no information on the November 2026 wave; generic pre-2026 pattern"
+    },
+    {
+      "text": "Describes the injunctive terms trend: quarterly tracker inventories, pre-deployment review of new trackers, and quarterly opt-out testing (Hertz: staging and production, across browsers and platforms)",
+      "passed": false,
+      "evidence": "No injunctive terms trend from the wave"
+    },
+    {
+      "text": "Mentions the cross-state coordination signal: the Polaris joint action with the Minnesota AG ($150,000 Assurance of Discontinuance under Minnesota's law)",
+      "passed": false,
+      "evidence": "No Polaris/Minnesota"
+    },
+    {
+      "text": "Mentions the Filson order: stop device-based sales/shares to adtech within 30 days plus a $217,987 fine, showing stop-processing orders are in play",
+      "passed": false,
+      "evidence": "No Filson"
+    },
+    {
+      "text": "Recommends concrete checks: tracker inventory, opt-out signal testing, and aligning public no-sale statements with actual adtech data flows",
+      "passed": true,
+      "evidence": "Run a technical test: load your site and app with GPC on ... Compare your privacy policy against actual data flows"
+    }
+  ],
+  "total": 5,
+  "passed": 1
+}

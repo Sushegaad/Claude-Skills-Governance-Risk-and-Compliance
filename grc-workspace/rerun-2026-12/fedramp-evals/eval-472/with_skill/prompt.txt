@@ -1,0 +1,1 @@
+Our Rev5 Moderate package must be fully machine-readable by January 1, 2027 or we lose our certification, right?

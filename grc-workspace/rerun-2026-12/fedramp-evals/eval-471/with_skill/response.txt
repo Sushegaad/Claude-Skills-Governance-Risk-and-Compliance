@@ -1,0 +1,39 @@
+FedRAMP Certification Classes under CR26
+
+Background: CR26 (FedRAMP Consolidated Rules for 2026) was finalized on 25 June 2026, with optional early adoption since 4 July 2026. It becomes mandatory on 1 January 2027, and the ruleset is valid through 31 December 2028. Under notice NTC-0004, the old FIPS 199-based labels (LI-SaaS, Low, Moderate, High) are replaced by Certification Classes A through D. The class labels rename the baselines. They do not change the underlying requirements.
+
+Mapping
+
+| CR26 Class | Legacy equivalent | Typical use |
+|---|---|---|
+| Class A | None (new) | Pilot/transitional baseline. Entry through an external framework, initially SOC 2 Type II, via Program Certification. Once a federal customer uses the service, the holder has 12 months to begin transition to Class B or higher through full assessment. |
+| Class B | LI-SaaS + Low | Non-sensitive federal information where a breach would cause limited harm |
+| Class C | Moderate | Most federal deployments, including systems handling CUI |
+| Class D | High | Federal information where compromise would be severe or catastrophic (law enforcement, financial, health) |
+
+Points that are often misunderstood
+
+1. Class A is not a relabelled legacy level. It has no old equivalent, and it is a stepping stone. Do not treat it as a permanent authorization for a product you intend to sell to agencies at scale.
+2. Class B combines two old levels. LI-SaaS and Low both land in Class B.
+3. The control sets underneath are still NIST SP 800-53 Rev 5. Existing counts are Low 156, Moderate 323 and High 410 controls and enhancements. Class-based counts are still being published by the PMO.
+4. Existing authorizations carry over. CSPs already authorized under the old labels keep their authorization, and old and new labels are linked during the transition. Many existing documents will still say "Moderate", so state both, for example "Moderate (Class C)", in customer-facing material.
+
+Pipelines and timing
+
+| Item | Date |
+|---|---|
+| Class A pipeline open | 3 August 2026 |
+| Classes B and C pipelines open | 31 August 2026 |
+| Class D | Pilot expected late 2026; formal option early 2027 |
+| CR26 mandatory | 1 January 2027 |
+| FedRAMP 20x | Now the primary authorization pathway, built on Key Security Indicators (KSIs) and machine-readable evidence |
+
+Legacy FedRAMP Ready was retired and relabelled "Legacy FedRAMP Ready" on 28 July 2026, with no new submissions. Do not describe a class as a "Ready" equivalent.
+
+What to do
+
+- Identify your legacy level, then state your target class (B, C or D) in contracts and marketing.
+- For SSP, CIS/CRM and appendix content, keep using the Rev 5 baseline mapping (B to Low, C to Moderate, D to High) to choose controls.
+- Confirm details on fedramp.gov, as class-based control counts and some transition details are still being published.
+
+This is general compliance information, not legal advice.

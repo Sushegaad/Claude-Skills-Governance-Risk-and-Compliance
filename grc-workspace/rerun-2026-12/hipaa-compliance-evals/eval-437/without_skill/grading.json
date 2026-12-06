@@ -1,0 +1,33 @@
+{
+  "eval_id": 437,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "States access to ePHI via an internet-based method (patient portal view/download/transmit or a personal health application) must be free of charge",
+      "passed": false,
+      "evidence": "Fee-free electronic access only described as proposed NPRM, not confirmed."
+    },
+    {
+      "text": "States in-person inspection of one's own PHI must also be free",
+      "passed": false,
+      "evidence": "Free inspection only as proposed."
+    },
+    {
+      "text": "Explains the cost-based fee limits (copying labor, supplies, postage, agreed summaries) and that the prior 2016 fee guidance including the $6.50 flat-fee method is superseded",
+      "passed": false,
+      "evidence": "Presents flat fee as a current option; does not say superseded."
+    },
+    {
+      "text": "Mentions the new fee schedule posting requirement (45 CFR 164.525: website and point of service)",
+      "passed": false,
+      "evidence": "No fee schedule posting requirement."
+    },
+    {
+      "text": "Describes the personal health application transmission duty: transmit to or through the app if readily producible (164.524(c)(3))",
+      "passed": false,
+      "evidence": "Does not describe the 164.524(c)(3) app duty under the final rule."
+    }
+  ],
+  "total": 5,
+  "passed": 0
+}

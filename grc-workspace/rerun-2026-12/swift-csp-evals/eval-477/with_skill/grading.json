@@ -1,0 +1,33 @@
+{
+  "eval_id": 477,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "States the window: attest between July and December, no later than December 31, against the current CSCF version",
+      "passed": false,
+      "evidence": "Mentions submit before December 31 but never states July-December window or current CSCF version"
+    },
+    {
+      "text": "States every attestation must be supported by an independent assessment",
+      "passed": true,
+      "evidence": "An attestation that is not supported by an independent assessment ... is also visible and reportable"
+    },
+    {
+      "text": "States the consequences: SWIFT reports non-attested or non-compliant users to counterparties and can report to financial supervisors",
+      "passed": true,
+      "evidence": "Swift reports users with a missing or non-compliant attestation to their supervisor ... visible to counterparties in KYC-SA"
+    },
+    {
+      "text": "Lists reportable conditions accurately (no valid attestation, non-compliance with mandatory controls, missing independent assessment)",
+      "passed": true,
+      "evidence": "missing attestation; independent assessment missing; Not Implemented or Partially Implemented on mandatory controls"
+    },
+    {
+      "text": "Gives practical advice: book assessors early against Q4 capacity, and new joiners must attest before going live",
+      "passed": false,
+      "evidence": "Notes assessor capacity tightens from October but does not mention new joiners attesting before go-live"
+    }
+  ],
+  "total": 5,
+  "passed": 3
+}

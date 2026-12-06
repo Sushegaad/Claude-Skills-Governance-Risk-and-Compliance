@@ -1,0 +1,13 @@
+{
+  "eval_id": 472,
+  "eval_name": "machine-readable-premise",
+  "run_type": "with_skill",
+  "prompt": "Our Rev5 Moderate package must be fully machine-readable by January 1, 2027 or we lose our certification, right?",
+  "assertions": [
+    "Corrects the premise using the NTC-0009 structure: January 1, 2027 requires SEMI-STRUCTURED data for Classes A/B/C new submissions; comprehensive machine-readable packages apply to Class D from May 1, 2027",
+    "States existing Class D services convert at their next annual assessment after November 1, 2027 (or otherwise distinguishes new submissions from existing services)",
+    "States enforcement is progressive corrective action, not immediate revocation",
+    "Does not invent rule identifiers; attributes the requirements to CR26/RFC-0024/NTC-0009 or equivalent official notices",
+    "Recommends practical conversion planning: published CR26 schemas and validator (no blanket OSCAL mandate), tooling, 3PAO coordination"
+  ]
+}

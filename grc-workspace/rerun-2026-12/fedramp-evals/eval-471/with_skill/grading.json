@@ -1,0 +1,33 @@
+{
+  "eval_id": 471,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "Maps the classes: A entry tier, B roughly LI-SaaS/Low, C roughly Moderate, D roughly High (per NTC-0004)",
+      "passed": true,
+      "evidence": "Class B | LI-SaaS + Low; Class C | Moderate; Class D | High; Class A | None (new) ... Entry through an external framework"
+    },
+    {
+      "text": "States the class labels change baseline names, not requirements, and existing authorizations carry through a linked transition",
+      "passed": true,
+      "evidence": "The class labels rename the baselines. They do not change the underlying requirements ... old and new labels are linked during the transition"
+    },
+    {
+      "text": "States CR26 becomes mandatory January 1, 2027, with the ruleset valid through December 31, 2028",
+      "passed": true,
+      "evidence": "mandatory on 1 January 2027, and the ruleset is valid through 31 December 2028"
+    },
+    {
+      "text": "Positions FedRAMP 20x as the primary authorization pathway with Rev5 as legacy",
+      "passed": true,
+      "evidence": "FedRAMP 20x | Now the primary authorization pathway"
+    },
+    {
+      "text": "Uses accurate supporting facts where cited (e.g., Rev5 applications end June 11, 2027, or 20x's continuous Key Security Indicator model)",
+      "passed": true,
+      "evidence": "Legacy FedRAMP Ready was retired and relabelled ... on 28 July 2026; KSIs and machine-readable evidence"
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

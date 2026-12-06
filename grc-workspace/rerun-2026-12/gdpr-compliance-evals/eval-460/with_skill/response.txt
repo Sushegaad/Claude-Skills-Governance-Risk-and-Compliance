@@ -1,0 +1,34 @@
+**Short answer: No. The EDPB did not ban legitimate interest for marketing, and you do not need consent for everything. What you read appears to be a distortion of EDPB Guidelines 1/2024 on legitimate interests, which were finalised as version 2.0 in November 2026 (document page dated November 10, 2026).**
+
+## What the guidelines actually say
+
+The guidelines (first published for consultation on October 8, 2024, replacing WP29 Opinion 06/2014) confirm that Art. 6(1)(f) remains available, including for commercial interests. They tighten how you document and apply the three-step test:
+
+| Step | Requirement |
+|---|---|
+| 1. Legitimate interest | Must be lawful, clearly and precisely articulated, and real and present, not speculative. Commercial interests qualify. |
+| 2. Necessity | Processing must be genuinely necessary. If less data or less intrusive means achieve the same aim, necessity fails. |
+| 3. Balancing | Weigh against the data subject: special category data, vulnerable people (children, patients), large scale, sensitive context, and what individuals reasonably expect. In your favour: an existing relationship, predictable processing. Document the balancing in a LIA retained as evidence. |
+
+The same guidance underpins EDPB Opinion 28/2024, which accepted legitimate interests as a basis for AI development, subject to the full test.
+
+## Where consent is and is not required
+
+| Scenario | Lawful basis position |
+|---|---|
+| Marketing to existing customers about similar products, with an opt-out | Legitimate interests can work if the LIA passes. Check national ePrivacy rules for email and SMS, which often require a soft opt-in conditions. |
+| Direct marketing generally | You can rely on Art. 6(1)(f), but data subjects have an **absolute right to object** under Art. 21(2)-(3), and you must stop immediately. |
+| Cookies, pixels, fingerprinting, device access | **Consent** under ePrivacy Directive Art. 5(3) (Guidelines 02/2023), independent of GDPR lawful basis. Reject must be as prominent as accept. |
+| Marketing that uses special category data (Art. 9) or profiling with significant effects | Explicit consent or another Art. 9(2) condition; Art. 22 applies for significant automated decisions. |
+| Children's data | Heavier balancing; consent needs parental authorisation under Art. 8 (age 13 to 16 depending on Member State). |
+
+## Action items
+
+1. **Re-review each marketing LIA against the final version 2.0.** Check for the "real and present" interest and reasonable-expectations points in particular.
+2. **Do not switch to blanket consent.** Consent is harder to sustain (Art. 7: freely given, specific, informed, unambiguous, withdrawable) and may be less defensible where there is imbalance. Use it where ePrivacy or Art. 9 requires it.
+3. **Keep the objection mechanism working** for Art. 21 and mention it in your Art. 13/14 notices, with the LIA summary (Art. 13(1)(d)).
+4. **Record the decision** in your RoPA (Art. 30) and LIA file.
+
+Also note the Digital Omnibus proposals (November 2025) are not law, and the Meta/Schrems CJEU ruling (October 2024) requires bounded retention periods for advertising data under Art. 5(1)(c).
+
+> **Legal Advice Disclaimer**: This guidance is informational and does not constitute legal advice. If your marketing involves special category or children's data, consult a qualified data protection lawyer or your DPO.

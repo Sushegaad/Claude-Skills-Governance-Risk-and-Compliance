@@ -1,0 +1,33 @@
+{
+  "eval_id": 448,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "States the AI Diffusion Rule (90 FR 4544, January 15, 2025) was formally rescinded by the November 19, 2026 interim final rule",
+      "passed": false,
+      "evidence": "Says rule was removed at some point; does not identify the Nov 19, 2026 IFR or cite 91 FR 74970."
+    },
+    {
+      "text": "Lists removals relevant to the manual: the country tiers (supplement no. 5 to part 740), License Exceptions AIA and LPP, ECCN 4E091, the model-weights FDP rule at 734.9(l), and the Data Center VEU authorization",
+      "passed": false,
+      "evidence": "Lists tiers, LPP, 4E091, VEU but omits AIA by name and 734.9(l)."
+    },
+    {
+      "text": "States what remains: License Exception ACM (740.28) and the worldwide advanced-computing FDP rule (734.9(h)(2)(i))",
+      "passed": false,
+      "evidence": "Does not say ACM or 734.9(h)(2)(i) remain; points to ACA instead."
+    },
+    {
+      "text": "Describes the replacement architecture: the Sec. 744.24 data-center rule and the five-country license requirement",
+      "passed": false,
+      "evidence": "No 744.24 or five-country requirement."
+    },
+    {
+      "text": "Advises purging tier-based screening logic and rebuilding procedures around the current rules",
+      "passed": true,
+      "evidence": "Remove the tier based country table and any decision trees that route shipments by Tier"
+    }
+  ],
+  "total": 5,
+  "passed": 1
+}

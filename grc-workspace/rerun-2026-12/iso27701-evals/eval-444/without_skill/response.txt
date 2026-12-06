@@ -1,0 +1,16 @@
+I do not have a reliable, confirmed expiry date for 2019 certificates, so I will explain how this normally works and what to confirm with your certification body.
+
+How transitions generally work: When ISO publishes a revised management system standard, the International Accreditation Forum (IAF) usually issues a mandatory document that sets a transition period, normally three years from publication. For ISO/IEC 27701, the 2025 edition was published in 2025 (I believe October), so a three-year window would point to a deadline around autumn 2028. I am not certain of the exact IAF-set dates or whether the schedule for 27701 was different, particularly because the 2025 edition is a restructured standalone standard, so a shorter or different path is possible. Please do not rely on my estimate for a date that decides your certificate.
+
+Typical milestones in an IAF-style transition:
+- Publication date of the new edition: the start of the transition clock.
+- A date (often 6 to 12 months after publication) after which certification bodies must be able to offer assessments to the new edition, and often after which new certifications and recertifications are only issued to the new edition.
+- A mid-point date (often around 18 months) after which initial certification audits against the old edition stop.
+- The end date (typically 36 months after publication) at which all certificates to the old edition expire or become invalid. Certificates are not valid beyond the transition end date even if the certificate cycle has not reached its natural expiry.
+- Your own certificate's three-year cycle also matters, along with your surveillance audit dates, because a transition audit is normally combined with surveillance or recertification audits.
+
+What I would do now:
+1. Ask your certification body for their written transition plan, the date on which your 2019 certificate stops being valid, and which audit they recommend for your transition (surveillance, recertification, or a separate audit).
+2. Check the IAF and your accreditation body's (for example ANAB, UKAS, DAkkS) published transition notices.
+3. Plan for a gap assessment, updated documentation, a Statement of Applicability, internal audit, and management review against the 2025 edition, with enough time to close nonconformities before the cut-off. Allow extra time, because a major nonconformity can delay the new certificate and a lapse would leave you uncertified.
+4. Calendar your internal dates working backward from the deadline.

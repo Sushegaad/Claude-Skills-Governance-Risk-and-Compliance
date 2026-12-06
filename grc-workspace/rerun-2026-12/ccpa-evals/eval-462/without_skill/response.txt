@@ -1,0 +1,22 @@
+There are two overlapping California regimes. I'll lay out what I know, with the caveat that I can't verify post-mid-2026 changes.
+
+1. CPPA (CalPrivacy) automated decisionmaking technology (ADMT) regulations under the CCPA
+- The California Privacy Protection Agency finalized regulations on ADMT, risk assessments and cybersecurity audits in 2025 (approved by the Office of Administrative Law in September 2025), generally effective January 1, 2026.
+- ADMT compliance deadline: businesses using ADMT for "significant decisions" must comply by January 1, 2027. Employment or independent contractor opportunities (hiring, allocation of work, compensation, promotion, demotion, suspension, termination) are within "significant decisions". An AI screening tool that substantially replaces human decision-making on applicants falls in scope. The final rules narrowed ADMT to technology that replaces or substantially replaces human decision-making.
+- What you owe applicants if covered:
+  - A pre-use notice, in plain language, explaining the purpose, how the tool works, their rights, and how to opt out or access information.
+  - A right to opt out of ADMT use for significant decisions, or alternatively offer a human appeal that meets the regulatory conditions (the "human appeal exception"), and for some uses, evaluate the tool for accuracy and non-discrimination.
+  - A right to access information about the ADMT, including its purpose, the logic and outputs used, and how the output was used in the decision about them.
+  - Notices of adverse significant decisions with explanation and access rights.
+- Risk assessments: needed before using ADMT for significant decisions. Processing started before 2026 must complete risk assessments by December 31, 2027, with attestations submitted to the agency by April 1, 2028. Check these dates.
+- Employers: the CCPA applies to employee and applicant data since January 1, 2023, so notices at collection and rights requests already apply.
+
+2. California Civil Rights Council regulations (FEHA) on automated decision systems
+- Effective October 1, 2025. They make clear that using automated decision systems (including resume screening, interview analysis) in employment can violate anti-discrimination law. Employers face liability for discriminatory impact, vendors can be treated as agents, and records related to automated decision systems must be kept for four years. Anti-bias testing is relevant evidence in defense.
+
+3. Other considerations
+- Federal and local laws (for example NYC Local Law 144 bias audits if you hire there, Illinois, Colorado AI Act, delayed to mid-2026 and subject to further amendment).
+- SB 7 ("No Robo Bosses") was proposed in 2025, and my recollection is that it was vetoed; verify.
+
+Next steps
+Inventory the tool, confirm whether a human meaningfully reviews outputs, run bias testing, build the pre-use notice, set up the opt-out or appeal path, schedule the risk assessment, and obtain contractual commitments and documentation from the vendor. Confirm dates against the final text on the CalPrivacy website.

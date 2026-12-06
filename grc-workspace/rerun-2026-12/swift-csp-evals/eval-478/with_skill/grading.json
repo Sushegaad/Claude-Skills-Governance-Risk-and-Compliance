@@ -1,0 +1,33 @@
+{
+  "eval_id": 478,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "Explains the taxonomy correctly: A1 messaging and communication interface on premises; A2 messaging interface owned but communication interface at a provider; A3 on-premises SWIFT connector; A4 customer connector or server including API connectors; B no local footprint",
+      "passed": true,
+      "evidence": "A1 Both the messaging interface and the communication interface, on your premises ... A4 ... customer connector ... including API-based connectors; B No SWIFT-specific local footprint"
+    },
+    {
+      "text": "States why it matters: architecture type determines which CSCF controls apply as mandatory, advisory, or not applicable",
+      "passed": true,
+      "evidence": "It decides which controls are mandatory, advisory or not applicable"
+    },
+    {
+      "text": "Notes the v2026 wrinkle: client connectors are mandatorily assessed and some B users reclassify as A4",
+      "passed": true,
+      "evidence": "Some users who thought they were B now classify as A4"
+    },
+    {
+      "text": "Walks a determination method: inventory SWIFT-related components (messaging interface, communication interface, connectors, GUI)",
+      "passed": true,
+      "evidence": "Inventory every SWIFT-related component: interfaces, connectors, HSMs, operator workstations"
+    },
+    {
+      "text": "Connects to attestation: the type selected in KYC-SA fixes the attested control set, and misclassification is an assessment finding",
+      "passed": true,
+      "evidence": "Attesting against the wrong type means attesting against the wrong control set ... your assessor will challenge it"
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

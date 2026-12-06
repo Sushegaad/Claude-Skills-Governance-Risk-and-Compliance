@@ -1,0 +1,48 @@
+Correcting the premise first
+
+The deadline is not conditional. What you heard describes the European Commission's original Digital Omnibus proposal, which linked the high-risk dates to the availability of harmonised standards. The text that was adopted, Regulation (EU) 2026/1744 (published in the OJ 24 July 2026, in force 27 July 2026), uses fixed calendar dates and contains no standards-linked trigger. Do not plan around slippage.
+
+| System type | Date | Basis |
+|---|---|---|
+| Annex III standalone high-risk (your HR-tech product, Annex III area 4) | 2 December 2027 | Fixed; Digital Omnibus |
+| Annex I embedded product systems | 2 August 2028 | Fixed |
+| High-risk systems used by public authorities (backstop) | 2 August 2030 | Art. 111(2) |
+
+Even if standards lag, the date does not move. If standards are missing, you simply have no presumption of conformity from them and must show compliance directly. Only one harmonised standard exists today: EN 18286:2026 (quality management, Art. 17), cited in the OJ by Implementing Decision (EU) 2026/2274 of 12 October 2026. Applying it gives a presumption of conformity for your Art. 17 QMS.
+
+That leaves about 12 months. A realistic provider plan:
+
+Phase 1: classification and scoping (now to Q1 2027)
+- Confirm the Annex III area 4 mapping: 4(a) recruitment and selection (targeted job ads, filtering, candidate evaluation) and 4(b) decisions on terms of work, promotion, termination, task allocation, performance monitoring.
+- Do not rely on an Art. 6(3) exemption if the product profiles natural persons (Art. 3(52)). Profiling means the system is always high-risk. If you do conclude otherwise, document it under Art. 6(4) before market placement.
+- Screen against Art. 5(1)(f): inferring emotions of workers or applicants (for example in video interviews) is prohibited, other than for medical or safety reasons. This is already in force since 2 February 2025.
+- Check the Commission's draft high-risk classification guidelines (consultation opened 19 May 2026).
+
+Phase 2: build the provider file (Q1 to Q3 2027)
+
+| Requirement | Article |
+|---|---|
+| Risk management system, with attention to bias and under-18 impact | Art. 9 |
+| Data governance: representativeness, bias examination; special-category data for bias detection only under the Art. 10(5) conditions | Art. 10 |
+| Technical documentation (Annex IV), 10-year retention | Art. 11 |
+| Automatic logging | Art. 12 |
+| Instructions for use to deployers | Art. 13 |
+| Human oversight, with automation-bias awareness and override | Art. 14 |
+| Accuracy, robustness, cybersecurity | Art. 15 |
+| QMS, 13 components (use EN 18286:2026) | Art. 17 |
+| Full provider checklist, 12 items | Art. 16 |
+
+Phase 3: conformity and registration (Q3 to Q4 2027)
+- Annex III points 2 to 8 use self-assessment (Annex VI). No notified body route is available for employment systems.
+- Draw up the EU Declaration of Conformity (Art. 47, kept 10 years), affix CE marking (Art. 48), and register in the EU AI database before placing on the market (Art. 49).
+- Put post-market monitoring (Art. 72) and serious-incident reporting (Art. 73) in place. Note the Art. 73 Commission guidance is still a September 2025 draft.
+
+Phase 4: customer enablement
+Your customers are deployers with their own duties under Art. 26: following your instructions, competent human oversight, 6-month log retention, informing workers and their representatives before use (Art. 26(7)), and informing candidates or employees subject to decisions (Art. 26(11)). Build these into your documentation, contracts and onboarding, because customers will ask.
+
+Penalties
+Provider obligation breaches carry up to EUR 15M or 3% of worldwide turnover (Art. 99).
+
+Bottom line: treat 2 December 2027 as firm, and begin work now because the QMS, data governance and documentation work usually takes longer than teams expect.
+
+This is general compliance information, not legal advice.

@@ -1,0 +1,33 @@
+{
+  "eval_id": 440,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "States the written acknowledgment of receipt requirement (and documentation of efforts) was removed by the November 2026 final rule",
+      "passed": false,
+      "evidence": "Only says elimination was proposed in 2021 NPRM; cannot verify final rule."
+    },
+    {
+      "text": "Lists new NPP content accurately: designated contact person or office (with phone and email) to discuss the notice, access rights including the right to direct, fee availability information, 'Health' rather than 'Medical' header wording",
+      "passed": false,
+      "evidence": "Proposed items only, no Health header or fee info as final."
+    },
+    {
+      "text": "Gives the NPP update deadline: July 19, 2027 (the general compliance date, no NPP-specific extension)",
+      "passed": false,
+      "evidence": "No July 19, 2027 date; says compliance date often 180 days after effective."
+    },
+    {
+      "text": "States the post-Purl reproductive health position accurately: the Part 2-related NPP provisions (February 16, 2026 compliance date) still stand and the new rule does not reinstate the vacated provisions",
+      "passed": false,
+      "evidence": "Mentions Purl and Part 2 NPP but does not address whether the new rule reinstates vacated provisions; muddled."
+    },
+    {
+      "text": "Does not claim the acknowledgment removal is already in force today; frames the transition period correctly",
+      "passed": false,
+      "evidence": "Suggests stopping on effective date, which is wrong; no correct transition framing."
+    }
+  ],
+  "total": 5,
+  "passed": 0
+}

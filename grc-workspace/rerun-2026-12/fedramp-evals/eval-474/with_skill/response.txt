@@ -1,0 +1,49 @@
+POA&M remediation timelines and continuous monitoring
+
+1. Remediation SLAs (FedRAMP Continuous Monitoring Performance Management Guide)
+
+The clock runs in calendar days from identification (original detection date).
+
+| Risk rating | Deadline |
+|---|---|
+| Critical (where distinguished from High) | 30 days or sooner, prioritize immediately |
+| High | 30 days |
+| Moderate | 90 days |
+| Low | 180 days |
+
+Missing SLAs is one of the most common ConMon findings. Two practical notes. Some CSPs mix up these SLAs with patch-management targets in SI-2 or internal checklists that use different numbers. Use 30/90/180 for the FedRAMP POA&M, and make sure your internal patch policy is at least as strict. Also, scheduled completion dates in the POA&M must meet the SLA.
+
+2. POA&M content and item types
+
+Every row needs: item ID, affected controls (Rev 5), weakness name and description, point of contact, resources, remediation plan, original detection date, scheduled completion date, milestone changes, status, and the original risk rating (plus any risk adjustment).
+
+- Standard findings (F-): from the 3PAO assessment. Fix within SLA.
+- Vendor Dependencies (VD-): remediation depends on a third party. Record the vendor, tracking ID (CVE or ticket) and expected fix date. The AO must accept the VD, you need compensating controls, and the 3PAO validates VDs at the annual assessment.
+- Deviation Requests (DR-): False Positive, Risk Adjustment and Operational Requirement. All require agency AO approval before being marked in the POA&M.
+
+Good practice: one finding per row, CVE IDs for scan findings, evidence on closure, and every SAR finding must appear in the POA&M. Stale items with no milestone updates or missed milestones can trigger ATO suspension.
+
+3. ConMon expectations
+
+Monthly
+- Vulnerability scan results to agency AOs. Scan OS/infrastructure, web applications and databases monthly, with 100 percent coverage of in-boundary assets. Container images are scanned per the CI/CD pipeline and before deployment.
+- POA&M update with progress on open items.
+- Inventory update (IIW) for added and removed assets.
+- ConMon Monthly Executive Summary (template updated November 2024).
+
+Annual
+- Full 3PAO assessment using the Annual Assessment Controls Selection Worksheet, with a three-year periodicity rule (no control untested for more than 3 years).
+- Updated SSP and appendices, tested Incident Response Plan and Contingency Plan, SAR and updated POA&M.
+
+Continuous
+- Maintain the Security Inbox for urgent vulnerability directives (since 5 January 2026).
+- Incident reporting: to US-CERT/CISA within 1 hour for high-priority incidents, to the agency AO within 1 hour for incidents affecting federal data, and notify the PMO Security Inbox.
+- Audit records: 90 days online, 1 year total.
+
+4. What is changing
+
+CR26 is mandatory on 1 January 2027. For Rev5, DOCX and XLSX templates are retired. Class A/B/C submissions need semi-structured data (new submissions from 1 January 2027), and Class D needs comprehensive machine-readable data (new from 1 May 2027). Under FedRAMP 20x, continuous evidence is delivered through KSIs. Enforcement is progressive corrective action applied quarterly.
+
+Checklist: track SLA ageing weekly, review VDs and DRs monthly, align the POA&M with the SAR, and test your IRP and CP annually.
+
+This is general compliance information, not legal advice.

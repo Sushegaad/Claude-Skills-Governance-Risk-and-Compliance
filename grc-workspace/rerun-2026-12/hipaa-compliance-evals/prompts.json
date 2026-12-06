@@ -1,0 +1,25 @@
+{
+  "skill": "hipaa-compliance",
+  "prompts": [
+    {
+      "id": 436,
+      "prompt": "I heard the new HIPAA rule gives us 60 days to respond to patient record requests now. Is that right? We're a clinic updating our policies."
+    },
+    {
+      "id": 437,
+      "prompt": "A patient wants her records sent to her phone health app and asks what we can charge. What does the 2026 Privacy Rule final rule say about fees and app access?"
+    },
+    {
+      "id": 438,
+      "prompt": "A law firm sent us a records request that the patient directed to go to the firm. Is that covered by the access right, and what can we charge after the 2026 final rule?"
+    },
+    {
+      "id": 439,
+      "prompt": "Our hospital wants to share discharge information with a housing nonprofit that helps our homeless patients. Is that permitted without patient authorization after the 2026 final rule?"
+    },
+    {
+      "id": 440,
+      "prompt": "Our front desk still collects signed acknowledgments of our privacy notice. I heard that changed, and that we also have to rewrite the notice. What exactly is required and by when?"
+    }
+  ]
+}

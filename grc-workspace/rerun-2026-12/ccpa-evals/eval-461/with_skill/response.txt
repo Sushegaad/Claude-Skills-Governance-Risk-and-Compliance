@@ -1,0 +1,38 @@
+**Short answer: your lawyer is wrong. Honoring Global Privacy Control is mandatory under California law, and ignoring it is the single most active enforcement theme at CalPrivacy (the California Privacy Protection Agency) right now.**
+
+## The rule
+
+Under CCPA/CPRA §1798.120, a business that sells or shares personal information must honor opt-out requests. The CPPA has confirmed that GPC is a valid opt-out preference signal and must be treated the same as a manual click on "Do Not Sell or Share My Personal Information". No separate identity verification is needed for an opt-out. Opt-outs must be effectuated within **15 business days**, propagated to service providers and contractors, and you cannot ask the consumer to reconsider for **12 months**.
+
+## Recent enforcement (CalPrivacy, November 2026)
+
+| Date | Company | Outcome | Relevance to you |
+|---|---|---|---|
+| Nov 10, 2026 | **FedEx** | **$2,975,000** | Falsely claimed it did not sell or share PI while running cross-context behavioral advertising; failed to honor opt-out preference signals; broken cookie controls; a request webform that excluded tracking technologies. Terms: quarterly tracker inventory with pre-deployment review, quarterly opt-out and request-method testing, an effective "Your Privacy Choices" link |
+| Nov 17, 2026 | **Hertz** | **$1.55M** | Opt-out preference signal failures and friction. Testing across staging and production, and metrics counting OOPS opt-outs |
+| Nov 17, 2026 | **Filson** | **$217,987** plus order | Stop device-based sales and shares to adtech within 30 days |
+| Nov 19, 2026 | **Polaris** | **$910,986** | Joint with the Minnesota AG, plus a $150,000 Minnesota Assurance of Discontinuance |
+
+Earlier cases: Disney $2.75M (opt-out deficiencies, ad tech sharing), PlayOn Sports $1.1M, Ford $375K.
+
+## Regulatory direction
+
+- **Opt-Out Preference Signals NPRM (issued December 4, 2026):** expressly recognises GPC and requires businesses to honor signals **before deploying trackers**. Comments are due **January 20, 2027**.
+- The **California Opt Me Out Act** takes effect in January 2027, requiring browsers to offer an opt-out preference signal, which will increase GPC volume on your site.
+
+## Exposure
+
+- Civil penalties (§1798.155): up to **$2,500 per violation** (unintentional) and **$7,500** (intentional, and always for minors' data). Each affected consumer can count separately. Once you have been told GPC is required, continued non-compliance looks intentional.
+- There is **no mandatory 30-day cure period** for CPPA or AG actions since January 1, 2023. Cure is only a discretionary factor (§1798.199.45).
+- Privacy policy and consumer statements that say you "do not sell or share" while ignoring signals mirror the FedEx fact pattern.
+
+## What to do now
+
+1. **Configure the site to detect GPC (Sec-GPC header and navigator.globalPrivacyControl) and suppress sale/sharing tags** (ad pixels, SDKs, cookie syncing) on first page load, before trackers fire.
+2. **Link GPC to the account** so signed-in users stay opted out across devices.
+3. **Inventory trackers** and test quarterly, in staging and production, as FedEx and Hertz must.
+4. **Fix the opt-out channels:** working "Do Not Sell or Share" or "Your Privacy Choices" link, a request form that covers tracking technologies, and propagation to vendors.
+5. **Correct the privacy policy** to describe actual sharing and GPC handling accurately.
+6. **Revisit the lawyer's advice** and document the corrected position.
+
+> This is general compliance information, not legal advice. Consult qualified California privacy counsel.

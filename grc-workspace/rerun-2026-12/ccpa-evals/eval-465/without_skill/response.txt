@@ -1,0 +1,20 @@
+No, that premise is out of date. There is no guaranteed 30-day right to cure before a fine under the CCPA as amended by the CPRA.
+
+How the cure period changed
+- Under the original CCPA (2018), the Attorney General had to give a business notice and 30 days to cure before bringing an action.
+- The CPRA removed the mandatory cure period effective January 1, 2023. Now the CPPA (CalPrivacy) and the AG have discretion. Civil Code section 1798.199.45 and section 1798.155 allow the agency to consider good faith cooperation, and the AG may, in its discretion, offer an opportunity to cure. So a cure opportunity can exist, but it is not an entitlement.
+- The one remaining statutory cure is narrow: for private actions for data breaches under section 1798.150, consumers must give 30 days' written notice and an opportunity to cure before seeking statutory damages (though cure is hard to show for a breach of this kind). That relates to private litigation, not to agency enforcement.
+
+How the CalPrivacy process works (as I understand it)
+- The Enforcement Division can open an investigation from complaints, referrals or its own sweeps. If it finds probable cause, it issues a Notice of Probable Cause, and you are entitled to respond, with a hearing before an Administrative Law Judge, then the Board decides on fines. Administrative fines can be up to 2,500 dollars per violation, or 7,500 for intentional violations or those involving minors, adjusted for inflation (about 2,663 and 7,988 as of 2025).
+- Many cases end in a stipulated settlement and consent order with a fine, corrective measures, and compliance reporting. Recent resolutions (Honda, Todd Snyder, Tractor Supply) included penalties in the low hundreds of thousands to over a million dollars, and required changes.
+- There is also a separate path in which the agency may send a lower-level notice or "warning" letter, such as the advisory sweeps in 2025. A "notice of violation" label may be informal, so read the notice carefully for its legal character, any response deadline, and the document requests.
+
+What to do right now
+1. Read the notice and find the actual deadlines. Don't assume 30 days. Calendar every date and request an extension in writing if needed.
+2. Engage counsel experienced in CPPA matters and issue a litigation hold.
+3. Begin remediation immediately and document it. Prompt, good faith correction is a factor in penalty decisions and can lower the outcome, even though it doesn't guarantee a waiver.
+4. Do not destroy or change records in ways that look like concealment. Preserve evidence of what the site and processes looked like.
+5. Consider proactive contact with the Enforcement Division to discuss scope and resolution, with counsel.
+
+Verify against the current statute and the notice, since procedures may have been amended after my knowledge cutoff.

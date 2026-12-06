@@ -1,0 +1,1 @@
+Our auditor flagged us against ISO 27701 control A.7.5.5 on PII disclosure recordkeeping. How should we remediate?

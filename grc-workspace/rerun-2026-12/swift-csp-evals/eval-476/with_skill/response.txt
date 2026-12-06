@@ -1,0 +1,28 @@
+**Short answer:** CSCF v2026 has 32 controls: 26 mandatory and 6 advisory. The one material change from v2025 is that Control 2.4 (Back-Office Data Flow Security) moved from advisory to mandatory.
+
+**Control count**
+
+| Version | Total | Mandatory | Advisory |
+|---|---|---|---|
+| v2025 | 32 | 25 | 7 |
+| v2026 | 32 | 26 | 6 |
+
+The six advisory controls in v2026 are 2.5A, 2.11A, 5.3A, 6.5A, 7.3A and 7.4A. Control 2.4 lost its "A" suffix when it was promoted.
+
+**What changed from v2025**
+
+1. **Control 2.4 is now mandatory.** Encryption is required between the general IT environment and the secure SWIFT infrastructure, including flows through a bridging server. If you treated 2.4 as optional last year, you now need evidence for it.
+   - It does not apply to architecture B. Users with no SWIFT-specific local footprint have no first-hop back-office flows in scope.
+   - Application is phased. Legacy direct connections, and flows from a bridging server to the back-office, are not yet mandatory. SWIFT has pre-announced v2028 for these.
+2. **Customer client connectors.** v2026 expanded mandatory assessment of customer client connectors to 14 controls: 1.2, 1.3, 1.4, 2.2, 2.3, 2.6, 2.7, 3.1, 4.1, 4.2, 5.1, 5.4, 6.1 and 6.4. Some architecture B users may now reclassify as A4, so confirm your type before you start (see below).
+
+Other controls were not materially changed by v2026. That includes 2.2 (no fixed patch day-counts are published), 4.2 (hardware-token expectations), 6.4 (1 year online, 3 years total) and 7.1 (24-hour and 30-day notifications).
+
+**What to do for this year's attestation**
+- Confirm your architecture type (A1, A2, A3, A4 or B) and check whether the connector expansion reclassifies you.
+- Build a 2.4 evidence pack. Map every flow between the secure zone and the back-office. Show TLS 1.2+ with certificate-based mutual authentication, firewall rules restricted to named IPs and ports, segmentation from the general back-office VLAN, and connection events logged to the SIEM.
+- Assess against all 26 mandatory controls that apply to your type. Attest each as Implemented, Partially Implemented or Not Implemented.
+- Every attestation must be backed by an independent assessment.
+- The window is July 1 to December 31, 2026. Today is December 5, so about 26 days remain.
+
+Per-control applicability can shift each cycle. Check the official v2026 document in the login-gated Swift Knowledge Centre before you finalise your scoping.

@@ -1,0 +1,33 @@
+**Short answer:** It depends on what the firm is asking for. The new right to direct a copy to a third party (§164.524(d)) covers only **electronic copies of PHI in an EHR**. The fee cap that applies to patients was **not** extended to third-party directives. Effective date is Jan. 19, 2027, with compliance by July 19, 2027 (91 FR 74848).
+
+**Step 1: Classify the request**
+
+| Request type | Governing path |
+|---|---|
+| Patient directs an **electronic copy of PHI held in your EHR** to the firm | Access right: new **§164.524(d)**. You must honor it. |
+| Patient directs **paper records**, or PHI that is not in an EHR, to the firm | Not within the new §164.524(d) right. Use a valid **HIPAA authorization (§164.508)** signed by the patient. |
+| Firm requests records on its own (subpoena or discovery) | Not an access request. Use §164.512(e), and the state-law fee schedule applies. |
+
+**Step 2: Timing for a covered (d) request**
+- The same structure applies to §164.524(d)(5)(ii): respond within **15 calendar days**, with one extension of up to 30 days given by written statement.
+
+**Step 3: Fees**
+- The final rule **codifies *Ciox Health v. Azar*** (D.D.C. 2020). That decision vacated the extension of the patient fee cap to third-party directives.
+- The 2021 proposal to cap third-party fees (proposed §164.524(d)(6)) was **NOT adopted**.
+- Result: the patient-rate limits at §164.524(c)(4) (copying labor, supplies, postage, summaries only, no retrieval fees) and the free internet-based access rules are written for the **individual's own access**. They are not a ceiling for a firm. Publish your own fee schedule (new §164.525) and charge what is reasonable and permitted under your posted schedule and state law.
+- The 2016 guidance and the .50 flat-fee method are superseded and should not be cited.
+- The final rule does not set a specific dollar cap for third parties. Confirm the exact charge with counsel and check state medical-records fee statutes.
+
+**Verification (§164.514(h)(2)(v))**
+- Confirm the patient actually directed the request, in writing, and verify the firm's identity. Do not impose unreasonable verification burdens on the patient.
+
+**Not finalized (do not apply):** oral third-party directives, the Requestor-Recipient submission duty, and individualized fee estimates.
+
+**Action items**
+1. Triage incoming requests into the three types above and log them.
+2. For electronic EHR copies, deliver within 15 days (plus an optional 30-day extension).
+3. For other requests, require a compliant authorization containing the §164.508(c) elements.
+4. Post a fee schedule before July 19, 2027.
+5. Update the policy, forms, and staff scripts.
+
+*This guidance is for informational purposes only and does not constitute legal advice. For formal compliance determinations, consult a qualified HIPAA attorney or compliance officer.*

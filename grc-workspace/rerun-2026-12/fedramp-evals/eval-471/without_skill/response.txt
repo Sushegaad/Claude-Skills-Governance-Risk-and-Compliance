@@ -1,0 +1,17 @@
+I need to be upfront: "CR26" and "certification classes" are newer FedRAMP terminology, and my knowledge of them is limited and may be imperfect. Please verify against fedramp.gov.
+
+What I understand. In 2026 FedRAMP moved toward a consolidated rules framework (the "Consolidated Rules 2026", CR26) as part of the FedRAMP 20x program. Instead of the three baselines of NIST SP 800-53 Rev. 5 (Low, Moderate, High) plus LI-SaaS, authorisations are described by certification classes tied to 20x's Key Security Indicators (KSIs) and outcome-based requirements. My recollection of the mapping is roughly:
+- Class A: pilot or lowest-risk, corresponding loosely to LI-SaaS / the 20x Phase One "Low" pilot.
+- Class B: corresponds to the Low impact level.
+- Class C: corresponds to Moderate.
+- Class D: corresponds to High.
+I am not confident in the lettering or the exact criteria, and I do not want to overstate the precision of this mapping. The principle I am more sure of is that the classes continue to track FIPS 199 impact categorisation of federal information, but the assessment is built around KSIs (e.g. cloud-native security themes such as identity, change management, monitoring, incident response, policy and inventory), machine-validated evidence, and continuous reporting, rather than a full 800-53 control-by-control SSP narrative.
+
+Key differences from the legacy impact levels:
+1. Evidence is machine-readable and, where possible, automated, with OSCAL-based or similar data feeds.
+2. Authorisation relies more on persistent validation and less on point-in-time paper assessment.
+3. 3PAOs still assess, but focus on whether KSIs are met and validated.
+4. Continuous monitoring is built in, with vulnerability and significant change handling defined by rules rather than monthly spreadsheets.
+5. Legacy Rev5 authorisations continue during a transition and may need to convert.
+
+Practical advice: if you hold a Low, Moderate or High ATO, assume your equivalent class is the same-level class, confirm via your FedRAMP PMO contact, and look at the FedRAMP 20x pages, the RFCs, and the current KSI documentation. I'd rather flag uncertainty than invent control counts or dates for classes.

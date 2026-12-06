@@ -1,0 +1,37 @@
+Digital Omnibus (Regulation (EU) 2026/1744, OJ 24 July 2026, in force 27 July 2026): penalties and sandboxes
+
+Penalties (Art. 99)
+
+The headline fine tiers did not change.
+
+| Violation | Maximum fine |
+|---|---|
+| Prohibited practices (Art. 5) | EUR 35M or 7% of worldwide annual turnover |
+| Provider, deployer, notified body and other operator breaches (including Art. 50 transparency, Art. 99(4)) | EUR 15M or 3% |
+| Incorrect or misleading information to authorities | EUR 7.5M or 1% |
+
+What the Omnibus did change:
+- Art. 99(1) was reworded so that authorities may use warnings and non-monetary measures instead of, or alongside, fines.
+- A new cap for small mid-cap companies (SMCs) was added in Art. 99(6a). For SMEs, startups and now SMCs, the lower of the fixed amount or the percentage applies (Art. 99(6)).
+- No new penalty notification deadline was introduced.
+
+Related items you may be confusing with penalty changes:
+- The AI Office has GPAI enforcement powers (information requests, evaluations, fines up to EUR 15M or 3%) since 2 August 2026. Procedure is in Implementing Regulation (EU) 2026/1755, a separate act. A consultation on a draft implementing act for penalty-proceeding procedural rules ran 12 October to 9 November 2026.
+- The Omnibus added two new prohibitions, Art. 5(1)(ba) (non-consensual intimate imagery) and (bb) (CSAM), applying since 2 December 2026. These fall in the EUR 35M or 7% tier.
+
+Regulatory sandboxes (Art. 57)
+
+- Art. 57(1) was replaced. At least one national AI regulatory sandbox must be operational in each Member State by 2 August 2027, a fixed date.
+- A Union-level AI Office sandbox is also enabled.
+- Sandboxes allow controlled testing under supervisory oversight before market placement, with reduced administrative burden for participants. Participation does not give automatic compliance certification.
+
+Why this matters to the timeline
+
+The Omnibus also fixed the high-risk dates: Annex III systems on 2 December 2027, Annex I systems on 2 August 2028, and a public-authority backstop of 2 August 2030 (Art. 111(2)). These are fixed calendar dates with no conditional standards-linked mechanism. The sandbox date of August 2027 falls about four months before the Annex III deadline, so a sandbox is a realistic option if you are building a high-risk system and want regulator feedback. Art. 50(2) marking for systems already on the market also became due on 2 December 2026 (Art. 111(4)).
+
+Practical takeaway
+
+- Penalty exposure for large companies is unchanged. SMEs, startups and SMCs get the lower-of cap, and regulators have more room to respond to first-time or minor issues without a fine, though a warning is not guaranteed.
+- If you are a smaller provider, ask your national authority about sandbox plans and eligibility now, as the national sandboxes are not yet operational.
+
+This is general compliance information, not legal advice.

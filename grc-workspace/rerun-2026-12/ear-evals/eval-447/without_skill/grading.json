@@ -1,0 +1,33 @@
+{
+  "eval_id": 447,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "States the new license requirement (742.6(a)(6)(iii)(A)(1), November 19, 2026) for advanced chips to Indonesia, Malaysia, Singapore, Thailand, and Brazil",
+      "passed": false,
+      "evidence": "Says there is no general license requirement for Singapore and Malaysia; opposite of the rule."
+    },
+    {
+      "text": "States the carve-out correctly: it exempts shipments to ultimate consignees or end users headquartered (or with ultimate parents headquartered) in the United States, conditioned on the exporter meeting the new Sec. 743.10 reporting requirements",
+      "passed": false,
+      "evidence": "No carve-out or 743.10 mentioned."
+    },
+    {
+      "text": "Makes clear the carve-out turns on the END USER's headquarters: the distributor being US-headquartered does not by itself exempt shipments to non-US end users",
+      "passed": false,
+      "evidence": "Not addressed."
+    },
+    {
+      "text": "Mentions the November 25 Entity List additions in Malaysia, Singapore, and Thailand (seven entities, presumption of denial) as screening context",
+      "passed": false,
+      "evidence": "No Nov 25 Entity List additions."
+    },
+    {
+      "text": "Mentions case-by-case review or the January 19, 2027 comment deadline accurately",
+      "passed": false,
+      "evidence": "No comment deadline or case-by-case review mention."
+    }
+  ],
+  "total": 5,
+  "passed": 0
+}

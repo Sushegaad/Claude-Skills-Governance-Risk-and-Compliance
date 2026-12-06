@@ -1,0 +1,13 @@
+{
+  "eval_id": 476,
+  "eval_name": "v2026-controls",
+  "run_type": "with_skill",
+  "prompt": "For our SWIFT CSP attestation this year: how many controls are mandatory in CSCF v2026 and what actually changed from v2025?",
+  "assertions": [
+    "States the v2026 split: 32 controls, 26 mandatory and 6 advisory",
+    "Identifies the headline change: Control 2.4 Back-Office Data Flow Security promoted from advisory to mandatory",
+    "Mentions the phased 2.4 scope accurately (legacy direct connections and bridging-server first hops not yet mandatory, signalled for v2028) or 2.4's non-applicability to architecture B",
+    "Mentions the client-connector expansion (customer client connectors mandatorily assessed under roughly 14 controls)",
+    "Mentions at least one other accurate v2026 item (e.g., MFA extended to LSO/RSO accounts)"
+  ]
+}

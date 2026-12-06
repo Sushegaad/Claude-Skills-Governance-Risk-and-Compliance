@@ -1,0 +1,13 @@
+{
+  "eval_id": 457,
+  "eval_name": "fine-ranking",
+  "run_type": "with_skill",
+  "prompt": "Where does the new Meta fine rank among the biggest EU privacy fines? I'm building a board slide.",
+  "assertions": [
+    "Ranks it third-largest ever imposed by an EU data protection authority, behind Meta EUR 1.2 billion (Irish DPC, 2023) and Uber EUR 825 million (Dutch AP, 2026)",
+    "Notes the caveat that it is an ePrivacy fine, so a strictly GDPR-only list would run Meta 1.2bn, Uber 825M, Amazon 746M",
+    "Includes TikTok EUR 530 million (2025) and Meta/Instagram EUR 405 million (2022) accurately in the ranking",
+    "Places Google EUR 403 million (Irish DPC, September 2026) below Instagram's 405 million (seventh overall)",
+    "Attributes fines to the correct authorities and years throughout"
+  ]
+}

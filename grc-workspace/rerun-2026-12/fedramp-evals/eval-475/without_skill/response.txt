@@ -1,0 +1,21 @@
+I can give you the structure and my best understanding, but I can't state authoritative hard dates with confidence for this late-2026 transition. Please treat the specifics below as items to verify with FedRAMP directly.
+
+What I'm fairly sure about:
+1. FedRAMP 20x is the main path forward, with the program structured in phases: Phase One (Low pilot, 2025), Phase Two (Moderate pilot), and later phases opening Moderate and High more broadly and moving Rev5 toward the new model.
+2. FedRAMP stated that Rev5 continues for a period, with new Rev5 work expected to wind down as 20x matures. It also introduced Rev5 improvements, such as machine-readable package goals and "balance improvement" pilots.
+3. Agencies authorising on Rev5 retain their own timelines.
+
+Dates that typically decide the outcome (verify each):
+- The date after which FedRAMP stops accepting new Rev5 intake or prioritising Rev5 packages in the queue. I do not know whether a firm cutoff was published.
+- The date by which Rev5 packages must be submitted in machine-readable (OSCAL) format, if one exists. You may have heard of January 1, 2027, but I can't confirm it.
+- The cutoff for your 3PAO assessment completion and the agency's ATO issuance. For a package in assessment, completion of the SAR and an agency ATO decision are the milestones that lock in a Rev5 authorisation.
+- Any window for conversion, the date at which the 20x Moderate process is open to Rev5 providers, and whether KSI validation can leverage existing 3PAO work.
+- Annual assessment dates after authorisation, which set when the conversion expectations kick in.
+
+How to decide:
+1. Where are you? If you have a completed readiness assessment and a signed sponsorship, a finished SAR within a few months, and the agency is willing to issue the ATO, finishing on Rev5 is usually lower risk.
+2. If you are early (SSP drafting, no assessment started), converting to 20x likely saves rework, because the controls evidence can be reused for KSIs and you avoid rebuilding the package later.
+3. Ask your PMO contact in writing for the current cutoffs and for whether work done so far counts.
+4. Build in OSCAL now, so either path is available.
+
+I'd rather say I don't know the exact dates than guess them.

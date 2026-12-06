@@ -1,0 +1,13 @@
+{
+  "eval_id": 450,
+  "eval_name": "entity-list-additions",
+  "run_type": "without_skill",
+  "prompt": "We ship servers through resellers in Malaysia and Thailand. What happened on the Entity List in late November 2026 and what should we do?",
+  "assertions": [
+    "Describes the November 25, 2026 rule (91 FR 76148, effective November 23): seven entities added in Malaysia, Singapore, and Thailand",
+    "Names at least two entities accurately (e.g., MSFusion Sdn. Bhd., Megaspeed entities, Swiftdata Pte. Ltd., Apex Enterprise Solutions)",
+    "States the license requirement: all items subject to the EAR, with a presumption of denial, based on diversion risk of advanced computing commodities",
+    "Mentions the savings clause: in-transit shipments had to complete by December 23, 2026",
+    "Advises enhanced reseller screening and transshipment-risk diligence in these jurisdictions"
+  ]
+}

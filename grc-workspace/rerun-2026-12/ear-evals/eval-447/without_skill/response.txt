@@ -1,0 +1,16 @@
+Based on what I know, there is no general license requirement for advanced AI chips to Singapore and Malaysia under the EAR as a blanket rule, but you need to be careful, and I cannot confirm what happened in late 2026.
+
+What I am confident about:
+- The AI Diffusion Rule (January 2025) would have created license requirements for most countries outside a favored group, including Singapore and Malaysia, but it was rescinded in May 2025 before its compliance date was reached. So that broad worldwide licensing regime is not in place.
+- The base requirements still apply: 3A090 and 4A090 items (and .z items) need licenses for destinations in Country Groups D:1, D:4, and D:5 (excluding certain countries) and Macau, including China, as well as to entities headquartered in those places. Malaysia and Singapore are not in these groups for this purpose in general. Items going to them could need licenses under certain conditions, though, such as if the recipient's ultimate parent is headquartered in China or Macau (the headquartering rule), the transaction involves an Entity List party, or you have knowledge of diversion to a restricted destination.
+- Knowledge and red flag rules apply (EAR part 732 and 764). BIS has been focused on diversion through Southeast Asia, and in 2025 there were press reports of draft BIS rules to restrict AI chip shipments to Malaysia and Thailand. I cannot confirm that any such rule was published. Malaysia itself announced in July 2025 that it requires a permit for exports, transshipment, or transit of US-origin high-performance AI chips. Singapore prosecuted a fraud case related to servers possibly diverted to Chinese entities.
+- In addition, BIS has issued guidance on data center due diligence and the risk of diversion, including 'is informed' letters to some companies.
+
+Practical steps as a distributor:
+1. Check the Federal Register and BIS website for any new Southeast Asia rule, since this is the kind of change that could have occurred in 2026.
+2. Classify the product (ECCN, performance thresholds) accurately.
+3. Do ownership and end-user diligence, including ultimate parent headquarters and 50 percent ownership, and screen against Entity List and other lists.
+4. Get end-use statements, and ask about the data center location, deployment plans, and customers. Treat unusual orders, cash payments, or resale to unknown parties as red flags.
+5. Contractual flow-down: no re-export or transfer without authorization, audit rights.
+6. Keep records for five years.
+7. If in doubt, request a license or an advisory opinion from BIS.

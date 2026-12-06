@@ -1,0 +1,36 @@
+**Short answer: the November 2026 wave shows CalPrivacy targeting one theme above all: your public privacy statements and opt-out mechanics not matching what your trackers and ad tech actually do. The most exposed areas are opt-out preference signals (GPC), tracker and ad tech inventory, request-channel friction, and "we do not sell or share" claims.**
+
+## The wave (brand: CalPrivacy, newsroom privacy.ca.gov)
+
+| Date | Target | Fine | What it exposes |
+|---|---|---|---|
+| Nov 10 | FedEx | **$2,975,000** | False no-sale/share claims amid cross-context behavioral advertising; OOPS failures; request webform excluding tracking technologies; broken cookie controls. Terms: quarterly tracker inventory with pre-deployment review; quarterly opt-out and request-method testing; effective "Your Privacy Choices" link. Do not describe it as the largest CalPrivacy fine. |
+| Nov 17 | Hertz | **$1.55M** | Opt-out preference signal failures and friction. Testing across staging and production for Hertz, Thrifty and Dollar; metrics must count OOPS opt-outs |
+| Nov 17 | Filson | **$217,987** plus order | Stop device-based sales or shares to adtech within 30 days (fine reduced on financials) |
+| Nov 19 | Polaris | **$910,986** | Joint with the Minnesota AG, plus $150,000 Minnesota Assurance of Discontinuance under the MCDPA |
+
+Earlier 2026: GM $12.75M (connected cars), Disney $2.75M, PlayOn Sports $1.1M, Ford $375K (missed request deadlines), SalesIntel $36,400 (data broker registration).
+
+## Where your program is most exposed
+
+| Exposure | Why it matters | Test |
+|---|---|---|
+| **GPC / OOPS handling** | Present in FedEx, Hertz, and the pending NPRM (issued December 4, 2026; comments due January 20, 2027; signals honored before trackers deploy) | Do trackers fire before the signal is read? Is the opt-out applied within 15 business days and propagated to vendors? |
+| **Say-versus-do gap** | FedEx claimed no sale/sharing while running cross-context behavioral advertising | Reconcile the privacy policy with a live tag and SDK scan |
+| **Vendor classification** | Per Regs §7050(c), a CCBA vendor is a third party, not a service provider, so contract language cannot turn ad tech sharing into service-provider activity | Reclassify ad tech partners and extend the opt-out |
+| **Request channels** | FedEx's webform missed tracking technologies; Hertz showed friction | Test every request method end to end, with at least two intake channels (§1798.130) |
+| **Deadline discipline** | Ford ($375K) shows missing the 45-day deadline alone is actionable | Track 10 business day acknowledgment, 45 days (+45), 15 business days for opt-out and limit |
+| **Multistate coordination** | Polaris shows joint action with a state AG | Apply the same opt-out controls to Minnesota and other states |
+
+## Penalty framework
+
+Up to $2,500 per violation (unintentional) and $7,500 (intentional and minors), under §1798.155. There is no mandatory cure period (discretionary under §1798.199.45), so remediation after notice will not erase exposure.
+
+## Priorities
+
+1. **30 days:** tracker inventory, GPC test, correct any inaccurate policy statements.
+2. **60 days:** vendor reclassification, contract review (§1798.100(d)), and request-method testing in staging and production.
+3. **90 days:** set up quarterly testing, metrics, and pre-deployment tracker review, mirroring the FedEx terms.
+4. **Parallel:** prepare for January 1, 2027 (ADMT, SB 923, and the Opt Me Out Act) and the 2028 risk assessment and cybersecurity audit filings.
+
+> This is general compliance information, not legal advice. Consult qualified California privacy counsel.

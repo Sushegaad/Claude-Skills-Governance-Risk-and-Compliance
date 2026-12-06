@@ -1,0 +1,33 @@
+{
+  "eval_id": 439,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "Answers yes: new 45 CFR 164.506(c)(6) permits disclosure to social services agencies, community-based organizations, and similar third parties for individual-level care coordination and case management",
+      "passed": true,
+      "evidence": "a new express permission in Sec 164.506(c)(6) lets you disclose PHI to a housing nonprofit"
+    },
+    {
+      "text": "Notes the health care operations definition now covers individual-level care coordination and case management",
+      "passed": true,
+      "evidence": "adds individual-level care coordination to the 'health care operations' definition"
+    },
+    {
+      "text": "States the minimum necessary standard STILL applies: the proposed exception was not finalized",
+      "passed": true,
+      "evidence": "The proposed exception to minimum necessary for these disclosures was not finalized."
+    },
+    {
+      "text": "Gives the dates correctly: effective January 19, 2027, compliance July 19, 2027",
+      "passed": true,
+      "evidence": "effective Jan. 19, 2027, with compliance by July 19, 2027"
+    },
+    {
+      "text": "Gives practical safeguards: document the purpose, apply minimum necessary, update policies before the compliance date",
+      "passed": true,
+      "evidence": "Create a short disclosure log ... Share only what the nonprofit needs ... Before the compliance date, do not rely on the new provision"
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

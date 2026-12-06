@@ -1,0 +1,13 @@
+{
+  "eval_id": 451,
+  "eval_name": "release-pin",
+  "run_type": "with_skill",
+  "prompt": "We're building our SSP against the June 2026 ISM. Is that still the current release?",
+  "assertions": [
+    "States the current release is December 2026, published December 3, 2026, on ASD's quarterly cadence",
+    "Notes that BOTH September 2026 and December 2026 introduced substantial new controls since June",
+    "Identifies the December headline: a new vulnerability management framework replacing the former patching controls",
+    "Recommends a delta or gap check of the SSP against the September and December change lists",
+    "States which release its own answer assumes (or advises always stating the release)"
+  ]
+}

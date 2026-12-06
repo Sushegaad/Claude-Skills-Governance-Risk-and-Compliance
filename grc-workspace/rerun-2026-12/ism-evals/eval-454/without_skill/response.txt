@@ -1,0 +1,21 @@
+What I know about the structure, with a clear limit on the December 2026 part.
+
+How the cybersecurity principles have been organized (as of my knowledge)
+Since the 2022 to 2023 restructure, the ISM's cybersecurity principles are grouped under four activities that mirror a security lifecycle:
+- Govern: identify and manage security risk, with accountability and oversight (for example a Chief Information Security Officer role, security risk management processes, supply chain and service provider oversight).
+- Protect: implement controls to reduce the risk of compromise (system design and hardening, access control, patching, secure configuration, personnel security, cryptography, physical security).
+- Detect: detect and understand cybersecurity events (logging, monitoring, analysis, threat intelligence).
+- Respond: respond to and recover from incidents (incident response, reporting, continuity and recovery).
+
+Earlier editions of the ISM used the same four verbs, and the number of principles has been in the low twenties, with each principle being a high-level, outcome-oriented statement. The detailed guidelines and numbered controls (ISM-xxxx) sit beneath them and are applied according to classification and system type. Since the 2023 and 2024 editions, ASD has also been progressively reorganizing guidelines and rewriting controls to reduce duplication, so the chapters under each principle have moved around between editions.
+
+Did December 2026 change them?
+I don't know. The December 2026 edition falls after my knowledge cutoff. I can't say whether the principles were added to, renamed, regrouped or left untouched. Historically ASD has changed the controls and guidelines far more often than the principles, so my prior would be that the four-activity structure remains. That is an expectation, not a confirmed fact.
+
+How to verify quickly
+1. On cyber.gov.au, open the ISM page and the change summary or release notes for the December 2026 edition.
+2. Open the "Cybersecurity principles" section and compare the list of principles and their grouping to the prior edition. Look for changes in the count, the wording of the Govern, Protect, Detect and Respond headings, or any new grouping.
+3. Check whether guidelines were renumbered or merged, since that affects any cross-references in your control mappings.
+4. Update mappings in your framework crosswalks (for example to NIST CSF 2.0, whose Govern function was added in 2024) if the principle references changed.
+
+If you tell me what the December 2026 text shows, I can help update your mapping. Until then, I would not state a definitive change either way in any document.

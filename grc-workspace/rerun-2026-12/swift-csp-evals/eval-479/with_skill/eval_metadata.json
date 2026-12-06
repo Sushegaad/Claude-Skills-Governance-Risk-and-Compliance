@@ -1,0 +1,13 @@
+{
+  "eval_id": 479,
+  "eval_name": "assessment-prep",
+  "run_type": "with_skill",
+  "prompt": "Prepare us for the independent assessment supporting our CSP attestation.",
+  "assertions": [
+    "States the mandate: attestations must be supported by an independent assessment (independent internal function or external assessor)",
+    "Covers evidence preparation: scope documentation, architecture type justification, control implementation evidence per applicable control",
+    "Flags v2026 focus areas: Control 2.4 back-office flows, client-connector coverage, MFA including LSO/RSO",
+    "Covers logistics: engage assessors ahead of the December 31 deadline, findings and remediation loop, KYC-SA submission",
+    "Mentions mapping efficiencies: reuse ISO 27001 or NIST evidence where controls overlap while attesting against CSCF specifics"
+  ]
+}

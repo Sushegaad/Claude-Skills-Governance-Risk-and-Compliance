@@ -1,0 +1,23 @@
+**Short answer:** Yes. After the November 2026 final rule (91 FR 74848), a new express permission in **§164.506(c)(6)** lets you disclose PHI to a housing nonprofit for **individual-level care coordination and case management without patient authorization**. The minimum necessary standard still applies. The rule is effective **Jan. 19, 2027**, with compliance by **July 19, 2027**.
+
+**What the new permission covers**
+- Disclosures to **social services agencies, community-based organizations, and home- and community-based services (HCBS) providers.**
+- The purpose must be **individual-level care coordination or case management.** The final rule also adds individual-level care coordination to the "health care operations" definition.
+- A nonprofit that helps your homeless patients find housing fits the category, if the disclosure is for that patient's coordinated care.
+
+**Conditions and limits**
+1. **Minimum necessary still applies.** The proposed exception to minimum necessary for these disclosures was **not finalized**. Share only what the nonprofit needs, such as the patient's contact details, discharge date, and housing and follow-up needs. Do not send the full discharge summary by default.
+2. **Individual-level only.** Population-level analytics, marketing, or fundraising are not covered. Use authorization (§164.508) for those.
+3. **No BAA is needed** if the nonprofit is not performing a function on your behalf. If it is performing services for you, a BAA is needed.
+4. **Heightened-protection data.** Substance use disorder records (42 CFR Part 2), psychotherapy notes, HIV status, and mental health information may need authorization or follow stricter federal or state rules. HIPAA is a floor, and state law can be stricter.
+5. **Patient preferences.** Honor agreed restrictions (§164.522(a)) and confidential-communication requests.
+6. **Timing.** Before the compliance date, do not rely on the new provision. Until then, use patient authorization (§164.508) or another existing permission you can support (for example, treatment-related disclosures), and confirm with counsel.
+
+**Action items**
+1. Write a care-coordination disclosure policy listing approved partner types and the minimum data set per type.
+2. Create a short disclosure log for each recipient.
+3. Add the permission to the NPP at the next update (due July 19, 2027).
+4. Screen out Part 2 and other sensitive data before release.
+5. Train case managers and discharge planners.
+
+*This guidance is for informational purposes only and does not constitute legal advice. For formal compliance determinations, consult a qualified HIPAA attorney or compliance officer.*

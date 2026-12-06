@@ -24,9 +24,12 @@ NOTICE OF PRIVACY PRACTICES
 [ORGANIZATION NAME]
 Effective Date: [EFFECTIVE DATE]
 
-THIS NOTICE DESCRIBES HOW MEDICAL INFORMATION ABOUT YOU MAY BE USED AND
+THIS NOTICE DESCRIBES HOW HEALTH INFORMATION ABOUT YOU MAY BE USED AND
 DISCLOSED AND HOW YOU CAN GET ACCESS TO THIS INFORMATION.
 PLEASE REVIEW IT CAREFULLY.
+[Include fee information here per the header requirement of 91 FR 74848.]
+// "HEALTH" replaces "MEDICAL" and fee info is required in the header under
+// the November 2026 final rule (91 FR 74848); compliance by July 19, 2027
 
 ─────────────────────────────────────────
 OUR PLEDGE REGARDING YOUR HEALTH INFORMATION
@@ -76,9 +79,17 @@ You may revoke your authorization at any time in writing.
 YOUR RIGHTS REGARDING YOUR PHI  // 45 CFR §164.520(b)(1)(iv)
 ─────────────────────────────────────────
 
-RIGHT TO ACCESS: You have the right to inspect and receive a copy of your PHI.
-To request access, contact: [CONTACT INFORMATION]. We will respond within 30 days.
-A reasonable fee may apply.  // 45 CFR §164.524
+RIGHT TO ACCESS: You have the right to inspect and receive a copy of your PHI,
+and to direct an electronic copy of PHI in our electronic health record to a
+third party you designate. To request access, contact: [CONTACT INFORMATION].
+We will respond as soon as practicable and no later than 15 calendar days
+(one extension of up to 30 days is permitted). There is no charge to inspect
+your PHI or to access it electronically through our patient portal or your
+personal health app; other copies may carry a cost-based fee per our posted
+fee schedule.  // 45 CFR §164.524, §164.525 (91 FR 74848; compliance by July 19, 2027)
+
+RIGHT TO DISCUSS THIS NOTICE: You may discuss this Notice with our designated
+contact person: [NAME OR TITLE], [PHONE], [EMAIL].  // 45 CFR §164.520
 
 RIGHT TO AMEND: You have the right to request a correction to your PHI.
 We may deny your request in certain circumstances.  // 45 CFR §164.526
@@ -522,7 +533,10 @@ HIPAA COMPLIANCE QUICK CHECKLIST
 PRIVACY RULE
 □ Privacy Official designated and active
 □ Notice of Privacy Practices current and distributed
-□ Patients receive NPP at first service; acknowledgment documented
+□ Patients receive NPP at first service (written acknowledgment no longer
+  required as of July 19, 2027, per 91 FR 74848)
+□ Posted fee schedule on website and at point of service (45 CFR §164.525,
+  by July 19, 2027)
 □ Written authorization obtained where required
 □ Minimum necessary standard enforced (role-based access)
 □ Patient rights process in place (access, amendment, accounting, restrictions)

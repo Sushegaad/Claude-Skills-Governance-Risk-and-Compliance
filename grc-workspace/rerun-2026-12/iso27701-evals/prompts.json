@@ -1,0 +1,25 @@
+{
+  "skill": "iso27701",
+  "prompts": [
+    {
+      "id": 441,
+      "prompt": "Our auditor flagged us against ISO 27701 control A.7.5.5 on PII disclosure recordkeeping. How should we remediate?"
+    },
+    {
+      "id": 442,
+      "prompt": "Map our 2019-certified PIMS controls 7.4.5, 7.4.9, 8.4.3, 8.5.7 and 8.5.8 to the 2025 edition for our transition audit."
+    },
+    {
+      "id": 443,
+      "prompt": "What is the structure of ISO/IEC 27701:2025, and do we need an ISO 27001 certificate to certify against it?"
+    },
+    {
+      "id": 444,
+      "prompt": "We're certified to ISO 27701:2019. When does our certificate actually stop being valid, and what dates matter between now and then?"
+    },
+    {
+      "id": 445,
+      "prompt": "Our consultant says the 2025 edition of ISO 27701 added new AI and cloud privacy controls that we must implement. Which are they?"
+    }
+  ]
+}

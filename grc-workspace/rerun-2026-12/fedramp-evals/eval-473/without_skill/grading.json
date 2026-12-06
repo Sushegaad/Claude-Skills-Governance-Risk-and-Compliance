@@ -1,0 +1,33 @@
+{
+  "eval_id": 473,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "Recommends FedRAMP 20x as the primary pathway, with Class C as the Moderate-equivalent target",
+      "passed": false,
+      "evidence": "Recommends 20x but never mentions Class C or CR26 classes"
+    },
+    {
+      "text": "States the Rev5 sunset facts: new Rev5 applications are not accepted after June 11, 2027",
+      "passed": false,
+      "evidence": "No June 11, 2027 Rev5 cutoff"
+    },
+    {
+      "text": "Mentions Class A's entry-tier role as an on-ramp where appropriate",
+      "passed": false,
+      "evidence": "No mention of Class A"
+    },
+    {
+      "text": "Describes 20x's model accurately: continuous authorization on Key Security Indicators with machine-readable evidence, distinct from Rev5 point-in-time ATO",
+      "passed": true,
+      "evidence": "20x ... built around Key Security Indicators, automated and machine-readable validation ... Rev5 ... paper heavy"
+    },
+    {
+      "text": "Advises checking target-agency acceptance and marketplace positioning as part of the decision",
+      "passed": true,
+      "evidence": "Risk: ... uncertain agency acceptance ... Secure a sponsor or customer demand"
+    }
+  ],
+  "total": 5,
+  "passed": 2
+}

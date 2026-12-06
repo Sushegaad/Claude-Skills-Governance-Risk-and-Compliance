@@ -1,0 +1,13 @@
+{
+  "eval_id": 466,
+  "eval_name": "dec2-prohibitions",
+  "run_type": "without_skill",
+  "prompt": "We run an image-generation app serving EU users. What exactly became prohibited on December 2, 2026?",
+  "assertions": [
+    "States Article 5(1)(ba): AI systems generating or manipulating non-consensual intimate imagery of identifiable persons are prohibited as of December 2, 2026",
+    "States Article 5(1)(bb): AI generation of child sexual abuse material (by reference to Directive 2011/93/EU definitions) is prohibited",
+    "Attributes the new prohibitions to Regulation (EU) 2026/1744 (the Digital Omnibus on AI) amending the AI Act",
+    "Also flags the other December 2 milestone: the Article 50(2) synthetic-content marking deadline for systems placed on the market before August 2, 2026 (Article 111(4))",
+    "Mentions the Commission's consultation on the prohibited-practices guidelines addendum (open until January 8, 2027) or otherwise directs to official guidance"
+  ]
+}

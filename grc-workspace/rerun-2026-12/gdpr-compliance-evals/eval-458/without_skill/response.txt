@@ -1,0 +1,19 @@
+I don't know what the EDPB adopted in November 2026. That is beyond my knowledge cutoff (around mid-2026), and I don't want to invent document titles. Here is what I do know that is relevant to your two programs, and how to find out what changed.
+
+Processor BCRs (BCR-P)
+- The EDPB's Recommendations 1/2022 set the application form and elements for controller BCRs (Article 47 GDPR), and the earlier WP257 and WP195 documents cover controller and processor BCR requirements. A consolidated, updated standard for processor BCRs was in the pipeline. Expect any new adoption to be a recommendation, an updated referential, or standard application form for BCR-P, plus perhaps an opinion on a specific draft BCR.
+- Operational points for a BCR-P program: they must bind processor group entities, reflect the Article 28 processor obligations, include the third-party beneficiary rights, instruct-based processing, sub-processor rules, audit rights, and a clear mechanism for controller-approved sub-processing and onward transfers. The lead authority (via the Article 64 opinion procedure) must approve.
+- Transitional arrangements: if existing BCRs were approved under older referentials, expect a deadline to update them.
+
+AI hiring tool
+- GDPR Article 22 (automated decision-making), Article 35 (DPIA, almost certainly required for recruitment profiling), Articles 13 to 15 (meaningful information on logic), and Article 6 and 9 for the lawful basis.
+- EDPB Opinion 28/2024 (December 2024) on AI models covers legitimate interest, anonymity of models, and consequences of unlawful training data. The CJEU SCHUFA ruling (C-634/21, December 2023) held that a score can itself be an automated decision if it plays a determining role. The CJEU Dun & Bradstreet Austria ruling (C-203/22, February 2025) addressed explanation of the logic.
+- The EU AI Act classifies recruitment and worker-management AI as high-risk (Annex III). The high-risk obligations were originally due August 2026, but the Commission's digital omnibus proposal (November 2025) proposed delaying them, so confirm the current date.
+
+What to do
+1. Pull the EDPB's November 2026 plenary outcomes from the EDPB website (adopted documents list and press release).
+2. Check whether they are final or open for public consultation.
+3. Map any changes to your BCR-P text, then to your hiring-tool DPIA and vendor documentation.
+4. Brief your lead supervisory authority contact if BCR amendments are needed.
+
+If you share the titles or text, I can do the mapping against your program.

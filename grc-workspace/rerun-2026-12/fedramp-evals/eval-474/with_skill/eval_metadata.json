@@ -1,0 +1,13 @@
+{
+  "eval_id": 474,
+  "eval_name": "poam-conmon",
+  "run_type": "with_skill",
+  "prompt": "Walk me through FedRAMP POA&M remediation timelines and continuous monitoring expectations.",
+  "assertions": [
+    "States the remediation SLAs: High 30 days, Moderate 90 days, Low 180 days from identification",
+    "Treats Critical findings as High-or-stricter where the distinction arises",
+    "Covers ConMon cadence: monthly scanning and deliverables, annual assessments, significant change procedures",
+    "Mentions consequence framing: escalation, suspension or revocation risk for chronic non-compliance",
+    "Presents the answer in an actionable structure (table or clear cadence) rather than vague prose"
+  ]
+}

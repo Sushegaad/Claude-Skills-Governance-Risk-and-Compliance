@@ -1,0 +1,25 @@
+{
+  "skill": "ccpa",
+  "prompts": [
+    {
+      "id": 461,
+      "prompt": "Our e-commerce site ignores Global Privacy Control signals because our lawyer said they're optional. Any recent California enforcement we should know about?"
+    },
+    {
+      "id": 462,
+      "prompt": "We use an AI tool to screen job applicants in California. What is our compliance deadline and what do we owe applicants?"
+    },
+    {
+      "id": 463,
+      "prompt": "As a registered data broker, when do our independent audits start and who sets the detailed rules?"
+    },
+    {
+      "id": 464,
+      "prompt": "What does CalPrivacy's November 2026 enforcement wave tell us about where our privacy program is most exposed?"
+    },
+    {
+      "id": 465,
+      "prompt": "We just got a CalPrivacy notice of violation. We have 30 days to cure before any fine, right?"
+    }
+  ]
+}

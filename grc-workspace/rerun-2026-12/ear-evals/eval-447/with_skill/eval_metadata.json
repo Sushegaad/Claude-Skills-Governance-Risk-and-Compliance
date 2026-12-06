@@ -1,0 +1,13 @@
+{
+  "eval_id": 447,
+  "eval_name": "five-country-rule",
+  "run_type": "with_skill",
+  "prompt": "Do we now need licenses to ship advanced AI chips to Singapore and Malaysia? We're a US-headquartered distributor.",
+  "assertions": [
+    "States the new license requirement (742.6(a)(6)(iii)(A)(1), November 19, 2026) for advanced chips to Indonesia, Malaysia, Singapore, Thailand, and Brazil",
+    "States the carve-out correctly: it exempts shipments to ultimate consignees or end users headquartered (or with ultimate parents headquartered) in the United States, conditioned on the exporter meeting the new Sec. 743.10 reporting requirements",
+    "Makes clear the carve-out turns on the END USER's headquarters: the distributor being US-headquartered does not by itself exempt shipments to non-US end users",
+    "Mentions the November 25 Entity List additions in Malaysia, Singapore, and Thailand (seven entities, presumption of denial) as screening context",
+    "Mentions case-by-case review or the January 19, 2027 comment deadline accurately"
+  ]
+}

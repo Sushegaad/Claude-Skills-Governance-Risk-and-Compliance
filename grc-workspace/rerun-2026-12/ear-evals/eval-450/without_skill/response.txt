@@ -1,0 +1,18 @@
+I do not have reliable information about Entity List additions in late November 2026, so I cannot tell you what happened. I would rather say that than guess at names or details. I can tell you how to find out quickly and what to do regardless.
+
+What I do know about the general context:
+- BIS has repeatedly added entities in China, Hong Kong, the UAE, Singapore, Taiwan, Turkey, and elsewhere for diversion of controlled items, and in 2025 there was heightened concern about AI chip and server diversion through Southeast Asia, including Malaysia and Thailand. Malaysia introduced its own permit requirement for US-origin AI chips in July 2025. There were press reports in 2025 of a planned BIS rule on AI chip shipments to Malaysia and Thailand. I cannot confirm whether any rule or Entity List action involving resellers in those countries was issued in November 2026.
+- The 50 percent Affiliates Rule (September 2025) was suspended for one year from around November 10, 2025, so a decision on whether it returns would have been due around November 2026. That could be relevant to your reseller network if any listed parties have ownership stakes.
+
+How to find out what changed:
+1. Check the Federal Register for BIS final rules in the last week of November 2026 (Entity List additions and amendments are published as rules amending Supplement No. 4 to Part 744).
+2. Check BIS press releases and the Consolidated Screening List, and re-screen your entire reseller and customer base, including ownership.
+3. Subscribe to BIS alerts and ask your trade counsel or screening vendor for a summary of the changes.
+
+What to do now:
+1. Immediately re-screen all resellers, their affiliates, their known customers, and consignees in Malaysia and Thailand against the updated lists.
+2. Suspend or hold shipments to any party that matches or might match until cleared, and check for pending orders and shipments in transit.
+3. If a reseller was listed, determine whether any license requirement applies and whether you had shipments after the effective date, and consider voluntary self-disclosure to BIS if you find a violation (the voluntary self-disclosure policy offers significant mitigation).
+4. Review the red flags: unusual quantities, reseller customers that are unknown, end users that do not fit, shell companies, and requests to route or ship to different addresses.
+5. Obtain end-use and end-user statements and downstream customer lists from resellers, and add contract clauses prohibiting re-export to restricted parties and giving you audit and termination rights.
+6. Document everything and keep records for five years.

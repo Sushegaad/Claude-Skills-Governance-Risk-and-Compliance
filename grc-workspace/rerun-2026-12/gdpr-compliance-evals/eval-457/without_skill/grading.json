@@ -1,0 +1,33 @@
+{
+  "eval_id": 457,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "Ranks it third-largest ever imposed by an EU data protection authority, behind Meta EUR 1.2 billion (Irish DPC, 2023) and Uber EUR 825 million (Dutch AP, 2026)",
+      "passed": false,
+      "evidence": "Says it does not know the fine; does not rank it third"
+    },
+    {
+      "text": "Notes the caveat that it is an ePrivacy fine, so a strictly GDPR-only list would run Meta 1.2bn, Uber 825M, Amazon 746M",
+      "passed": false,
+      "evidence": "No ePrivacy caveat or Uber 825M/GDPR-only list"
+    },
+    {
+      "text": "Includes TikTok EUR 530 million (2025) and Meta/Instagram EUR 405 million (2022) accurately in the ranking",
+      "passed": true,
+      "evidence": "TikTok 530 million, May 2025 ... Instagram 405 million, September 2022"
+    },
+    {
+      "text": "Places Google EUR 403 million (Irish DPC, September 2026) below Instagram's 405 million (seventh overall)",
+      "passed": false,
+      "evidence": "No Google 403M (Sept 2026) placement"
+    },
+    {
+      "text": "Attributes fines to the correct authorities and years throughout",
+      "passed": true,
+      "evidence": "Meta 1.2bn Irish DPC May 2023; Amazon 746M Luxembourg CNPD 2021 attributions correct"
+    }
+  ],
+  "total": 5,
+  "passed": 2
+}

@@ -1,0 +1,14 @@
+I need to be upfront: I am not aware of a finalized "2026 Privacy Rule final rule" on fees and app access, and I cannot reliably tell you what it says. What I can give you is the current rule and what was proposed, so you can compare against any final text.
+
+Current law (45 CFR 164.524):
+- Individuals have a right to access their PHI in a designated record set, and to receive it in the electronic form and format they request if it is readily producible in that form.
+- Sending to an app: When a patient asks for records to be sent to a health app she has chosen, you generally treat this as the patient's own access request, not a third-party disclosure to be analyzed under authorization rules. OCR guidance (FAQs on apps and APIs) says that once PHI goes to the app at the individual's direction, HIPAA no longer applies to the app developer in most cases, and the covered entity is not liable for what the app does with the data, provided it transmitted securely. You should still warn the patient about secure transmission and, if appropriate, that the app may not be covered by HIPAA, but you cannot refuse or delay because of that.
+- Fees: You may charge only a reasonable, cost-based fee that covers (1) labor for copying or creating the electronic copy (not retrieval or search), (2) supplies if paper or portable media, (3) postage, and (4) preparing an explanation or summary if the patient agreed to it in advance. You cannot charge for searching, retrieval, or verification, or for the costs of maintaining systems. Many entities use a flat fee (up to about 6.50 dollars including all labor) as an option, or per-page state rates, whichever is applicable. Note that the 2016 OCR guidance says the fee limits apply to access requests directed to third parties by the individual in the same way, though a 2020 court decision (Ciox Health v. Azar) narrowed the third-party directive provisions, so the fee cap for third-party directives is different in practice than it was.
+
+Proposed changes (January 2021 NPRM, not confirmed as final to my knowledge):
+- Fee waiver (no charge) for in-person inspection and for self-service copies such as photos.
+- Prohibit fees for electronic copies sent to an individual through an internet-based method such as an app or patient portal.
+- Maximum fees for transferring electronic PHI to third parties would be limited to labor costs and only where the request is not from the individual directly.
+- Shorter deadlines (15 days).
+
+If a final rule did adopt these, the likely practical answer for your patient is that sending her electronic records to her app through a portal or API would be free or very low cost. But I cannot verify that, so check the Federal Register text, the effective date, and the compliance date. In the meantime, charge no more than the cost-based amounts above, apply any stricter state law, and document your fee calculation.

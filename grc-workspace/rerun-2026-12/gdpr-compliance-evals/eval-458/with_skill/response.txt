@@ -1,0 +1,34 @@
+**Short answer: the November 2026 EDPB plenary adopted two items that matter to you. Final Recommendations 1/2026 on Processor BCRs affects your BCR-P program directly. Your AI hiring tool is affected by the 2027 Coordinated Enforcement Framework (CEF) topic, which was selected at the same plenary: automated decision-making, including AI-driven ADM in recruitment.**
+
+## 1. Processor BCR program: Recommendations 1/2026 (final, November 11 plenary)
+
+| Point | Detail |
+|---|---|
+| Instrument | Final Recommendations 1/2026 on Processor Binding Corporate Rules (BCR-P), Art. 47 GDPR |
+| What you must do | Existing BCR-P holders must align with the final text at either their **next application** (renewal or amendment filing) or the **2028 annual update**, whichever comes first |
+| Practical step | Gap-analyse your approved BCR-P against the final Recommendations now, so changes can be bundled into the next filing rather than rushed in 2028 |
+| Related | A November 13 statement supports other models of contractual clauses for onward transfers, which may be a useful fallback for sub-processor chains |
+
+Also keep your Art. 46(2)(c) SCCs ready as a parallel safeguard where you use the EU-US Data Privacy Framework, which remains valid but is under CJEU appeal (C-703/25 P).
+
+## 2. AI hiring tool: 2027 CEF on automated decision-making
+
+The EDPB selected **automated decision-making, including AI-driven ADM in recruitment**, as the 2027 CEF topic, launching during 2027. Supervisory authorities will probe in a coordinated way, so expect questionnaires and inspections.
+
+Prepare now, under Art. 22 and the transparency articles:
+
+| Requirement | Article | Action |
+|---|---|---|
+| No solely automated decisions with legal or similarly significant effects, unless an Art. 22(2) exception applies | Art. 22 | Decide whether your tool is decision-making or decision-support. A rubber-stamped recommendation is still solely automated. |
+| Meaningful human review | Art. 22(3) | Document reviewers with authority and competence to override, not tick-box approval |
+| Information on the logic, significance and consequences | Arts. 13(2)(f), 14(2)(g), 15(1)(h) | Update candidate notices |
+| Contest and express a view | Art. 22(3) | Provide a contestation channel |
+| Special category inferences | Art. 9 | Check the tool is not inferring health, ethnicity, etc. |
+| DPIA | Art. 35 | Profiling plus new technology is a DPIA trigger |
+| AI training and model due diligence | EDPB Opinion 28/2024 | Check your vendor's model was lawfully trained, since unlawful training can taint deployment |
+
+The enforcement benchmark is the **Uber fine of EUR 824.99M (Dutch AP, August 21, 2026)** for fully automated driver deactivations with no human assessment and inadequate information. If your tool rejects or ranks candidates without genuine human review, you are in the same territory.
+
+If you hire in the UK, note that the DUAA 2025 retains the Art. 22 equivalent with less prescriptive safeguards, so UK analysis is separate.
+
+> **Legal Advice Disclaimer**: This guidance is informational and does not constitute legal advice. Employee and applicant data and AI deployment are high-risk areas; consult a qualified data protection lawyer or your DPO.

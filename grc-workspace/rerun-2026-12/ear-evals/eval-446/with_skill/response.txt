@@ -1,0 +1,31 @@
+Short answer: the November 19, 2026 interim final rule "Addressing Remote Access to Advanced Semiconductors" (91 FR 74970, RIN 0694-AK50) is directly aimed at your fact pattern, and you should not sign or begin performance until you have analyzed it. This is general compliance information, not legal advice; confirm with export counsel before signing.
+
+**1. New Sec. 744.24 data-center restriction (the core issue)**
+- It prohibits knowingly exporting, reexporting or transferring items described in 744.24(a) for use in a data center, anywhere in the world, that will provide more than 12,000,000 "aggregate TPP" (new Sec. 772.1 definition, which counts digitally linked data centers together) to a company headquartered, or with an ultimate parent headquartered, in Macau or Country Group D:5. China is in D:5, so a customer whose ultimate parent is HQ'd in China is squarely in scope.
+- Your GPU cloud is the data center, so the capacity you would dedicate to this customer counts toward the 12,000,000 aggregate TPP threshold. Aggregate across the customer's other linked capacity, including capacity at other providers if digitally linked.
+- Exception: compute provided exclusively for a "commercial recommender system" (744.24(b)(2)), subject to reporting. A general model-training contract will not fit that.
+- Review policy for license applications is case by case.
+
+**2. Timing**
+- Effective November 19, 2026. If this is an existing or already-negotiated arrangement, you must apply for a license within 90 days, i.e. by February 17, 2027.
+- Comments on the IFR are due January 19, 2027.
+
+**3. Location of your facilities matters too**
+If any capacity sits in Indonesia, Malaysia, Singapore, Thailand or Brazil, the revised 742.6(a)(6)(iii)(A)(1) license requirement for 3A090/4A090 (and .z) items applies. The carve-out is only for US-headquartered (or US-ultimate-parent) end users and is conditioned on Sec. 743.10 reporting. This customer would not qualify.
+
+**4. What no longer helps you**
+The same IFR rescinded the AI Diffusion Rule (90 FR 4544). Country tiers, the Data Center VEU, License Exceptions AIA and LPP, and the 4E091 model-weights controls are gone, so none of them can be used to paper this deal. License Exception ACM (Sec. 740.28) and the worldwide advanced-computing FDP rule (734.9(h)(2)(i)) remain.
+
+**5. Related screening**
+- The November 25, 2026 Entity List additions (91 FR 76148; effective November 23; savings clause December 23, 2026) cover 7 Southeast Asian entities with presumption of denial. Screen the customer and its affiliates against them.
+- The Affiliates (50 percent ownership) rule is stayed only until January 10, 2027. Run an ownership rollup on the customer now.
+
+**Recommended actions**
+| Step | Action |
+|---|---|
+| 1 | Hold signature; confirm ultimate parent HQ and full ownership tree |
+| 2 | Calculate aggregate TPP for the proposed capacity plus linked capacity |
+| 3 | If over 12,000,000 TPP, plan a license application (or restructure/decline); do not rely on any exception |
+| 4 | Add 744.24 and license-condition language to the contract (termination right, certifications on parent HQ and linked data centers, audit/reporting) |
+| 5 | Screen against Entity List, UVL, MEU and the CSL; document under Part 762 (5-year retention) |
+| 6 | Consider filing comments by January 19, 2027 |

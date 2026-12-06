@@ -1,0 +1,16 @@
+Caveat first: the Digital Omnibus on AI was proposed by the Commission on November 19, 2025, and was negotiated through 2026. I know the proposal well and have only partial knowledge of the final agreed text, so please check the adopted version.
+
+Penalties, as proposed and, to my understanding, largely retained:
+1. SME relief extended. The Act's existing rule that fines for SMEs are capped at the lower of the percentage or fixed amount was extended to small mid-cap companies (SMCs), which are companies up to 750 employees and certain turnover or balance sheet limits.
+2. The fine tiers themselves did not change: EUR 35 million or 7% for prohibited practices, EUR 15 million or 3% for most other obligations, EUR 7.5 million or 1% for incorrect information to authorities.
+3. The Omnibus also ties into related simplifications, including a delayed high-risk start (fixed long-stop dates of December 2, 2027 for Annex III and August 2, 2028 for Annex I in the final deal, as I understand it) and grace for Article 50(2) marking for legacy systems.
+
+Regulatory sandboxes:
+1. Deadline. Member States had to establish at least one national sandbox by August 2, 2026. The Omnibus pushed this back, I believe to August 2, 2027.
+2. EU-level sandbox. The proposal gave the AI Office a role to set up an EU-level sandbox for AI systems built on GPAI models by the same provider and falling under AI Office oversight.
+3. Real-world testing. The proposal widened the scope of testing in real-world conditions outside sandboxes, including for Annex I products covered by sectoral law.
+4. SMEs and SMCs get priority and simplified access.
+
+Other items usually bundled in: centralised AI Office supervision of AI systems built on GPAI models by the same provider and of AI embedded in very large platforms and search engines; AI literacy obligation shifted from providers and deployers to Member States and the Commission to encourage it; a legal basis to process special-category data for bias detection with safeguards; removal of the registration requirement for systems exempt under Article 6(3) (I believe this was contested and may have been retained in the final text).
+
+Practical consequence: your obligations are mostly the same, but timing and SME-class benefits changed. I'd verify each point against the final regulation.

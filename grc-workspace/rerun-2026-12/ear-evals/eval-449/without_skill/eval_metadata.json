@@ -1,0 +1,13 @@
+{
+  "eval_id": 449,
+  "eval_name": "affiliates-rule-urgency",
+  "run_type": "without_skill",
+  "prompt": "Our screening tool doesn't do 50 percent ownership rollups for Entity List parties. How urgent is fixing that now?",
+  "assertions": [
+    "Explains the Affiliates Rule (90 FR 47201): Entity List/MEU List (and certain SDN) license requirements extend to entities 50 percent or more owned, directly or indirectly, individually or in aggregate, by listed parties",
+    "States the rule is stayed until January 10, 2027 (extension published November 9, 2026)",
+    "States that absent further BIS action the amendments take effect after January 10, 2027, so ownership screening should be built now",
+    "Describes the OFAC-style 50 percent standard accurately",
+    "Gives practical steps: ownership diligence on counterparties linked to listed entities, documentation, red-flag escalation"
+  ]
+}

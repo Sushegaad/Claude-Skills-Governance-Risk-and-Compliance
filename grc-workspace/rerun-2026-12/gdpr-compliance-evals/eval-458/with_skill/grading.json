@@ -1,0 +1,33 @@
+{
+  "eval_id": 458,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "States the final Recommendations 1/2026 on Processor BCRs were adopted, with existing BCR-P holders aligning during application or as part of the 2028 annual update",
+      "passed": true,
+      "evidence": "Existing BCR-P holders must align ... at their next application ... or the 2028 annual update"
+    },
+    {
+      "text": "States the 2027 coordinated enforcement topic: automated decision-making, including AI-driven screening, in recruitment, launching in 2027",
+      "passed": true,
+      "evidence": "2027 CEF topic: automated decision-making, including AI-driven ADM in recruitment"
+    },
+    {
+      "text": "Connects that CEF topic to the user's AI hiring tool and advises preparing for Article 22-style scrutiny (transparency, human involvement, access rights)",
+      "passed": true,
+      "evidence": "Prepare now, under Art. 22 and the transparency articles ... Meaningful human review"
+    },
+    {
+      "text": "Mentions the finalized Guidelines 1/2024 on legitimate interest (version 2.0, November 2026)",
+      "passed": false,
+      "evidence": "Guidelines 1/2024 legitimate interest v2.0 not mentioned in this answer"
+    },
+    {
+      "text": "Mentions Statement 2/2026 on the first review of the Korea adequacy decision",
+      "passed": false,
+      "evidence": "Statement 2/2026 on Korea adequacy not mentioned"
+    }
+  ],
+  "total": 5,
+  "passed": 3
+}

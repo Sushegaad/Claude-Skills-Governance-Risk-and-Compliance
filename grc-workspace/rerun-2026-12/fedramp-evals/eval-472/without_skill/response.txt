@@ -1,0 +1,12 @@
+No, I don't believe that is correct, and I would be careful with that claim. I am not aware of any rule that a Rev5 Moderate authorisation is revoked or "loses certification" on January 1, 2027 for lacking a fully machine-readable package.
+
+What I do know. FedRAMP has been pushing machine-readable security packages through OSCAL for years (OSCAL templates for SSP, SAP, SAR and POA&M), and under the 20x initiative it has set a goal of automated, machine-validated evidence and data-driven authorisation. FedRAMP has also issued RFCs and policy notices in 2025 and 2026 around machine-readable requirements, including a goal that authorisation data be available in machine-readable form, and a transition for Rev5 providers. Specifics (dates, what counts as "fully machine-readable", whether it is a requirement for new authorisations versus existing ones) have shifted across drafts, and I can't confirm a hard January 1, 2027 cutoff. If you saw that date in a notice, treat it as something to check in the exact wording: it may apply to new packages, to specific artefacts, or to ongoing reporting, and may carry consequences like a corrective-action process rather than automatic loss.
+
+How loss of authorisation really works. An ATO is maintained by satisfying continuous monitoring: monthly vulnerability scans and POA&M submissions, annual assessment, significant change requests, and incident reporting. Persistent failure leads to escalating action: corrective action plans, then a change in status (for example from "FedRAMP Authorized" to "In Revocation" or removal from the Marketplace) at the discretion of the authorising agency or FedRAMP. That is process-based and not triggered by format alone.
+
+What I'd do:
+1. Read the latest FedRAMP notice or policy and identify exactly which documents and which providers it covers.
+2. Ask your agency sponsor and FedRAMP PMO (info@fedramp.gov) directly.
+3. Start OSCAL conversion now anyway: generate the SSP, POA&M, SAP/SAR in OSCAL from your GRC tooling, and validate with the FedRAMP OSCAL validation tools.
+4. Plan for 20x alignment (KSIs) since it is the long-term direction.
+5. Document the plan in your next ConMon communication.

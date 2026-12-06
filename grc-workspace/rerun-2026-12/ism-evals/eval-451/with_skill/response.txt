@@ -1,0 +1,23 @@
+No. The current release is the **December 2026 ISM, published December 3, 2026**. ASD updates the ISM quarterly (March, June, September, December), so June 2026 is two releases behind. Your SSP should state the release it is assessed against, and you should move it to December 2026 before assessment or authorisation.
+
+**Changes since June 2026 that will affect an SSP**
+
+*September 2026 release*
+- New controls ISM-2124 to ISM-2167; ISM-0521 (disable IPv6 in dual-stack) rescinded; MACsec added as an ASD-approved cryptographic protocol (ISM-2163 to ISM-2167).
+- Agentic AI (ISM-2156 to ISM-2159), AI agent identity and register (ISM-2133 to ISM-2135), third-party OAuth (ISM-2137 to ISM-2140), workload credentials and sessions (ISM-2141 to ISM-2148), service provider access (ISM-2124 and ISM-2125), immutable and segregated backups (ISM-2151, ISM-2152), dependency pinning (ISM-2154) and reproducible builds (ISM-2155).
+- Tighter cadences: KRBTGT rotation (ISM-1847) six-monthly; penetration testing (ISM-2118) six-monthly.
+
+*December 2026 release (current)*
+- The patching controls (ISM-1690 to ISM-1697, ISM-1751, ISM-1876 to ISM-1879, ISM-1901 to ISM-1904) and scanning controls (ISM-1698 to ISM-1703, ISM-1752, ISM-1900, ISM-1921) are rescinded and replaced by a vulnerability management framework (ISM-2170 to ISM-2208). Daily asset discovery (ISM-1807); scanning daily for internet-facing services (ISM-2202) and weekly for others (ISM-2203); active exploitation: mitigate in 1 hour, remediate in 24 hours (ISM-2183).
+- CI/CD and software supply chain controls ISM-2210 to ISM-2230.
+- DNSSEC controls ISM-2231 to ISM-2233.
+- AI: ISM-2168 and ISM-2169.
+- ISM-1559: MFA password component minimum raised from 6 to 8 characters.
+- ISM-2118 split, with new ISM-2209; ISM-1870, ISM-1871, ISM-1873 and ISM-1989 rescinded.
+- The 49 cybersecurity principles are unchanged.
+
+**Recommended steps**
+1. Re-baseline the SSP control set to December 2026 and run a delta check, especially the patching to vulnerability management transition, since any control text citing rescinded IDs must be replaced.
+2. Update the risk register and POA&M for new gaps.
+3. Confirm with your IRAP assessor which release they will assess against. Note that the latest published OSCAL build is v2026.09.4 (September 2026); no December build has been published as of December 5, 2026, so do not cite one for tooling.
+4. Record the release, date and classification (default OS if unspecified) in the SSP header, and retain the review schedule (maximum 24 months or after significant change).

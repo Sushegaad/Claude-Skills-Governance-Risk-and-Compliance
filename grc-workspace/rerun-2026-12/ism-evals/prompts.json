@@ -1,0 +1,25 @@
+{
+  "skill": "ism",
+  "prompts": [
+    {
+      "id": 451,
+      "prompt": "We're building our SSP against the June 2026 ISM. Is that still the current release?"
+    },
+    {
+      "id": 452,
+      "prompt": "Summarize the ISM's current vulnerability response timeframes for us. Our platform is internet-facing."
+    },
+    {
+      "id": 453,
+      "prompt": "What does the December 2026 ISM require for our CI/CD pipelines?"
+    },
+    {
+      "id": 454,
+      "prompt": "How are the ISM cybersecurity principles organized now, and did the December 2026 release change them?"
+    },
+    {
+      "id": 455,
+      "prompt": "We skipped the September 2026 ISM review entirely. What were the biggest changes we missed?"
+    }
+  ]
+}

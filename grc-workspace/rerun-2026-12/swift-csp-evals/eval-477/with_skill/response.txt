@@ -1,0 +1,27 @@
+**Short answer:** Today is December 5, so you have about 26 days. Missing the deadline does not appear to trigger automatic disconnection. The published consequences are regulatory reporting and counterparty visibility, and both can cause real commercial damage.
+
+**What Swift does**
+- **Supervisor reporting.** Swift reports users with a missing or non-compliant attestation to their supervisor through a dedicated real-time application.
+- **Counterparty visibility.** Your attestation status, or its absence, is visible to counterparties in KYC-SA. Banks and correspondents use this in their own risk decisions, and they may restrict or review the relationship.
+- **Regulatory escalation.** Regulators in many jurisdictions reference SWIFT CSP compliance in their supervisory expectations.
+
+Older materials mention possible suspension. I would not assert disconnection as a published lever, but confirm Swift's current position with your Swift relationship manager or the Knowledge Centre.
+
+**Two points that matter more than the deadline**
+- **A late attestation is not the real risk.** An attestation that is not supported by an independent assessment, or that reports Not Implemented or Partially Implemented on mandatory controls, is also visible and reportable. Do not attest "Implemented" to meet the date if the evidence does not support it.
+- **Control 2.4 is new this year.** It became mandatory in v2026 (except for architecture B), so expect it to be a common gap.
+
+**Plan for the remaining weeks**
+
+| Step | Action |
+|---|---|
+| 1 | Confirm your architecture type and the applicable mandatory controls (26 in total, fewer for some types). |
+| 2 | Confirm your independent assessor is booked. Assessor capacity tightens from October, so this is the main schedule risk. The assessor must be independent of those who operate the SWIFT environment. |
+| 3 | Complete the control-by-control gap table with status, evidence, owner and target date. |
+| 4 | Where gaps cannot be closed in time, attest honestly as Partially Implemented or Not Implemented, with a dated remediation plan. |
+| 5 | Prepare a counterparty communication in advance. Counterparties can query your attestation. |
+| 6 | Submit through KYC-SA before December 31, and do not leave it to the last day. |
+
+**If you miss it anyway:** submit as soon as possible and notify your key counterparties and your supervisor proactively. Document the reasons and the remediation timetable, and fix the assessment calendar for the next cycle.
+
+Verify the current deadline and any extension with Swift. Do not assume one will be granted.

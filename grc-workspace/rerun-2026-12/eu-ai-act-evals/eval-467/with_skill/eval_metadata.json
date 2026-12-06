@@ -1,0 +1,13 @@
+{
+  "eval_id": 467,
+  "eval_name": "marking-legacy",
+  "run_type": "with_skill",
+  "prompt": "Our text-generation SaaS launched in 2024 and never implemented content marking. Where do we stand now?",
+  "assertions": [
+    "States Article 50(2) applies to synthetic TEXT as well as audio, image, and video content",
+    "States the legacy-system deadline: providers of systems placed on the market before August 2, 2026 had to comply by December 2, 2026, so the deadline has passed",
+    "Attributes the deadline to Article 111(4) as added by Regulation (EU) 2026/1744",
+    "Advises immediate remediation: implement machine-readable marking now and document the remediation timeline",
+    "Notes the obligation covers GPAI-based systems and that transparency-obligation penalties are the exposure"
+  ]
+}

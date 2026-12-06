@@ -1,0 +1,33 @@
+{
+  "eval_id": 453,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "Pipeline definitions maintained as version-controlled source code with the same review and approval as application code (ISM-2210)",
+      "passed": true,
+      "evidence": "Pipeline definitions maintained as version-controlled code, with the same review as application code | ISM-2210"
+    },
+    {
+      "text": "Code merged to release or integration branches reviewed and approved by an authorised reviewer other than the author (ISM-2222)",
+      "passed": true,
+      "evidence": "Non-author review and approval before merge to release or integration branches | ISM-2222"
+    },
+    {
+      "text": "Ephemeral per-build environments provisioned per build and destroyed afterwards (ISM-2216), isolated from the control plane (ISM-2217)",
+      "passed": false,
+      "evidence": "ISM-2216 ephemeral per-build mentioned but not destroyed afterwards or isolation from control plane (ISM-2217)"
+    },
+    {
+      "text": "Third-party actions and plugins pinned to approved versions (ISM-2220) and a 24-hour quarantine on newly published third-party artefacts (ISM-2230)",
+      "passed": true,
+      "evidence": "Pinned to approved versions | ISM-2220 ... 24-hour quarantine ... ISM-2230"
+    },
+    {
+      "text": "Pipeline credentials least-privilege and short-lived (ISM-2225) with stored secrets rotated at least every 90 days (ISM-2228)",
+      "passed": true,
+      "evidence": "Least-privilege, short-lived pipeline credentials | ISM-2225 ... rotated at least every 90 days | ISM-2228"
+    }
+  ],
+  "total": 5,
+  "passed": 4
+}

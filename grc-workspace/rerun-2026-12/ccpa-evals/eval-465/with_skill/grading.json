@@ -1,0 +1,33 @@
+{
+  "eval_id": 465,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "Corrects the premise: the mandatory 30-day cure period ended January 1, 2023; cure is now discretionary",
+      "passed": true,
+      "evidence": "no mandatory 30-day cure period ... since January 1, 2023 ... Cure is only a discretionary factor"
+    },
+    {
+      "text": "Notes that current enforcement imposes fines without cure, citing the November 2026 wave as evidence",
+      "passed": true,
+      "evidence": "Fines can follow whether or not you fix the issue ... FedEx $2,975,000 (Nov 10, 2026), Hertz $1.55M"
+    },
+    {
+      "text": "Mentions that good-faith remediation can still mitigate outcomes even though it is not a right",
+      "passed": true,
+      "evidence": "Fixing it quickly still matters a great deal for how the agency exercises its discretion"
+    },
+    {
+      "text": "Identifies the enforcers correctly: the CPPA (CalPrivacy) and the California Attorney General",
+      "passed": true,
+      "evidence": "before the CPPA (CalPrivacy) or the Attorney General can impose penalties"
+    },
+    {
+      "text": "Recommends engaging counsel promptly and preserving evidence of compliance efforts rather than relying on a cure window",
+      "passed": true,
+      "evidence": "Engage California privacy counsel immediately ... Capture dated evidence"
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

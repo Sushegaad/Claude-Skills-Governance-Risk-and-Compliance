@@ -1,0 +1,20 @@
+Short answer: yes, in most cases. Under the November 19, 2026 interim final rule (91 FR 74970), revised Sec. 742.6(a)(6)(iii)(A)(1) imposes a license requirement for advanced chips (ECCNs 3A090 and 4A090, and the .z items) destined for Indonesia, Malaysia, Singapore, Thailand and Brazil (plus any country designated later). So both Singapore and Malaysia are covered.
+
+**Your US headquarters does not by itself help.** The carve-out is based on the end user, not the exporter. It applies only to US-headquartered end users (or end users with a US ultimate parent), and it is conditioned on the exporter complying with the new Sec. 743.10 reporting. As a US distributor shipping to a customer in Singapore or Malaysia, you qualify for the carve-out only if the end user is US-headquartered (or has a US ultimate parent) and you meet the 743.10 reporting. A non-US end user, or an unaffiliated Southeast Asian reseller, does not qualify.
+
+**Related points**
+- The worldwide license requirement at (a)(6)(iii)(A)(2) was narrowed to D:1, D:4 and D:5, excluding A:5/A:6 and the UAE. That narrowing does not remove the five-country requirement above.
+- Data-center end uses: Sec. 744.24 separately restricts supply for data centers providing more than 12,000,000 aggregate TPP to parties HQ'd in Macau or D:5.
+- Fabricators and OSATs: new 744.23(a)(3)(i)(C) applies to advanced-node ICs designed by non-approved designers.
+- Entity List: on November 25, 2026 (91 FR 76148, effective November 23, savings clause December 23, 2026) BIS added 7 entities in Malaysia, Singapore and Thailand (for example Megaspeed International Pte. Ltd., MSFusion Sdn. Bhd., Swiftdata Pte. Ltd.). All items subject to the EAR need a license for them, with presumption of denial.
+- The AI Diffusion Rule tiers, AIA, LPP and Data Center VEU were removed by the same IFR, so none of them can authorize these shipments. License Exception ACM (Sec. 740.28) remains available where its terms are met.
+
+**What to do now**
+1. Reclassify your SKUs: confirm which are 3A090/4A090 or .z items and which fall below the thresholds (below-threshold items are analyzed under their own ECCN or EAR99).
+2. Pause open orders to the five countries until you determine the authorization path: license (SNAP-R, Form BIS-748P), or the US-headquartered end-user carve-out with 743.10 reporting set up.
+3. Collect end-user certifications on headquarters and ultimate parent for every account.
+4. Screen all parties, including resellers, against the Entity List and the new additions.
+5. Flag your Southeast Asian distributor contracts for diversion controls and reexport prohibitions.
+6. Keep records for 5 years (Part 762).
+
+Comments on the IFR are due January 19, 2027. Confirm details with export counsel before shipping.

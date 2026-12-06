@@ -1,6 +1,6 @@
 # GDPR Regulatory Updates - 2024–2026
 
-This file captures material GDPR and EU data protection developments from mid-2024 through May 2026.
+This file captures material GDPR and EU data protection developments from mid-2024 through November 2026.
 Load this file when questions touch any of the topics below, or when providing current-affairs compliance advice.
 
 ---
@@ -134,7 +134,7 @@ The CJEU confirmed that targeted advertising is not per se unlawful under GDPR. 
 
 ### 5.1 Guidelines 1/2024 on Legitimate Interests (Art. 6(1)(f))
 
-**Published for consultation: 8 October 2024. Replaces WP29 Opinion 06/2014.**
+**Published for consultation: 8 October 2024. Replaces WP29 Opinion 06/2014. Finalized as version 2.0 in November 2026 (document page dated November 10, 2026).**
 
 The EDPB overhauled guidance on the three-step LIA:
 
@@ -271,5 +271,33 @@ Adopted the same plenary; consultation until October 30, 2026. Positions: consen
 The EDPB's draft common Art. 33 notification template (adopted June 8, 2026) closed consultation on August 5, 2026; no final version has been adopted yet - do not present it as operative.
 
 ### Google - €403,000,000 (Irish DPC, September 21, 2026)
-The DPC (lead SA under Art. 60; own-volition inquiry opened February 2020 after BEUC-coordinated complaints) found Google Ireland's processing of location data across **Web & App Activity, Location History and Location Accuracy** unlawful and unfair (WAA/LH), insufficiently transparent (all three), unaccountable (Location Accuracy) and retained longer than necessary (WAA/LH) - Arts. 5, 6, 12, 13 - ordering compliance within **6 months**. The fourth-largest DPC fine (after Meta EUR 1.2bn, TikTok EUR 530M and Instagram EUR 405M); Google is expected to appeal (unconfirmed). Advisory implications: each location-adjacent setting needs its own lawful basis, specific transparency, and retention limits; bundled "improve your experience" framing across features is the failure pattern.
+The DPC (lead SA under Art. 60; own-volition inquiry opened February 2020 after BEUC-coordinated complaints) found Google Ireland's processing of location data across **Web & App Activity, Location History and Location Accuracy** unlawful and unfair (WAA/LH), insufficiently transparent (all three), unaccountable (Location Accuracy) and retained longer than necessary (WAA/LH) - Arts. 5, 6, 12, 13 - ordering compliance within **6 months**. The fourth-largest DPC fine (after Meta EUR 1.2bn, TikTok EUR 530M and Instagram EUR 405M), and the seventh-largest EU DPA fine overall; Google is expected to appeal (unconfirmed). Advisory implications: each location-adjacent setting needs its own lawful basis, specific transparency, and retention limits; bundled "improve your experience" framing across features is the failure pattern.
+
+---
+
+## November 2026 additions (verified 2026-12-05)
+
+### Meta - EUR 805,000,000 (Italian Garante, decision November 13, 2026)
+
+The Italian Garante fined Meta EUR 805 million by decision of November 13, 2026 (Garante release November 14; EDPB news item November 18). **Critical framing: the legal basis is Article 122 of the Italian Data Protection Code, the national ePrivacy provision, NOT GDPR articles - so the one-stop-shop mechanism did not apply and the Garante acted alone despite Meta's Irish establishment.**
+
+Findings: since 2023, the Facebook Android app's **"camera roll suggestions"** feature accessed device photos, videos and metadata without specific informed consent, with the setting **on by default**, affecting roughly **20 million Italian Android users**. Orders, to be implemented within **60 days**: obtain separate, specific consent; set the feature **off by default**, including for users who previously granted access; with reports to the Garante at 30 and 90 days. The fine is roughly 0.47% of worldwide turnover.
+
+**Ranking:** this is the **third-largest fine ever issued by an EU data protection authority**, behind Meta EUR 1.2bn (DPC, 2023) and Uber EUR 825M (Dutch AP, 2026) - while noting it is an **ePrivacy fine, not a GDPR fine**. Counting strictly GDPR fines, the top three remain Meta EUR 1.2bn, Uber EUR 825M, and Amazon EUR 746M.
+
+**Advisory implications:** device-access features (camera roll, contacts, clipboard) fall under national ePrivacy rules requiring consent, independent of any GDPR lawful-basis analysis; defaults matter - "on by default" was central to the violation; and national DPAs can levy very large ePrivacy fines outside the one-stop-shop.
+
+### MTCH Technology Services (Tinder) - EUR 11,000,000 (Irish DPC, announced November 13, 2026)
+
+The Irish DPC fined MTCH Technology Services Ltd (Tinder) EUR 11 million (announced November 13, 2026; EDPB republished November 17). **Sole ground: Article 15(3)** - the right to a copy of personal data. Tinder's "Download My Data" tool omitted categories of personal data or provided only summaries instead of copies. The DPC issued a reprimand and a **3-month compliance order**. The inquiry was an own-volition inquiry open since January 2020.
+
+**Advisory implications:** self-service data-download tools must deliver an actual complete copy under Art. 15(3); category omissions and summarisation are standalone violations even where no other infringement is found.
+
+### EDPB November 2026 items
+
+- **Recommendations 1/2026 on Processor Binding Corporate Rules - final** (November 11 plenary): existing BCR-P holders must align either at their next application or at the 2028 annual update.
+- **Statement 2/2026 on the first review of the Republic of Korea adequacy decision** (same plenary): the EDPB supports a 4-year review cycle.
+- **2027 Coordinated Enforcement Framework topic selected: automated decision-making, including AI-driven ADM in recruitment** (launch during 2027). Organisations using automated screening, scoring or decision tools in hiring should prepare Art. 22 and transparency documentation now.
+- **Guidelines 1/2024 on legitimate interest finalized as version 2.0 in November 2026** (document page dated November 10, 2026). Review existing LIAs against the final text.
+- November 13 statement supporting other models of contractual clauses for onward transfers.
 

@@ -1,0 +1,25 @@
+Your lawyer's advice is wrong, and you should address it quickly. Honoring opt-out preference signals such as Global Privacy Control (GPC) is mandatory for businesses covered by the CCPA, and California regulators have enforced it repeatedly.
+
+Legal basis
+- CCPA regulations (11 CCR section 7025) require a business that sells or shares personal information to treat a user-enabled opt-out preference signal as a valid request to opt out of sale and sharing for that browser or device, and for the consumer if known. GPC is the signal the Attorney General has treated as qualifying. The CPRA amendments and the regulations make this mandatory, not optional. Under the regs it must be processed without requiring the consumer to take additional steps.
+- If you use third-party advertising or analytics cookies and pixels that amount to "sharing" for cross-context behavioral advertising, ignoring GPC is a violation.
+
+Enforcement I'm aware of (verify details and check for newer actions)
+- Sephora (California AG, August 2022): 1.2 million dollars. First public CCPA enforcement action, centered on failing to disclose sales and failing to process GPC.
+- DoorDash (AG, February 2024): 375,000 dollars, for sale of data via a marketing cooperative without notice and opt-out.
+- Honda (CPPA, March 2025): 632,500 dollars, including opt-out processing and verification burdens.
+- Todd Snyder (CPPA, May 2025): 345,178 dollars, with a misconfigured cookie consent tool and not processing opt-outs.
+- Healthline (AG, July 2025): 1.55 million dollars, the largest at that time, involving opt-out failures and purpose limitation.
+- Tractor Supply (CPPA, September 2025): about 1.35 million dollars, including failures to honor opt-out signals.
+- Sling TV (AG, late 2025): I recall an action involving GPC and opt-outs, but I'm less certain about the details.
+- In 2025 the CPPA also launched a sweep on GPC compliance with the AG, and the agency has since branded itself "CalPrivacy". The AG and CPPA announced coordinated investigative sweeps on GPC. I can't speak to enforcement in the last months of 2026.
+
+Exposure
+- Civil penalties: up to 2,500 dollars per violation or 7,500 for intentional violations or those involving minors under 16 (inflation-adjusted to roughly 2,663 and 7,988 from 2025; check the current adjusted amounts). Each consumer can be a separate violation.
+- No automatic cure period for the CPPA or AG.
+
+What to do
+1. Implement GPC detection (the Sec-GPC header and navigator.globalPrivacyControl) and suppress sale and share tags (ad pixels, retargeting) when present.
+2. Test it with a GPC-enabled browser and keep evidence.
+3. Link your consent management tool to GPC, and update the privacy policy to describe how you process signals.
+4. Review your lawyer's reasoning, and consider a second opinion. Also check your state-law coverage: Colorado, Connecticut and others require universal opt-out mechanisms.

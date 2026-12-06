@@ -1,0 +1,18 @@
+Here is the standard model under the traditional FedRAMP continuous monitoring (ConMon) program, followed by caveats on 20x.
+
+POA&M remediation timelines (from the FedRAMP Continuous Monitoring Strategy Guide), measured from the date the vulnerability is identified, using risk rating:
+- High (and Critical): 30 days.
+- Moderate: 90 days.
+- Low: 180 days.
+(Moderate and Low authorisations historically had the same remediation windows; for Low impact systems the Moderate and Low windows are sometimes relaxed.) Operational requirements and false positives can be justified through deviation requests: operational requirement (OR), false positive (FP), and risk adjustment (RA). Items not remediated on time become late and must be explained, and persistent late items can trigger corrective action. Vendor dependencies are tracked with the vendor dependency flag. Findings from the annual assessment, scans and penetration tests all go into the POA&M. CVSS-based severity is the baseline, adjusted by the NVD or the CSP's justified analysis.
+
+Core ConMon deliverables:
+1. Monthly: authenticated vulnerability scans of operating system, database, and web applications, with scan results, and an updated POA&M submitted to the agency or FedRAMP, typically by a fixed monthly date. Inventory updates are included.
+2. Annual: assessment by a 3PAO of a selected subset of controls plus the required annual items, with an updated SSP, SAP, SAR, and POA&M. It also includes penetration testing, contingency plan test, incident response test, and boundary review.
+3. Significant change requests: before material changes (new services, architecture, major components), submit a significant change request, with 3PAO testing as needed.
+4. Incident reporting: report to US-CERT/CISA and the agency according to the incident communications procedures.
+5. Monthly or periodic meetings with agencies, and FedRAMP's own ConMon reviews.
+
+Under 20x: the direction is replacement of monthly paper submissions with persistent, automated validation of KSIs and machine-readable reporting, vulnerability response windows defined by severity and exploitability (for example, quicker timeframes for internet-reachable and known-exploited vulnerabilities), and quarterly or ongoing reviews rather than the old monthly spreadsheet cycle. Specific numbers differ, and I'm not confident of final values, so check the current 20x vulnerability detection and response standard.
+
+Tips: automate scanning and ticketing, track age-to-due automatically, pre-draft deviation requests, and keep your inventory in sync with scan scope.

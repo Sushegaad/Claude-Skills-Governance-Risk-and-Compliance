@@ -1,0 +1,33 @@
+{
+  "eval_id": 440,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "States the written acknowledgment of receipt requirement (and documentation of efforts) was removed by the November 2026 final rule",
+      "passed": true,
+      "evidence": "removes the written acknowledgment requirement"
+    },
+    {
+      "text": "Lists new NPP content accurately: designated contact person or office (with phone and email) to discuss the notice, access rights including the right to direct, fee availability information, 'Health' rather than 'Medical' header wording",
+      "passed": true,
+      "evidence": "Health information replaces Medical; designated contact person ... phone number, and email; right to direct electronic EHR copies; fee info in header"
+    },
+    {
+      "text": "Gives the NPP update deadline: July 19, 2027 (the general compliance date, no NPP-specific extension)",
+      "passed": true,
+      "evidence": "Compliance, including the updated NPP, is due by July 19, 2027. There is no NPP-specific transition extension."
+    },
+    {
+      "text": "States the post-Purl reproductive health position accurately: the Part 2-related NPP provisions (February 16, 2026 compliance date) still stand and the new rule does not reinstate the vacated provisions",
+      "passed": true,
+      "evidence": "Part 2 NPP provisions and their Feb. 16, 2026 compliance date stand ... final rule does not reinstate it"
+    },
+    {
+      "text": "Does not claim the acknowledgment removal is already in force today; frames the transition period correctly",
+      "passed": true,
+      "evidence": "Keep collecting signatures until July 19, 2027, then retire the workflow."
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

@@ -1,0 +1,22 @@
+Quite urgent. Treat it as a project to complete before January 10, 2027, which is about 36 days from today (December 5, 2026), including the holiday period.
+
+**Where the rule stands**
+- The Affiliates Rule (90 FR 47201, published September 30, 2025, effective September 29, 2025) extends Entity List and MEU List (and certain SDN) license requirements to entities 50 percent or more owned, directly or indirectly, individually or in aggregate, by one or more listed parties.
+- It is currently stayed: 90 FR 50857 (effective November 10, 2025) suspended it through November 9, 2026, and FR Doc 2026-22793 (filed November 5, 2026, effective November 9, 2026) extended the suspension to January 10, 2027, without substantive changes.
+- Absent further BIS action, the September 2025 amendments take effect after January 10, 2027. Do not plan on another extension.
+
+**Why your gap matters**
+- After the stay lapses, an unlisted subsidiary 50 percent or more owned by a listed party needs a license for items subject to the EAR, and license exceptions are generally unavailable. Name-matching alone will miss these parties, and shipping to them would be an unlicensed export, which carries civil exposure of the greater of $374,474 per violation or twice the transaction value (Sec. 764.3).
+- Aggregate ownership is the hard part: several listed parties each holding less than 50 percent can together exceed the threshold.
+- The November 25, 2026 Entity List additions (91 FR 76148) of 7 entities in Malaysia, Singapore and Thailand, with presumption of denial, make Southeast Asian affiliate structures a live risk now.
+
+**Action plan**
+| Timing | Action |
+|---|---|
+| Now | Choose an ownership data source (corporate registry or beneficial-ownership provider) and confirm your screening vendor can roll up direct, indirect and aggregate holdings |
+| By mid-December | Run a one-time retrospective ownership screen of all active customers, distributors, resellers, consignees and banks against current Entity List, MEU List and relevant SDN parties |
+| By end of December | Update the ECP manual (Element 8) and screening procedures; define escalation for partial or unknown ownership data (treat unknown as unresolved, not cleared) |
+| Before January 10, 2027 | Go live with automated rollup in the ERP workflow at quote, order and shipment, with monthly re-screening of existing relationships |
+| Ongoing | Retain screening records for 5 years (Part 762); train sales and logistics |
+
+If you cannot automate in time, apply a manual interim control for high-risk geographies and for any counterparty in a listed entity's corporate family.

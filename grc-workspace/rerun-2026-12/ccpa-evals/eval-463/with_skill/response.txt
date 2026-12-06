@@ -1,0 +1,41 @@
+**Short answer: independent audits of registered data brokers start January 1, 2028 and recur every three years. The detailed rules are set by the California Privacy Protection Agency (CalPrivacy) through rulemaking under the Delete Act, and that rulemaking is open for comment now.**
+
+## Key facts
+
+| Item | Detail |
+|---|---|
+| Requirement | Three-yearly independent audits of data brokers under the Delete Act |
+| First audits | **January 1, 2028** |
+| Who writes the rules | CalPrivacy (CPPA), which administers the Delete Act and the Delete Request and Opt-out Platform (DROP) |
+| Vehicle | **Data Broker Updates + DROP Audits NPRM**, issued **November 13, 2026** |
+| Comment deadline | **January 6, 2027** |
+| Status | Proposed rules, not final. Detailed scope, auditor independence criteria, and reporting content may change before adoption. |
+
+## Why you should engage now
+
+1. **File a comment by January 6, 2027.** This is your chance to influence auditor qualifications, scope, and evidence standards.
+2. **DROP obligations are already live.** DROP deletion processing started on **August 1, 2026**. Brokers must process deletion requests received through DROP, and your audit will test that.
+3. **Shorter deadlines apply.** **AB 883** cuts the data-broker consumer request deadline from 45 to 30 days and adds DROP notices. These take effect January 1, 2027 under the September 2026 signings.
+4. **SB 923 (Expanding Privacy Rights Act, effective January 1, 2027)** extends the right to delete to PI collected "from or about" the consumer, including data acquired from third parties and data brokers. This is core broker data. Businesses may run suppression lists to keep deleted consumers deleted.
+
+## Registration and enforcement context
+
+CalPrivacy is actively enforcing broker obligations:
+
+- **SalesIntel Research** was fined **$36,400** (September 1, 2026) for failing to register.
+- **Enforcement Advisory 2026-01** (September 3) targets registration accuracy, with **$200 per day** exposure.
+
+Make sure your registration data is accurate and current before audit year.
+
+## Preparation plan for 2028
+
+| When | Action |
+|---|---|
+| Now to Jan 6, 2027 | Review the NPRM and submit comments; confirm registration is accurate |
+| Q1 2027 | Map data flows and DROP processing; document request-handling logs (11 CCR 7101 requires at least 24 months of request records) |
+| 2027 | Run a readiness assessment against the final rules; choose an independent auditor early; fix evidence gaps (suppression lists, vendor propagation, processing timings) |
+| Late 2027 | Final controls testing before the January 1, 2028 start |
+
+Also remember the general CCPA penalty exposure of $2,500 per violation and $7,500 for intentional violations (§1798.155), with no mandatory cure period.
+
+> This is general compliance information, not legal advice. Because the NPRM is only proposed, verify the final text on privacy.ca.gov or cppa.ca.gov before relying on specific audit details. Consult qualified counsel.

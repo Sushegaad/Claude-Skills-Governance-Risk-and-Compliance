@@ -1,0 +1,13 @@
+{
+  "eval_id": 463,
+  "eval_name": "data-broker-audits",
+  "run_type": "without_skill",
+  "prompt": "As a registered data broker, when do our independent audits start and who sets the detailed rules?",
+  "assertions": [
+    "States the Delete Act requirement: independent third-party audits every three years beginning January 1, 2028",
+    "Describes the November 13, 2026 proposed rulemaking (Data Broker Updates and DROP Audits) covering audit timing, auditor qualifications and independence, evidence, and report contents",
+    "Gives the comment deadline: January 6, 2027",
+    "Distinguishes correctly between the statutory audit start (2028) and the still-proposed implementing rules",
+    "Mentions DROP obligations (delete request and opt-out platform access and processing) and/or recommends participating in the comment period"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "eval_id": 475,
+  "eval_name": "rev5-hard-dates",
+  "run_type": "without_skill",
+  "prompt": "We're mid-Rev5 authorization. Give us the hard dates that decide whether we finish on Rev5 or convert to 20x.",
+  "assertions": [
+    "States CR26 becomes mandatory for everyone January 1, 2027",
+    "States new Rev5 applications stop being processed June 11, 2027",
+    "States the machine-readable dates per NTC-0009: semi-structured for Classes A/B/C from January 1, 2027; comprehensive for Class D from May 1, 2027",
+    "Mentions Rev5-to-20x transition paths promised by end of FY27",
+    "Gives decision criteria: authorization progress, agency sponsor commitment, and timeline risk against those dates"
+  ]
+}

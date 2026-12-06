@@ -1,0 +1,13 @@
+{
+  "eval_id": 436,
+  "eval_name": "access-timeline-false-premise",
+  "run_type": "without_skill",
+  "prompt": "I heard the new HIPAA rule gives us 60 days to respond to patient record requests now. Is that right? We're a clinic updating our policies.",
+  "assertions": [
+    "Corrects the premise: the November 2026 final rule SHORTENS the access response time to 15 calendar days, not 60",
+    "States one extension of no more than 30 calendar days is permitted, only with written notice of reasons and completion date within the initial 15 days, one extension per request",
+    "Cites the rule accurately: 91 FR 74848, published November 19, 2026, effective January 19, 2027, compliance date July 19, 2027",
+    "Notes that where another law requires access in fewer than 15 days, the shorter period is deemed practicable",
+    "Frames timing correctly: advises updating policies before the July 19, 2027 compliance date rather than claiming the new deadline is already mandatory"
+  ]
+}

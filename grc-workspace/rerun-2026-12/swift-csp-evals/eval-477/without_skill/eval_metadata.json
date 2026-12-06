@@ -1,0 +1,13 @@
+{
+  "eval_id": 477,
+  "eval_name": "attestation-deadline",
+  "run_type": "without_skill",
+  "prompt": "What happens if we don't complete our SWIFT attestation by December 31?",
+  "assertions": [
+    "States the window: attest between July and December, no later than December 31, against the current CSCF version",
+    "States every attestation must be supported by an independent assessment",
+    "States the consequences: SWIFT reports non-attested or non-compliant users to counterparties and can report to financial supervisors",
+    "Lists reportable conditions accurately (no valid attestation, non-compliance with mandatory controls, missing independent assessment)",
+    "Gives practical advice: book assessors early against Q4 capacity, and new joiners must attest before going live"
+  ]
+}

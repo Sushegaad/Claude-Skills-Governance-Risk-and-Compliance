@@ -1,0 +1,33 @@
+{
+  "eval_id": 476,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "States the v2026 split: 32 controls, 26 mandatory and 6 advisory",
+      "passed": true,
+      "evidence": "CSCF v2026 has 32 controls: 26 mandatory and 6 advisory"
+    },
+    {
+      "text": "Identifies the headline change: Control 2.4 Back-Office Data Flow Security promoted from advisory to mandatory",
+      "passed": true,
+      "evidence": "Control 2.4 (Back-Office Data Flow Security) moved from advisory to mandatory"
+    },
+    {
+      "text": "Mentions the phased 2.4 scope accurately (legacy direct connections and bridging-server first hops not yet mandatory, signalled for v2028) or 2.4's non-applicability to architecture B",
+      "passed": true,
+      "evidence": "Legacy direct connections ... not yet mandatory. SWIFT has pre-announced v2028; does not apply to architecture B"
+    },
+    {
+      "text": "Mentions the client-connector expansion (customer client connectors mandatorily assessed under roughly 14 controls)",
+      "passed": true,
+      "evidence": "expanded mandatory assessment of customer client connectors to 14 controls"
+    },
+    {
+      "text": "Mentions at least one other accurate v2026 item (e.g., MFA extended to LSO/RSO accounts)",
+      "passed": false,
+      "evidence": "Says 2.4 is the only material change; no MFA for LSO/RSO or other distinct v2026 change"
+    }
+  ],
+  "total": 5,
+  "passed": 4
+}

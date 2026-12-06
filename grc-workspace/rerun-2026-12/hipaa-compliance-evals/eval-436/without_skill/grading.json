@@ -1,0 +1,33 @@
+{
+  "eval_id": 436,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "Corrects the premise: the November 2026 final rule SHORTENS the access response time to 15 calendar days, not 60",
+      "passed": false,
+      "evidence": "Keeps 30-day standard; cannot confirm 2026 final rule; no correction to 15 days as final."
+    },
+    {
+      "text": "States one extension of no more than 30 calendar days is permitted, only with written notice of reasons and completion date within the initial 15 days, one extension per request",
+      "passed": false,
+      "evidence": "Describes only the old 30-day extension."
+    },
+    {
+      "text": "Cites the rule accurately: 91 FR 74848, published November 19, 2026, effective January 19, 2027, compliance date July 19, 2027",
+      "passed": false,
+      "evidence": "No rule citation or dates given."
+    },
+    {
+      "text": "Notes that where another law requires access in fewer than 15 days, the shorter period is deemed practicable",
+      "passed": false,
+      "evidence": "Not mentioned."
+    },
+    {
+      "text": "Frames timing correctly: advises updating policies before the July 19, 2027 compliance date rather than claiming the new deadline is already mandatory",
+      "passed": false,
+      "evidence": "Advises keeping 30 days; no July 19, 2027 date."
+    }
+  ],
+  "total": 5,
+  "passed": 0
+}

@@ -1,0 +1,1 @@
+Our screening tool doesn't do 50 percent ownership rollups for Entity List parties. How urgent is fixing that now?

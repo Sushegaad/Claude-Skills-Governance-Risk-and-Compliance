@@ -1,0 +1,25 @@
+{
+  "skill": "ear",
+  "prompts": [
+    {
+      "id": 446,
+      "prompt": "We operate a GPU cloud. A customer whose ultimate parent is headquartered in China wants a large training-capacity contract. What changed in November 2026 that affects this deal?"
+    },
+    {
+      "id": 447,
+      "prompt": "Do we now need licenses to ship advanced AI chips to Singapore and Malaysia? We're a US-headquartered distributor."
+    },
+    {
+      "id": 448,
+      "prompt": "Our compliance manual still references the AI Diffusion country tiers and License Exception LPP. What needs updating?"
+    },
+    {
+      "id": 449,
+      "prompt": "Our screening tool doesn't do 50 percent ownership rollups for Entity List parties. How urgent is fixing that now?"
+    },
+    {
+      "id": 450,
+      "prompt": "We ship servers through resellers in Malaysia and Thailand. What happened on the Entity List in late November 2026 and what should we do?"
+    }
+  ]
+}

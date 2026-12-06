@@ -58,7 +58,7 @@ by category and flag each item as: ✅ Met | ⚠️ Partial | ❌ Not Met | N/A
 - [ ] Container image scanning in place (if containers are used)
 - [ ] Scan coverage includes 100% of in-boundary assets
 - [ ] Scan frequency meets FedRAMP requirements (OS: monthly; web app: monthly)
-- [ ] Remediation SLAs are defined and tracked: Critical 30d / High 90d / Moderate 180d / Low 365d
+- [ ] POA&M remediation SLAs are defined and tracked: High 30d / Moderate 90d / Low 180d from identification (treat Critical as High or stricter)
 - [ ] False positives have a documented deviation request (DR) process
 
 ## 6. Audit & Logging

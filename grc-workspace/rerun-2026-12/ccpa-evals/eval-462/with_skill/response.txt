@@ -1,0 +1,46 @@
+**Short answer: your compliance date is January 1, 2027 for the automated decisionmaking technology (ADMT) requirements for significant decisions, and employment screening is squarely a significant decision.** The CPPA ADMT regulations took effect January 1, 2026, but the substantive obligations for significant decisions apply from **January 1, 2027**.
+
+## Is your tool covered?
+
+ADMT rules cover automated decisions with legal or similarly significant effects: employment, credit, housing, insurance, and education. An AI tool screening, scoring or ranking job applicants is in scope (§1798.185(a)(16) and the CPPA ADMT regulations). Only businesses meeting the CCPA thresholds are covered ($25M revenue, 100,000 or more consumers or households, or 50% or more of revenue from selling or sharing PI), but note that applicants and employees count as consumers.
+
+## What you owe applicants from January 1, 2027
+
+| Obligation | What it means |
+|---|---|
+| **Pre-use notice** | Before using ADMT on an applicant, tell them it is used, for what purpose, and how it works (logic and role in the decision) |
+| **Right to opt out** | Applicants can opt out of ADMT for significant decisions; you must provide a mechanism and honor it |
+| **Right to access** | Applicants can ask about the ADMT, its output, and how it was used in the decision about them |
+| **Human review** | Offer meaningful human review as part of the opt-out and access framework |
+| **Non-discrimination** (§1798.125) | No adverse treatment for exercising these rights |
+
+Also run the standard rights workflows for applicants: right to know, delete and correct with a 10 business day confirmation and 45-day response (extendable by 45 days). Applicant data containing sensitive PI (health, biometric, race and ethnicity) is covered by the right to limit (15 business days).
+
+## Related deadlines you should put on the same plan
+
+| Date | Item |
+|---|---|
+| Jan 1, 2026 (live now) | Risk assessment and cybersecurity audit regulations effective |
+| Jan 1, 2027 | ADMT significant-decision compliance: pre-use notice, opt-out, access |
+| 2026-27 | Risk assessments you conduct must be submitted to the agency by **April 1, 2028** |
+| From April 1, 2028 | First cybersecurity audit reports, staggered by revenue tier |
+
+A risk assessment is required **before** processing that presents significant risk. Using ADMT for employment decisions falls within that, so you should complete one before the January 1, 2027 date. Today is December 5, 2026, so you have under four weeks.
+
+## Enforcement and penalty exposure
+
+CPPA and AG penalties: up to **$2,500 per violation** and **$7,500** for intentional violations (§1798.155). There is no mandatory cure period. CalPrivacy's recent actions (FedEx $2,975,000, Hertz $1.55M, Disney $2.75M) show it pursues systematic failures.
+
+## 4-week action plan
+
+1. Inventory every tool used in hiring, including vendor-embedded scoring.
+2. Classify whether each is ADMT for a significant decision.
+3. Draft the pre-use notice and add it to application flows.
+4. Build and test an opt-out and human-review path, with request intake and verification.
+5. Complete and file the risk assessment internally.
+6. Amend vendor contracts (service provider terms, §1798.100(d)) and require documentation of the model's logic and testing.
+7. Update the privacy notice at collection.
+
+If you also hire in the EU, GDPR Art. 22 and the EDPB's 2027 coordinated enforcement on AI-driven recruitment ADM apply separately.
+
+> This is general compliance information, not legal advice. Consult qualified California employment and privacy counsel.

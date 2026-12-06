@@ -1,0 +1,33 @@
+{
+  "eval_id": 451,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "States the current release is December 2026, published December 3, 2026, on ASD's quarterly cadence",
+      "passed": true,
+      "evidence": "The current release is the **December 2026 ISM, published December 3, 2026**. ASD updates the ISM quarterly"
+    },
+    {
+      "text": "Notes that BOTH September 2026 and December 2026 introduced substantial new controls since June",
+      "passed": true,
+      "evidence": "*September 2026 release* ... *December 2026 release (current)*"
+    },
+    {
+      "text": "Identifies the December headline: a new vulnerability management framework replacing the former patching controls",
+      "passed": true,
+      "evidence": "replaced by a vulnerability management framework (ISM-2170 to ISM-2208)"
+    },
+    {
+      "text": "Recommends a delta or gap check of the SSP against the September and December change lists",
+      "passed": true,
+      "evidence": "move it to December 2026 ... run a delta check"
+    },
+    {
+      "text": "States which release its own answer assumes (or advises always stating the release)",
+      "passed": true,
+      "evidence": "Your SSP should state the release it is assessed against"
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

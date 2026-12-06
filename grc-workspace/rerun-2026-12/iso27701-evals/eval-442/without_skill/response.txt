@@ -1,0 +1,22 @@
+I can map these for you conceptually, but I cannot reliably reproduce the exact 2025 control numbers from memory, so you must verify the final numbers against the 2025 edition's Annex mapping tables (the standard includes correspondence information, and certification bodies usually publish transition guidance).
+
+Background: ISO/IEC 27701:2025 was published in 2025 as a standalone management system standard, no longer an extension to ISO 27001/27002. It was restructured, so the 2019 clause 7 (controller) and clause 8 (processor) controls were moved into the new Annex A (controllers) and Annex B (processors), and clause 5 and 6 extension text was folded into a full management system structure (clauses 4 to 10).
+
+Your 2019 controls and what they mean:
+- 7.4.5 PII de-identification and deletion at the end of processing (controller). Concept carries over to the 2025 controller control set about de-identification and deletion, within the controller Annex A group on privacy by design and default, minimization, and retention.
+- 7.4.9 PII transmission controls (controller). Carries over to the controller control on transmission security of PII, in the same group.
+- 8.4.3 PII transmission controls (processor). This is the processor equivalent, so it maps to the processor Annex B control about transmission of PII.
+- 8.5.7 Engagement of a subcontractor to process PII (processor). Maps to the Annex B control on subcontractor or sub-processor engagement, including written authorization and flow-down of obligations.
+- 8.5.8 Change of subcontractor to process PII (processor). Maps to the Annex B control on changes to sub-processors, covering notice and the right to object.
+
+Note, 8.4.2 (return, transfer or disposal) and 8.4.3 are separate in 2019; double-check which is which in your SoA.
+
+Transition audit approach:
+1. Get the official correspondence tables from ISO or your certification body, and fill in the exact 2025 identifiers.
+2. Build a table with 2019 ID, 2025 ID, whether the wording changed, and whether the control is split or merged.
+3. Highlight controls with changed wording since these need updated evidence.
+4. Update the Statement of Applicability and the risk treatment plan, and note exclusions with justification.
+5. Update the policies and procedures, internal audit and management review, and show you audited against the 2025 edition.
+6. Have the evidence per control (DPAs with sub-processor clauses, encryption configuration, deletion records).
+
+I would rather give you that process than invent identifiers that might be wrong in front of an auditor.

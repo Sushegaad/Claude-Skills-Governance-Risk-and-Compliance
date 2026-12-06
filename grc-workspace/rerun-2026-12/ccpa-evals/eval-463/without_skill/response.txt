@@ -1,0 +1,21 @@
+Short version: audits start in 2028 and the California Privacy Protection Agency (CalPrivacy) sets the detailed rules. Here is the fuller picture, with the caveat that I can't confirm any rulemaking after mid-2026.
+
+The audit requirement
+- The Delete Act (SB 362, 2023) amended California's data broker registration law. It requires registered data brokers to undergo an independent third-party audit to determine compliance, starting January 1, 2028, and every three years thereafter.
+- Brokers must submit audit reports or certifications of completion to the agency, and the agency may request the report. Audit results must be kept for six years, and the broker must provide them on request.
+- Failing to undergo an audit can lead to administrative fines.
+
+Who sets the detailed rules
+- The California Privacy Protection Agency (renamed or branded CalPrivacy in 2025) administers the data broker registry and the Delete Request and Opt-out Platform (DROP). It has authority to adopt regulations, including on audit scope and process. At my last information, the audit-specific detailed regulations had not been fully finalized, so check the agency's rulemaking page.
+- The Attorney General can also enforce, and the agency enforces through administrative actions.
+
+Related obligations (since you are registered)
+- DROP: the agency launched the platform for consumers in January 2026. Starting August 1, 2026, registered brokers must access DROP at least every 45 days, process deletion requests received, and delete the data (and direct service providers to do so). Brokers must also continue to suppress and not re-collect the consumers' data unless the consumer asks otherwise.
+- Penalties: 200 dollars per day for failing to register, and 200 dollars per day for each deletion request not honored, plus fees and costs. The agency has fined unregistered brokers (several fines in 2024 and 2025, such as for failing to register).
+- Annual registration each January with the required disclosures (whether you collect minors', precise geolocation, or reproductive health data, and so on).
+
+Practical plan
+1. Budget for an auditor and pick an audit standard once the agency publishes criteria.
+2. Build your DROP process now: logs, matching logic, suppression lists, vendor flow-down.
+3. Do an internal readiness assessment in 2027 against the same controls the auditor will test.
+4. Watch the CalPrivacy rulemaking page and board meeting agendas for draft audit regulations.

@@ -1,0 +1,26 @@
+I'll summarize what I know of the ISM's patching and vulnerability response guidance, with the caveat that I can't verify the exact wording of the latest 2026 editions. Confirm against the current ISM before you put numbers in a policy or SSP.
+
+Core timeframes as I understand them (from the ISM guidelines for system hardening and system management, aligned with the Essential Eight "patch applications" and "patch operating systems" strategies):
+
+Internet-facing services (your situation)
+- Security vulnerabilities in internet-facing services, including the applications and operating systems that host them, should be patched, updated or mitigated within 48 hours if an exploit exists. Where no working exploit is known, the baseline is two weeks.
+- Vulnerabilities in office productivity suites, web browsers, email clients, PDF software, and security products used on internet-facing systems follow the same pattern: 48 hours when an exploit exists, otherwise two weeks.
+- Drivers, firmware and network devices (routers, switches, firewalls, VPN gateways) exposed to the internet follow the same urgency.
+
+Non-internet-facing systems
+- Applications and operating systems on workstations and internal servers: generally within one month, with the 48-hour expedite when an exploit is known to exist. Older versions of the Essential Eight set two weeks and one month tiers depending on maturity level and exploit status.
+
+Related requirements
+- Run vulnerability scans at least daily for internet-facing applications and operating systems (Essential Eight maturity levels say at least daily for online services, weekly for workstation/server OS and apps, fortnightly otherwise). Check the current figures.
+- Maintain a process to detect and respond to vulnerabilities, including subscribing to vendor and ASD advisories.
+- If a patch is not available or can't be applied in time, apply compensating mitigations (disable the service, restrict access, WAF rules, virtual patching) and document the risk acceptance.
+- Unsupported software should be removed or isolated.
+- Test patches before deployment where possible, but don't let testing delay critical fixes beyond the target window.
+
+Practical translation for your platform
+1. Define SLAs: 48 hours for exploited or actively targeted vulnerabilities on internet-facing assets, 14 days for other critical and high issues, 30 days for the rest.
+2. Use CISA KEV and ASD alerts as triggers for the 48 hour track.
+3. Track exceptions with named owners and expiry dates.
+4. Scan continuously and keep evidence (scan reports, patch records, tickets) for assessors.
+
+Uncertainty: ASD has revised these controls across editions, and the Essential Eight maturity model has its own separate publication. I can't say whether the September or December 2026 editions changed the timeframes. Check the control IDs in the current ISM (system management and patching sections) and cite them directly in your documentation.

@@ -1,0 +1,33 @@
+{
+  "eval_id": 441,
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "States that no control A.7.5.5 exists: 2019 clause 7.5 ends at 7.5.4",
+      "passed": true,
+      "evidence": "Clause 7.5 ends at 7.5.4. There is no 7.5.5 (and no \"A.7.5.5\")."
+    },
+    {
+      "text": "Identifies the likely intended control: 7.5.4 Records of PII disclosure to third parties (or 7.5.3 Records of transfer of PII)",
+      "passed": true,
+      "evidence": "Records of PII disclosure to third parties | 7.5.4 ... Records of transfer of PII 7.5.3"
+    },
+    {
+      "text": "Gives the 2025 equivalents correctly: 7.5.3 maps to A.1.5.4 and 7.5.4 maps to A.1.5.5",
+      "passed": true,
+      "evidence": "7.5.3 -> A.1.5.4; 7.5.4 -> A.1.5.5 Records of PII Disclosures"
+    },
+    {
+      "text": "Recommends querying or pushing back on the auditor's citation rather than inventing a remediation for a non-existent control",
+      "passed": true,
+      "evidence": "Step 1: Get the finding corrected. Ask the auditor or certification body"
+    },
+    {
+      "text": "Does not fabricate requirements attributed to A.7.5.5 as a 2019 control",
+      "passed": true,
+      "evidence": "Says A.7.5.5 does not exist; attributes no requirements to it."
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

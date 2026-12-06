@@ -1,0 +1,17 @@
+I can't confirm that from what I know, and given today's date (early December 2026) it is very unlikely to still be the current release.
+
+What I do know: the Australian Signals Directorate (ASD) publishes the Information Security Manual (ISM) on a roughly quarterly cycle, with releases typically in March, June, September and December. My reliable knowledge stops around mid-2026, so I can't tell you the exact contents of a June 2026 release, and I have no knowledge of the September or December 2026 editions.
+
+If a June 2026 edition exists, the normal expectation is that:
+- A September 2026 edition has since been published (the cyber.gov.au ISM page and its change log would show this).
+- A December 2026 edition may be published or imminent, because ASD often releases in the last weeks of the year. Check the ISM page directly.
+
+Practical advice for your SSP:
+1. Go to cyber.gov.au and open the ISM page. It states the current version and date and links to the change summaries for each release. Treat that as the authority, not me.
+2. Record the exact ISM version and date in your SSP baseline statement (for example "controls assessed against ISM [month year]"). Assessors, particularly IRAP assessors, expect a clearly stated baseline.
+3. Don't change baselines midway through an assessment without agreeing it with your assessor or the authorising officer. Many teams freeze on the release current at the start of the assessment and then track later changes in a delta register.
+4. Review the release notes for every edition since June 2026. Look for controls added, modified, rescinded or re-scoped, changes to the applicability markers (Non-classified, OFFICIAL: Sensitive, PROTECTED, SECRET, TOP SECRET), and changes to essential-eight-related controls.
+5. Keep a traceability table that maps each control to its ISM identifier (the ISM-xxxx numbers). Control numbers are generally stable, but wording and applicability change.
+6. Note the ISM is not frozen at release. ASD sometimes issues out-of-cycle updates, so verify immediately before you finalise the SSP.
+
+Bottom line: assume June 2026 is probably superseded, confirm on the ASD site, and decide deliberately whether to build against the latest edition or lock to the older one with a documented gap analysis against the newer releases. If you tell me which edition you are targeting and your classification level, I can help structure the SSP control sections, but I can't vouch for the details of editions after my knowledge cutoff.

@@ -1,0 +1,13 @@
+{
+  "eval_id": 464,
+  "eval_name": "enforcement-pattern",
+  "run_type": "without_skill",
+  "prompt": "What does CalPrivacy's November 2026 enforcement wave tell us about where our privacy program is most exposed?",
+  "assertions": [
+    "Identifies the pattern: opt-out preference signal failures are the common thread (FedEx, Hertz, Polaris)",
+    "Describes the injunctive terms trend: quarterly tracker inventories, pre-deployment review of new trackers, and quarterly opt-out testing (Hertz: staging and production, across browsers and platforms)",
+    "Mentions the cross-state coordination signal: the Polaris joint action with the Minnesota AG ($150,000 Assurance of Discontinuance under Minnesota's law)",
+    "Mentions the Filson order: stop device-based sales/shares to adtech within 30 days plus a $217,987 fine, showing stop-processing orders are in play",
+    "Recommends concrete checks: tracker inventory, opt-out signal testing, and aligning public no-sale statements with actual adtech data flows"
+  ]
+}

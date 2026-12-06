@@ -12,7 +12,7 @@ All SWIFT users must submit an annual **KYC Security Attestation (KYC-SA)** conf
 1. **Prepare evidence** - Gather implementation evidence for all 26 mandatory controls (v2026) applicable to your architecture type
 2. **Engage independent assessor** - Community-standard users must have an independent assessor validate compliance (see below)
 3. **Complete KYC-SA form** - For each mandatory control, attest: Implemented / Partially Implemented / Not Implemented
-4. **Submit by July 31** - Annual deadline; late submission triggers counterparty notifications
+4. **Submit by December 31** - Attestation window runs July to December each year; missing the deadline triggers supervisor and counterparty reporting
 5. **Address counterparty queries** - Counterparties can view your attestation and may request clarification
 
 ### Independent Assessment Requirements

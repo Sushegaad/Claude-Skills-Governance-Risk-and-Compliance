@@ -1,0 +1,17 @@
+I am not aware of the 2025 edition adding dedicated "AI privacy controls" or "cloud privacy controls", and I would ask your consultant to point to the specific clauses before you commit resources. Here is what I do know, with the caveat that I may not remember every detail.
+
+What the 2025 edition of ISO/IEC 27701 changed:
+- It became a standalone PIMS standard rather than an extension to ISO/IEC 27001 and 27002, with its own management system clauses 4 to 10 and controls in normative annexes for controllers and processors.
+- The controls were restructured and renumbered, and the content was aligned with the 2022 edition of ISO/IEC 27002 and with modern privacy law expectations such as GDPR concepts.
+- The standard remains technology neutral. It is not an AI standard; AI governance is handled by ISO/IEC 42001 (AI management system), and ISO/IEC 23894 on AI risk. Cloud privacy is dealt with in ISO/IEC 27018 (PII protection in public clouds acting as processors) and ISO/IEC 27017 (cloud security controls).
+
+So the claim that the 2025 edition added mandatory AI or cloud controls is, as far as I can tell, probably an overstatement. It may be that the consultant is referring to: (a) general privacy-by-design and risk assessment requirements that would apply to AI systems processing personal data (such as purpose limitation, transparency, and automated decision-making related obligations), (b) mapping annexes referencing ISO 27018 or ISO 42001, or (c) the consultant's own recommended additional controls.
+
+I do not want to invent control names. What to do:
+1. Ask the consultant to cite the clause or control numbers in the 2025 text.
+2. Get a copy of the standard and read the Annex A and B control lists and the mapping annexes yourself.
+3. Check whether your processing involves AI or cloud services. If it does, your PIMS risk assessment should address these anyway, and your Statement of Applicability should justify what is applicable.
+4. Consider voluntary alignment with ISO/IEC 42001 and 27018 if your customers or regulators expect it, but treat that as a business decision and not a requirement of 27701:2025.
+5. Confirm with your certification body what they will audit against.
+
+Only controls in the standard that are applicable per your risk assessment must be implemented, and exclusions need justification.

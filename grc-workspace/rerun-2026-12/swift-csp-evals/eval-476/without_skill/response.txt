@@ -1,0 +1,18 @@
+What I'm confident about: the SWIFT Customer Security Controls Framework (CSCF) has had 32 controls for several versions (from v2022 onward): 25 mandatory and 7 advisory. v2024 had the same structure and made the independent assessment requirement central. I am not certain which controls changed between versions. I recall v2025 introducing mostly clarifications (guidance improvements, an updated architecture and scoping glossary) and no major change to the number of mandatory controls. For v2026, I would assume the same overall structure, namely 32 controls (25 mandatory, 7 advisory), but I can't reliably confirm the count or the delta. SWIFT sometimes promotes an advisory control to mandatory (for example, 1.3A or 2.4A style promotions in earlier versions: in v2021 2.6, 2.7, and 1.3 moved or changed, in v2022 3 more were promoted). Check the official CSCF v2026 document and the "what's new" summary on the SWIFT Knowledge Centre (requires a swift.com login).
+
+Typical types of change between versions:
+- Promotion of an advisory control to mandatory for specific architectures.
+- Clarified scope for existing controls, such as 1.1 (SWIFT Environment Protection), 1.2 (privileged account control), 2.1 (internal data flow security), 2.2 (security updates), 2.6 (operator session confidentiality), 2.7 (vulnerability scanning), 5.1 (logical access control), 6.4 (logging and monitoring), and 7.1 (cyber incident response planning).
+- Updated implementation guidance, testing guidance, and compliance examples.
+- Changes to assessment templates.
+
+How the architecture matters. Mandatory controls vary by architecture type (A1, A2, A3, A4, B). A4 and B have the fewest applicable controls. A1 has the most. Your count therefore depends on your type.
+
+Attestation process this year:
+1. Determine your architecture type.
+2. Use the CSCF version in force for the attestation window, which is normally the version published in mid-2025 or 2026 depending on the cycle, since attestation must be made against the latest version by December 31 each year.
+3. Complete an independent assessment (internal independent function with sufficient expertise or an external assessor) and have the community-standard assessment attested.
+4. Submit via the KYC-SA (Know Your Customer Security Attestation) application, with the attestation valid for 12 months.
+5. Document non-compliance with a remediation plan.
+
+I would recommend downloading the CSCF v2026 and the redline versus v2025 from SWIFT before filing.

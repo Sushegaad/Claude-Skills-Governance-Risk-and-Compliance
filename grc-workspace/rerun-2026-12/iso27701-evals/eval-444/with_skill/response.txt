@@ -1,0 +1,27 @@
+**Short answer: your ISO 27701:2019 certificate stays valid through 31 October 2028, and you must be transitioned to ISO/IEC 27701:2025 before then.**
+
+ISO 27701 supports demonstrating alignment with GDPR and similar laws, and the 2025 edition (published 14 October 2025) is now the standalone current standard.
+
+**Dates that matter**
+
+| Date | Milestone |
+|---|---|
+| 14 October 2025 | ISO/IEC 27701:2025 and ISO/IEC 27706:2025 (the CB requirements standard replacing TS 27006-2) published |
+| January 2026 | IAF functions move to GlobAC |
+| 18 August 2026 | UKAS Technical Bulletin, Revision 1 |
+| **December 2026 (no later than)** | CB gap analyses (UKAS form F659) due |
+| **31 October 2027** | Accreditation bodies must have transitioned all accredited CBs |
+| **31 October 2028** | CBs must have transitioned all certified clients. 2019 certificates remain valid through 31 October 2028. |
+
+The transition framework rests on an IAF ICTDS working group consensus. There is no numbered IAF resolution, so avoid citing one.
+
+**Suggested plan**
+1. **Now:** confirm with your CB that it is, or will be, accredited for 2025 and what its transition audit schedule is.
+2. **Months 1 to 3:** gap analysis against 2025 (Clauses 4 to 10, A.1, A.2, A.3).
+3. **Months 3 to 6:** update PIMS scope, privacy policy, risk methodology, and SoA with A.1/A.2/A.3 IDs.
+4. **Months 6 to 12:** re-map evidence (31 controller and 18 processor controls carry over 1:1; use Annex F, Table F.1). Address A.3 if you do not hold ISO 27001.
+5. **Month 12 onward:** internal audit against 2025.
+6. **Months 18 to 24:** transition audit.
+7. **Before 31 October 2028:** new 2025 certificate issued.
+
+**Advice:** do not wait until 2027 or 2028. Demand will rise as the deadline approaches, and your CB's own deadline (31 October 2027 for accreditation) may mean it cannot offer 2019 audits late in the cycle. Confirm this in writing.

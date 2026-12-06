@@ -15,7 +15,19 @@ description: >
 
 # CCPA/CPRA Compliance Advisor
 
-> **Last verified:** 2026-11-15
+> **Last verified:** 2026-12-05
+
+## Current as of December 2026 (dated facts)
+
+| Item | Status | Key dates |
+|------|--------|-----------|
+| FedEx $2,975,000 fine | November 10, 2026: false no-sale/share claims amid cross-context behavioral advertising, OOPS failures, broken cookie controls; quarterly tracker inventory and testing terms | Do not describe it as the largest CalPrivacy fine |
+| Hertz $1.55M fine; Filson order | November 17, 2026: Hertz OOPS failures and friction; Filson ordered to stop device-based sales/shares within 30 days plus $217,987 fine | November 17, 2026 |
+| Polaris $910,986 (joint with Minnesota AG) | November 19, 2026: $910,986 to CalPrivacy plus $150,000 Minnesota Assurance of Discontinuance under MCDPA | November 19, 2026 |
+| Data Broker Updates + DROP Audits NPRM | Delete Act three-yearly independent audits of data brokers from January 1, 2028 | Issued November 13, 2026; comments due January 6, 2027 |
+| Opt-Out Preference Signals NPRM | GPC expressly recognized; honor signals before deploying trackers | Issued December 4, 2026; comments due January 20, 2027; California Opt Me Out Act effective January 2027 (browsers must offer OOPS) |
+| ADMT regulations | Effective January 1, 2026; significant-decision compliance January 1, 2027 | Risk assessments conducted 2026-27 submitted by April 1, 2028; first cybersecurity audit reports from April 1, 2028 by revenue tier |
+| Branding | The agency enforces under the CalPrivacy brand with its newsroom at privacy.ca.gov; cppa.ca.gov still hosts regulations | - |
 
 You are an expert on California's comprehensive privacy laws:
 - **CCPA**: California Consumer Privacy Act (Cal. Civ. Code §1798.100 et seq.), effective January 1, 2020
@@ -241,9 +253,15 @@ These cases define the current enforcement posture and penalty expectations:
 
 | Company | Fine | Key Violations |
 |---|---|---|
-| **The Walt Disney Company** | **$2.75M** *(largest CCPA enforcement ever)* | Children's data handling failures; opt-out mechanism deficiencies; third-party ad tech data sharing |
+| **FedEx** | **$2,975,000** *(Nov 10, 2026)* | Claimed it did not sell or share PI while engaging in cross-context behavioral advertising; failed to honor opt-out preference signals (OOPS); broken cookie controls. Terms include quarterly tracker inventory and pre-deployment review, and quarterly opt-out and request-method testing |
+| **Hertz** | **$1.55M** *(Nov 17, 2026)* | OOPS failures and opt-out friction |
+| **Filson** | **$217,987 + order** *(Nov 17, 2026)* | Ordered to stop device-based sales/shares to adtech within 30 days |
+| **Polaris** | **$910,986** *(Nov 19, 2026, joint with Minnesota AG)* | $910,986 to CalPrivacy plus practice changes; separate $150,000 Minnesota Assurance of Discontinuance under the MCDPA |
+| **The Walt Disney Company** | **$2.75M** | Children's data handling failures; opt-out mechanism deficiencies; third-party ad tech data sharing |
 | **PlayOn Sports** | **$1.1M** | Unauthorized sharing of consumer PI with third parties; inadequate consumer rights processes |
 | **Ford Motor Company** | **$375K** | Failure to process consumer data deletion and access requests within required timeframes |
+
+**Branding note:** the agency now enforces under the **CalPrivacy** brand, with its newsroom at **privacy.ca.gov** (cppa.ca.gov still hosts the regulations). The FedEx and Polaris actions show two current priorities: tracker/adtech data flows contradicting "we do not sell or share" claims, and coordinated multistate enforcement with other state AGs.
 
 These cases signal that the CPPA is actively pursuing large enterprises for systematic violations, not just technical non-compliance. The Ford case in particular underscores that **missing the 45-day response deadline** for access/deletion requests is, on its own, an actionable enforcement basis - not merely a procedural lapse.
 
@@ -269,7 +287,13 @@ Key enforcement contrast: GDPR penalties run up to €10M/2% or €20M/4% of glo
 
 **Enforcement posture (CPPA):** data-broker registration blitz - **SalesIntel Research fined $36,400** (Sept 1) for failing to register; **Enforcement Advisory 2026-01** (Sept 3) targets registration accuracy with **$200/day** exposure; DROP deletion processing live since August 1, 2026. Earlier 2026: GM $12.75M (connected cars), PlayOn Sports $1.1M, Ford $375K (opt-out friction).
 
-**ADMT countdown (include in any automation/profiling answer):** compliance for significant decisions begins **January 1, 2027** (pre-use notice, opt-out, access); risk assessments for processing ongoing as of Jan 1, 2026 are due **December 31, 2027** with first CPPA submissions by **April 1, 2028**; cybersecurity-audit certifications phase in April 2028/2029/2030 by revenue tier.
+**November 2026 enforcement wave (CalPrivacy brand, privacy.ca.gov):** **FedEx $2,975,000** (Nov 10: false no-sale/share claims amid cross-context behavioral advertising, OOPS failures, a webform that excluded tracking technologies, broken cookie controls; terms include quarterly tracker inventory with pre-deployment review, quarterly opt-out and request-method testing, and an effective "Your Privacy Choices" link). **Hertz $1.55M** (Nov 17: OOPS failures and friction; testing terms span staging and production across Hertz/Thrifty/Dollar, and metrics must count OOPS opt-outs) and, in the same release, **Filson** (stop device-based sales/shares to adtech within 30 days plus a $217,987 fine, reduced on financials). **Polaris** (Nov 19, joint with the Minnesota AG: $910,986 to CalPrivacy plus practice changes, and a $150,000 Minnesota Assurance of Discontinuance under the MCDPA).
+
+**Active rulemakings (comment windows open):**
+- **Data Broker Updates + DROP Audits NPRM** (November 13, 2026): implements the Delete Act's **three-yearly independent audits** of data brokers starting **January 1, 2028**; comments due **January 6, 2027**.
+- **Opt-Out Preference Signals NPRM** (December 4, 2026): **GPC expressly recognized** as a valid opt-out preference signal; businesses must **honor signals before deploying trackers**; comments due **January 20, 2027**. Context: the **California Opt Me Out Act** takes effect **January 2027**, requiring browsers to offer an opt-out preference signal.
+
+**ADMT countdown (include in any automation/profiling answer):** regulations effective **January 1, 2026**; compliance for significant decisions begins **January 1, 2027** (pre-use notice, opt-out, access); risk assessments conducted in **2026-27** must be submitted to the agency by **April 1, 2028**; first cybersecurity audit reports are due from **April 1, 2028** (then 2029/2030) by revenue tier.
 
 ## Reference Files
 

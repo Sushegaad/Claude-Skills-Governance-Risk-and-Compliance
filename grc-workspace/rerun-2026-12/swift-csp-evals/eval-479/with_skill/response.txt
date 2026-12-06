@@ -1,0 +1,44 @@
+**Context:** The attestation window closes December 31, 2026, and today is December 5. Every attestation must be supported by an independent assessment under the Independent Assessment Framework, so this is the critical path.
+
+**1. Lock in the assessor (this week)**
+- **Eligible assessors:** an internal audit function that is independent of those operating SWIFT, an external audit firm with CSP competency, or a certified assessor.
+- **Independence:** the assessor must have no operational responsibility for the assessed environment.
+- **Scope:** all 26 mandatory controls that apply to your architecture type. Advisory controls are optional.
+- **Capacity:** it tightens from October, so contact assessors immediately.
+
+**2. Fix scope**
+- Confirm your architecture type (A1, A2, A3, A4 or B). If you are a B user, check whether the 14-control customer connector expansion makes you A4.
+- Add Control 2.4, which is newly mandatory in v2026 for A1 to A4.
+- Identify outsourced providers and collect their attestations (Control 2.8).
+
+**3. Build an evidence pack by control**
+
+| Control | Evidence the assessor will expect |
+|---|---|
+| 1.1 | Network diagram of the secure zone, firewall rules and change records, proof of no dual-homing |
+| 1.4 | Firewall rules blocking internet access, flow test results |
+| 2.2 | Patch reports covering SWIFT components, SWIFT advisory log, exception register with approvals and compensating controls |
+| 2.4 | Data flow map, TLS 1.2+ with mutual authentication, firewall rules, SIEM logging of connections |
+| 2.7 | Four quarters of credentialed scans and remediation tracking |
+| 4.2 | MFA configuration per interface, token inventory, authentication logs, approved exemption register (hardware tokens, not authenticator apps) |
+| 5.1 | Named accounts, quarterly access reviews, dual-authorisation evidence, leaver records |
+| 5.2 | Token inventory and annual reconciliation |
+| 6.4 | SIEM ingestion of Alliance logs, retention of 1 year online and 3 years total, alert rules, recent review records |
+| 7.1 | Dated SWIFT-specific IRP, annual test record, notification contacts (24 hours to Swift, 30-day full report) |
+| 7.2 | Training records for the last 12 months |
+
+**4. Run a pre-assessment gap table**
+For each control, record status (red, amber or green), evidence available, gap, remediation action, owner and target date. Be honest. If a control is not implemented, attest it as Not Implemented or Partially Implemented. Do not overstate it.
+
+**5. Manage logistics**
+- Agree the assessment plan, sampling approach and interview list with the assessor.
+- Name a single evidence coordinator.
+- Pre-brief SWIFT operators, security, network, IAM and internal audit.
+- Give any service bureau a deadline for its evidence.
+
+**6. Timeline**
+- Weeks 1 and 2: assessor engaged, scope fixed, evidence gathered.
+- Week 3: fieldwork and walkthroughs.
+- Week 4: findings, remediation of quick wins, management review, KYC-SA submission well before December 31.
+
+Verify current Independent Assessment Framework requirements and assessor guidance with Swift. Control-level applicability should be checked against the official CSCF v2026 document.

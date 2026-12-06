@@ -1,0 +1,27 @@
+The September 2026 release was a major quarterly update: **new controls ISM-2124 to ISM-2167**, one rescission (**ISM-0521**, disabling IPv6 in dual-stack devices), and **MACsec added as an ASD-approved cryptographic protocol**. Because the December 2026 release (published December 3, 2026) has since landed, you also need that delta.
+
+**September 2026 highlights**
+| Theme | Controls |
+|---|---|
+| Agentic AI: minimum tools and permissions; effective permissions are the minimum of user access and agent task-scoped authorisation; external content untrusted; central logging | ISM-2156 to ISM-2159 |
+| AI agent identity: unique identity per agent, maintained AI agent register | ISM-2133 to ISM-2135 |
+| Third-party OAuth: admin-only consent, 6-monthly review, logging, device code flow disabled unless required | ISM-2137 to ISM-2140 |
+| Workload credentials and sessions: short-lived credentials, secrets management, device-bound tokens, session revocation | ISM-2141 to ISM-2148 |
+| Service providers: restricted access, tamper-proof logging; unauthorised access is an incident | ISM-2124, ISM-2125, ISM-1576 (amended) |
+| Synthetic impersonation: verify identity via independent channel for financial or account-detail requests | ISM-2126 |
+| Hardening and AD CS: driver signing, kernel-mode restriction, WMI logging, AD CS hardening | ISM-2127 to ISM-2132 |
+| Backups: immutable and segregated | ISM-2151, ISM-2152 |
+| RMM allowlisting, threat hunting (quarterly), dependency pinning, reproducible builds | ISM-2149, ISM-2150, ISM-2153, ISM-2154, ISM-2155 |
+| Networking: management segments, MACsec | ISM-2160, ISM-2163 to ISM-2167; ISM-1372 merged into ISM-1448 |
+| Cadence tightening: KRBTGT rotation six-monthly; penetration tests six-monthly; DCSync reviews six-monthly | ISM-1847, ISM-2118, ISM-1934 |
+
+The cybersecurity principles (49) were wording-only edited in September (GOV-02, GOV-07, GOV-13, GOV-14, GOV-12, PRO-12).
+
+**Then the December 2026 changes (also missed)**
+- Vulnerability management framework ISM-2170 to ISM-2208 replaces the rescinded patching and scanning controls (for example active exploitation: mitigate in 1 hour, remediate in 24 hours, ISM-2183; asset discovery daily, ISM-1807).
+- CI/CD and supply chain controls ISM-2210 to ISM-2230; DNSSEC ISM-2231 to ISM-2233; AI controls ISM-2168 and ISM-2169; ISM-1559 raised to 8 characters; ISM-2118 split with new ISM-2209.
+
+**Catch-up plan**
+1. Do a delta gap analysis against the December 2026 release (it includes September), using the standard table: Control ID, chapter, applicability, status, evidence, gap notes.
+2. Prioritise: vulnerability management timeframes, agentic AI and OAuth controls, immutable backups, and the AD CS and credential controls.
+3. Update the SSP, risk register and POA&M; confirm the release with your IRAP assessor.

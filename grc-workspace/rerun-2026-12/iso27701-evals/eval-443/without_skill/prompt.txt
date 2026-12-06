@@ -1,0 +1,1 @@
+What is the structure of ISO/IEC 27701:2025, and do we need an ISO 27001 certificate to certify against it?

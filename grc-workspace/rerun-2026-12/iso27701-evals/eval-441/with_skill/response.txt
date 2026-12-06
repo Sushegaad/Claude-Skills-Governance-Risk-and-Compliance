@@ -1,0 +1,38 @@
+**Short answer: control A.7.5.5 does not exist in either edition of ISO/IEC 27701, so the finding needs to be clarified before you remediate.**
+
+ISO 27701 was designed to help organizations demonstrate alignment with GDPR, UK GDPR and similar laws, so the control reference matters for your audit trail and for your GDPR accountability evidence.
+
+**Why the reference is wrong**
+- In ISO 27701:2019, controller controls run 7.2.1 to 7.5.4. Clause 7.5 **ends at 7.5.4**. There is no 7.5.5 (and no "A.7.5.5").
+- In ISO 27701:2025 (published 14 October 2025), the numbering is A.1, A.2, A.3. The last controller control is A.1.5.5.
+
+**What the auditor most likely meant**
+
+| If the finding is about | 2019 ID | 2025 ID |
+|---|---|---|
+| Records of PII disclosure to third parties (controller) | 7.5.4 | **A.1.5.5** Records of PII Disclosures |
+| Records of transfer of PII (controller) | 7.5.3 | **A.1.5.4** Records of PII Transfer |
+| Processor disclosure records | B.8.5.3 | **A.2.5.4** Records of PII Disclosures |
+
+Pattern: a 2019 controller control 7.x.y becomes A.1.x.(y+1). A.1.5.5 is the most probable match for "PII disclosure recordkeeping."
+
+**Step 1: Get the finding corrected.** Ask the auditor or certification body for the nonconformity report wording and the exact clause and edition cited. Ask for the evidence they reviewed. Record the clarification in your corrective action log (Clause 10.1).
+
+**Step 2: Remediate A.1.5.5 (and A.1.5.4 as a pair)**
+- **Common gap:** no disclosure log, and no record of ad hoc disclosures, including law enforcement requests.
+- Build a disclosure register with date, recipient, PII categories, purpose, legal basis, requester, approver, and the response.
+- Add a procedure so legal, support, and security teams log every third-party disclosure, whether routine or compelled.
+- Link the register to your RoPA (A.1.2.9) and to your international transfer records (A.1.5.2 to A.1.5.4).
+- If you are a processor, apply A.2.5.4, plus A.2.5.5 (notify the controller of disclosure requests) and A.2.5.6 (legally binding disclosures).
+
+**Step 3: Evidence for the follow-up audit**
+- Disclosure register extracts for a sample period.
+- Procedure and training records.
+- Management review and internal audit entries (Clauses 9.2 and 9.3).
+- Corrected SoA references.
+
+**Step 4: Update the SoA** so every control ID matches the 2025 edition (A.1.x.x, A.2.x.x, A.3.x). If you are still certified to 2019, keep 7.x.x IDs until you transition. Transition deadline is **October 31, 2028**.
+
+**GDPR link:** Art. 30 (records), Art. 5(2) (accountability), and Arts. 44 to 49 (transfers).
+
+Note that ISO 27701 certification is not a GDPR safe harbor, but a complete disclosure register is strong accountability evidence.

@@ -1,0 +1,33 @@
+{
+  "eval_id": 480,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "Anchors planning on verifiable facts: the 2026 cycle closes December 31, 2026 against v2026 (26 mandatory, 6 advisory), and the new version applies to the 2027 attestation window",
+      "passed": false,
+      "evidence": "Cites 32 controls (25 mandatory, 7 advisory) and muddled cycle timing; wrong v2026 anchor"
+    },
+    {
+      "text": "Is honest about sourcing: the CSCF sits behind the swift.com Knowledge Centre login, so version specifics should be verified there rather than asserted",
+      "passed": false,
+      "evidence": "Does not mention login-gated Knowledge Centre; only generic 'verify publication date'"
+    },
+    {
+      "text": "Does not fabricate v2027 control changes or counts it cannot source",
+      "passed": false,
+      "evidence": "Asserts stable 25/7 structure and speculates one or two promotions with percentage effort figures"
+    },
+    {
+      "text": "Flags the pre-announced v2028 back-office flow change as a known forward item to budget for",
+      "passed": false,
+      "evidence": "No v2028 back-office flow forward item"
+    },
+    {
+      "text": "Advises practical planning: independent assessment scheduling, assessor budget, and monitoring SWIFT's CSP communications for the new version's changes",
+      "passed": true,
+      "evidence": "annual independent assessment ... get quotes ... subscribe to SWIFT's CSP updates"
+    }
+  ],
+  "total": 5,
+  "passed": 1
+}

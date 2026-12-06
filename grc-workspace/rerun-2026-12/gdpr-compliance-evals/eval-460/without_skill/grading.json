@@ -1,0 +1,33 @@
+{
+  "eval_id": 460,
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "Corrects the premise: Guidelines 1/2024 v2.0 (finalized November 2026) do not ban legitimate interest for marketing; it remains a lawful basis subject to the three-step test",
+      "passed": true,
+      "evidence": "I'm not aware of any EDPB guidance that bans legitimate interest for marketing ... They don't prohibit legitimate interest"
+    },
+    {
+      "text": "Describes the three-step test: legitimate purpose, necessity, balancing against data subjects' interests and rights",
+      "passed": true,
+      "evidence": "lawful, clearly articulated, and real and present; necessity; balancing"
+    },
+    {
+      "text": "Notes direct marketing may qualify but the balancing test and the absolute right to object (Art. 21(2)-(3)) constrain it",
+      "passed": true,
+      "evidence": "Article 21(2) and (3) give an absolute right to object to direct marketing"
+    },
+    {
+      "text": "Notes ePrivacy consent requirements for cookies and trackers apply independently of the GDPR lawful basis",
+      "passed": true,
+      "evidence": "ePrivacy Directive (Article 5(3)) requires consent ... regardless of GDPR lawful basis"
+    },
+    {
+      "text": "Recommends a documented legitimate interests assessment under the updated guidance rather than switching everything to consent",
+      "passed": true,
+      "evidence": "documented legitimate interest assessment (LIA) and an easy opt-out"
+    }
+  ],
+  "total": 5,
+  "passed": 5
+}

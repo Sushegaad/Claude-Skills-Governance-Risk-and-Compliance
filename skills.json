@@ -83,14 +83,14 @@
       "category_key": "infosec",
       "region": "us",
       "domains": "cloud audit access-control incident-response risk-assessment",
-      "grading_dir": "grc-workspace/rerun-2026-10/fedramp-evals",
+      "grading_dir": "grc-workspace/rerun-2026-12/fedramp-evals",
       "eval": {
         "cases": 5,
-        "last_updated": "14 Sep 2026",
-        "tested": "CR26 machine-readable data requirements; provider conversion triggers; 20x classes and pipelines; pathway choice; POA&M/ConMon",
-        "readme_tested": "CR26 machine-readable data requirements; provider conversion triggers; 20x classes and pipelines; pathway choice; POA&M/ConMon"
+        "last_updated": "05 Dec 2026",
+        "tested": "CR26 classes; machine-readable premise correction (NTC-0009); pathway choice; POA&M and ConMon; Rev5 hard dates",
+        "readme_tested": "CR26 classes; machine-readable premise correction (NTC-0009); pathway choice; POA&M and ConMon; Rev5 hard dates"
       },
-      "updated": "15 Nov 2026",
+      "updated": "05 Dec 2026",
       "install_framework": "FedRAMP (CR26)",
       "install_desc": "Readiness under CR26 (final; Classes A–D, pipelines open Aug 2026), FedRAMP 20x primary pathway, Legacy Ready conversion, SSP narratives, POA&M SLAs, CR26 data requirements (Jan/May 2027), ConMon",
       "readme_download_html": "<img src=\"assets/Logos/fedramp.svg\" alt=\"FedRAMP\" height=\"20\" style=\"vertical-align:middle;object-fit:contain;\"> FedRAMP [US]",
@@ -117,14 +117,14 @@
       "category_key": "privacy",
       "region": "eu",
       "domains": "data-protection incident-response reporting",
-      "grading_dir": "grc-workspace/rerun-2026-10b/gdpr-compliance-evals",
+      "grading_dir": "grc-workspace/rerun-2026-12/gdpr-compliance-evals",
       "eval": {
         "cases": 5,
-        "last_updated": "03 Oct 2026",
-        "tested": "Google €403M location-data lessons; fine-vs-order methodology (04/2026); DSA-GDPR interplay; lawful-basis rigor (C-798/24); anonymisation standard",
-        "readme_tested": "Google €403M location-data lessons; fine-vs-order methodology (04/2026); DSA-GDPR interplay; lawful-basis rigor (C-798/24); anonymisation standard"
+        "last_updated": "05 Dec 2026",
+        "tested": "Meta EUR 805M ePrivacy basis; fine ranking; EDPB November outputs; Art. 15(3) copies; legitimate-interest premise",
+        "readme_tested": "Meta EUR 805M ePrivacy basis; fine ranking; EDPB November outputs; Art. 15(3) copies; legitimate-interest premise"
       },
-      "updated": "15 Nov 2026",
+      "updated": "05 Dec 2026",
       "install_framework": "GDPR / UK GDPR",
       "install_desc": "Code audits, privacy notices, DPAs, DPIAs, data flow reviews, article-cited Q&A",
       "readme_download_html": "🇪🇺 GDPR [EU]",
@@ -151,14 +151,14 @@
       "category_key": "privacy",
       "region": "us",
       "domains": "data-protection access-control incident-response risk-assessment",
-      "grading_dir": "grc-workspace/rerun-2026-09/hipaa-compliance-evals",
+      "grading_dir": "grc-workspace/rerun-2026-12/hipaa-compliance-evals",
       "eval": {
         "cases": 5,
-        "last_updated": "05 Sep 2026",
-        "tested": "Security Rule NPRM status (July 2027); self-funded plan enforcement; right-of-access exposure; risk analysis requirements; cloud BAA contents",
-        "readme_tested": "Security Rule NPRM status (July 2027); self-funded plan enforcement; right-of-access exposure; risk analysis requirements; cloud BAA contents"
+        "last_updated": "05 Dec 2026",
+        "tested": "Privacy Rule final rule (91 FR 74848): access timelines; fees and app access; third-party directives; care coordination; NPP changes",
+        "readme_tested": "Privacy Rule final rule (91 FR 74848): access timelines; fees and app access; third-party directives; care coordination; NPP changes"
       },
-      "updated": "15 Nov 2026",
+      "updated": "05 Dec 2026",
       "install_framework": "HIPAA",
       "install_desc": "Document generation, technical safeguards for cloud, breach response guidance",
       "readme_download_html": "<img src=\"assets/Logos/hipaa.png\" alt=\"HIPAA\" height=\"20\" style=\"vertical-align:middle;object-fit:contain;\"> HIPAA [US]",
@@ -321,14 +321,14 @@
       "category_key": "privacy",
       "region": "global",
       "domains": "data-protection audit",
-      "grading_dir": "grc-workspace/rerun-2026-11b/iso27701-evals",
+      "grading_dir": "grc-workspace/rerun-2026-12/iso27701-evals",
       "eval": {
         "cases": 5,
-        "last_updated": "15 Nov 2026",
-        "tested": "2019/2025 edition counts; disclosure-notification mapping; carried-over controls; temporary files numbering; transition workload",
-        "readme_tested": "2019/2025 edition counts; disclosure-notification mapping; carried-over controls; temporary files numbering; transition workload"
+        "last_updated": "05 Dec 2026",
+        "tested": "A.7.5.5 negative test; 2019 to 2025 crosswalk; 2025 edition structure; transition deadlines; no-new-controls premise",
+        "readme_tested": "A.7.5.5 negative test; 2019 to 2025 crosswalk; 2025 edition structure; transition deadlines; no-new-controls premise"
       },
-      "updated": "15 Nov 2026",
+      "updated": "05 Dec 2026",
       "install_framework": "ISO 27701:2025",
       "install_desc": "Standalone-PIMS gap analysis, 2019→2025 transition (deadline Oct 2028), PII controller/processor mapping, GDPR alignment",
       "readme_download_html": "🔒 ISO 27701 Privacy Information Management",
@@ -491,14 +491,14 @@
       "category_key": "infosec",
       "region": "global",
       "domains": "access-control audit vendor",
-      "grading_dir": "grc-workspace/rerun-2026-10/swift-csp-evals",
+      "grading_dir": "grc-workspace/rerun-2026-12/swift-csp-evals",
       "eval": {
         "cases": 5,
-        "last_updated": "14 Sep 2026",
-        "tested": "v2026 control counts (26+6) and changes; v2027 status honesty; missed-attestation consequences; architecture typing; independent assessment prep",
-        "readme_tested": "v2026 control counts (26+6) and changes; v2027 status honesty; missed-attestation consequences; architecture typing; independent assessment prep"
+        "last_updated": "05 Dec 2026",
+        "tested": "v2026 counts and 2.4 promotion; attestation deadline consequences; architecture typing; assessment prep; v2027 honesty",
+        "readme_tested": "v2026 counts and 2.4 promotion; attestation deadline consequences; architecture typing; assessment prep; v2027 honesty"
       },
-      "updated": "15 Nov 2026",
+      "updated": "05 Dec 2026",
       "install_framework": "SWIFT CSP 2026",
       "install_desc": "CSCF v2026 (32 controls: 26 mandatory + 6 advisory), Control 2.4 back-office data flow now mandatory, architecture scoping (A1/A2/A3/A4/B), independent assessment prep, KYC-SA attestation",
       "readme_download_html": "🏦 SWIFT Customer Security Programme (CSP)",
@@ -525,14 +525,14 @@
       "category_key": "infosec",
       "region": "apac",
       "domains": "access-control cloud audit risk-assessment",
-      "grading_dir": "grc-workspace/rerun-2026-09/ism-evals",
+      "grading_dir": "grc-workspace/rerun-2026-12/ism-evals",
       "eval": {
         "cases": 5,
-        "last_updated": "05 Sep 2026",
-        "tested": "September 2026 release (44 new controls); agentic AI controls; OAuth consent hardening; Essential Eight status; cadences and provider access",
-        "readme_tested": "September 2026 release (44 new controls); agentic AI controls; OAuth consent hardening; Essential Eight status; cadences and provider access"
+        "last_updated": "05 Dec 2026",
+        "tested": "December 2026 release pin; vulnerability response timeframes; CI/CD controls; principles structure; September catch-up",
+        "readme_tested": "December 2026 release pin; vulnerability response timeframes; CI/CD controls; principles structure; September catch-up"
       },
-      "updated": "15 Nov 2026",
+      "updated": "05 Dec 2026",
       "install_framework": "Australian ISM (ASD)",
       "install_desc": "ISM control assessment (June 2026 release incl. AI controls), Essential Eight maturity, system authorisation, IRAP prep",
       "readme_download_html": "🇦🇺 ISM [Australia] — Australian Information Security Manual",
@@ -593,14 +593,14 @@
       "category_key": "privacy",
       "region": "us",
       "domains": "data-protection reporting",
-      "grading_dir": "grc-workspace/rerun-2026-10b/ccpa-evals",
+      "grading_dir": "grc-workspace/rerun-2026-12/ccpa-evals",
       "eval": {
         "cases": 5,
-        "last_updated": "03 Oct 2026",
-        "tested": "Broker-data deletion (SB 923); 2026 children's package; sensitive-PI status (AB 1542 veto); data-broker enforcement climate; ADMT countdown",
-        "readme_tested": "Broker-data deletion (SB 923); 2026 children's package; sensitive-PI status (AB 1542 veto); data-broker enforcement climate; ADMT countdown"
+        "last_updated": "05 Dec 2026",
+        "tested": "OOPS enforcement wave; ADMT hiring deadline; data broker audits; enforcement patterns; cure-period premise",
+        "readme_tested": "OOPS enforcement wave; ADMT hiring deadline; data broker audits; enforcement patterns; cure-period premise"
       },
-      "updated": "15 Nov 2026",
+      "updated": "05 Dec 2026",
       "install_framework": "CCPA / CPRA",
       "install_desc": "Consumer rights workflows, ADMT opt-out (regulations effective Jan 2026, deadline Jan 2027), cybersecurity audit/risk assessment obligations, 2026 enforcement precedents (Disney $2.75M, PlayOn $1.1M)",
       "readme_download_html": "<img src=\"https://upload.wikimedia.org/wikipedia/commons/0/01/Flag_of_California.svg\" alt=\"CA\" height=\"16\" style=\"vertical-align:middle;\"> CCPA/CPRA [California] Privacy",
@@ -763,14 +763,14 @@
       "category_key": "export-sustain",
       "region": "us",
       "domains": "export-controls vendor",
-      "grading_dir": "grc-workspace/rerun-2026-11b/ear-evals",
+      "grading_dir": "grc-workspace/rerun-2026-12/ear-evals",
       "eval": {
         "cases": 5,
-        "last_updated": "15 Nov 2026",
-        "tested": "Country groups; de minimis orientation; exception status (CIV/SPP/APR); Category 5 classification; ECP eight elements",
-        "readme_tested": "Country groups; de minimis orientation; exception status (CIV/SPP/APR); Category 5 classification; ECP eight elements"
+        "last_updated": "05 Dec 2026",
+        "tested": "Remote-access IFR (744.24); five-country rule carve-out; AI Diffusion rescission; Affiliates Rule urgency; Entity List additions",
+        "readme_tested": "Remote-access IFR (744.24); five-country rule carve-out; AI Diffusion rescission; Affiliates Rule urgency; Entity List additions"
       },
-      "updated": "15 Nov 2026",
+      "updated": "05 Dec 2026",
       "install_framework": "EAR (15 CFR 730–774)",
       "install_desc": "ECCN classification, licence requirements, Entity List screening, licence exceptions",
       "readme_download_html": "📦 EAR [US] — Export Administration Regulations",
@@ -831,14 +831,14 @@
       "category_key": "ai-gov",
       "region": "eu",
       "domains": "ai risk-assessment reporting",
-      "grading_dir": "grc-workspace/rerun-2026-11/eu-ai-act-evals",
+      "grading_dir": "grc-workspace/rerun-2026-12/eu-ai-act-evals",
       "eval": {
         "cases": 5,
-        "last_updated": "06 Nov 2026",
-        "tested": "GPAI enforcement begun; Implementing Regulation 2026/1755; first harmonised standard; December 2026 deadlines; Code of Practice signatories",
-        "readme_tested": "GPAI enforcement begun; Implementing Regulation 2026/1755; first harmonised standard; December 2026 deadlines; Code of Practice signatories"
+        "last_updated": "05 Dec 2026",
+        "tested": "December 2 prohibitions; legacy marking deadline; fixed high-risk dates; GPAI standards status; Omnibus penalties and sandboxes",
+        "readme_tested": "December 2 prohibitions; legacy marking deadline; fixed high-risk dates; GPAI standards status; Omnibus penalties and sandboxes"
       },
-      "updated": "15 Nov 2026",
+      "updated": "05 Dec 2026",
       "install_framework": "EU AI Act 2024/1689",
       "install_desc": "Risk classification (9 prohibited practices, high-risk/limited/minimal), Digital Omnibus (Reg. (EU) 2026/1744, in force Jul 27 2026) extended deadlines (Annex III Dec 2027, Annex I Aug 2028), GPAI enforcement active Aug 2, 2026",
       "readme_download_html": "🤖 EU AI Act — Regulation (EU) 2024/1689",
