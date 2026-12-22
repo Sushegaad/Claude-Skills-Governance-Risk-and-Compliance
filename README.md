@@ -1248,7 +1248,7 @@ Have a compliance framework not covered here? Open a GitHub issue with the tag `
 ## Author
 
 **Hemant Naik**
-[LinkedIn](https://www.linkedin.com/in/tanaji-naik/) · [hemant.naik@gmail.com](mailto:hemant.naik@gmail.com)
+[LinkedIn](https://www.linkedin.com/posts/tanaji-naik_claudeai-opensource-ai-ugcPost-7538591242926948352-gJ4I/) · [hemant.naik@gmail.com](mailto:hemant.naik@gmail.com)
 
 Built March 2026
 
